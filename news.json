@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-11-29T05:09:08+08:00",
+  "updated_at": "2026-11-29T11:21:42+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 从“深圳时间”到“天宫”迎客",
-      "summary": "「从“深圳时间”到“天宫”迎客」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "气象台：湖北、湖南、江西等地下周局部气温或回暖至",
+      "summary": "气象台：湖北、湖南、江西等地下周局部气温或回暖至 30℃，较常年同期偏高 10℃左右",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 中国电视开机率降至30%",
-      "summary": "「中国电视开机率降至30%」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "今年前 10 个月物流业总收入 12.3 万亿元",
+      "summary": "今年前 10 个月物流业总收入 12.3 万亿元，同比增长 4.2%，稳中有进、持续向优",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 日本拟调整“老人”定义",
-      "summary": "「日本拟调整“老人”定义」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "数据显示：全国电视开机率已降至 30%",
+      "summary": "数据显示：全国电视开机率已降至 30%，开机广告、套娃会员劝退用户",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 冰雪季来了 解锁今年新玩法",
-      "summary": "「冰雪季来了 解锁今年新玩法」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "多所高校打假 “同等学力申硕”：交费包过、不用上",
+      "summary": "多所高校打假 “同等学力申硕”：交费包过、不用上课、免试入学都是虚假宣传",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
-        "url": "https://www.ithome.com/1/034/026.htm",
-        "summary": "<p data-vmark=\"2008\">IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— <a target=\"_blank\" href=\"https://www.ithome.com/1/030/120.htm\">华",
+        "title": "6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源",
+        "url": "https://www.ithome.com/1/034/072.htm",
+        "summary": "<p data-vmark=\"73f0\">IT之家 11 月 29 日消息，日前，广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划，将自即日起，召回 2025 年 5 月 1 日至 20",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验",
-        "url": "https://www.ithome.com/1/034/025.htm",
-        "summary": "<p data-vmark=\"cf52\">IT之家 11 月 28 日消息，据博主 @汽车志 今日分享消息，BMW ALPINA 官方中文名为宝马阿尔宾纳，未来将由宝马集团工厂直接生产。</p><p data-vmark=\"98df\">据其",
+        "title": "科学家研发月壤气凝胶，有望用于月球基地保温隔热",
+        "url": "https://www.ithome.com/1/034/071.htm",
+        "summary": "<p data-vmark=\"9575\">IT之家 11 月 29 日消息，在月球建造设施成本高昂，因此学界正在广泛研究如何利用月球储量最丰富的资源 —— 覆盖地表的月尘，也就是月壤。</p><p style=\"text-align: ce",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "长安汽车预计全年海外销量突破 100 万辆，计划到 2030 年海外销量突破 200 万",
-        "url": "https://www.ithome.com/1/034/023.htm",
-        "summary": "<p data-vmark=\"ce55\">IT之家 11 月 28 日消息，据新浪汽车，在 2026 广州车展，长安汽车品牌部总经理赵春艳透露 2026 年长安出海规模将突破 100 万辆。</p><p data-vmark=\"2470\">",
+        "title": "重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出",
+        "url": "https://www.ithome.com/1/034/070.htm",
+        "summary": "<p data-vmark=\"0ef6\">IT之家 11 月 29 日消息，苹果 App Store 商店显示，游戏《愤怒的小鸟：经典归来》已上架，<strong>预计 2026 年 12 月 30 日推出</strong>。</p><p ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断",
-        "url": "https://www.ithome.com/1/034/022.htm",
-        "summary": "<p data-vmark=\"d9ce\">IT之家 11 月 28 日消息，据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故，<strong>其中一架客机的翼梢小翼撞断</strong>，所",
+        "title": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心",
+        "url": "https://www.ithome.com/1/034/069.htm",
+        "summary": "<p data-vmark=\"40cd\">IT之家 11 月 29 日消息，据法新社报道，当地时间 28 日，谷歌宣布，因未取得符合要求的规划许可，公司按照比利时地方政府的要求<strong>暂停当地一座数据中心的建设工程</strong>",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会",
-        "url": "https://www.ithome.com/1/034/020.htm",
-        "summary": "<p data-vmark=\"2839\">IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇），<strong>要求三星电子、SK 海力士等大企业",
+        "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
+        "url": "https://www.ithome.com/1/034/067.htm",
+        "summary": "<p data-vmark=\"2884\">IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。</p><p style=\"text-alig",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "【视频】风云概念车 AURA 首次亮相，理工男奇瑞风云开始聊审美",
-        "url": "https://www.ithome.com/1/034/019.htm",
-        "summary": "<p data-vmark=\"0000\">广州车展很难记住谁是谁，但风云AURA概念车一眼忘不掉：猎豹蓄力的低趴侧面、瓷器感车漆、珠宝级按键阻尼，把浪漫藏进每一处细节。 </p> <p style=\"text-align: center\" ",
+        "title": "现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距",
+        "url": "https://www.ithome.com/1/034/066.htm",
+        "summary": "<p data-vmark=\"46a5\">IT之家 11 月 29 日消息，据韩媒《电子新闻》报道，现代汽车集团副会长张在勋提出，要在 3 年内<strong>尽可能缩小与中国车企的成本差距</strong>。</p><p data-vma",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,86 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "气象台：湖北、湖南、江西等地下周局部气温或回暖至",
+        "summary": "气象台：湖北、湖南、江西等地下周局部气温或回暖至 30℃，较常年同期偏高 10℃左右",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "今年前 10 个月物流业总收入 12.3 万亿元",
+        "summary": "今年前 10 个月物流业总收入 12.3 万亿元，同比增长 4.2%，稳中有进、持续向优",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "数据显示：全国电视开机率已降至 30%",
+        "summary": "数据显示：全国电视开机率已降至 30%，开机广告、套娃会员劝退用户",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "多所高校打假 “同等学力申硕”：交费包过、不用上",
+        "summary": "多所高校打假 “同等学力申硕”：交费包过、不用上课、免试入学都是虚假宣传",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "澳门居民珠海养老服务落地：每人每月补助 5000",
+        "summary": "澳门居民珠海养老服务落地：每人每月补助 5000 元，参与计划的澳门居民须年满 65 岁",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "国产全磁悬浮人工心脏已上市：重量仅 90 克",
+        "summary": "国产全磁悬浮人工心脏已上市：重量仅 90 克，已落地全国超 150 家医院，覆盖 8 岁到 90 岁人群",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "青海发现一具保存完好的南方猛犸象头骨化石",
+        "summary": "青海发现一具保存完好的南方猛犸象头骨化石，系国内首次",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "国际金价大幅上涨重返 3650 美元",
+        "summary": "国际金价大幅上涨重返 3650 美元，创三周来首次周线上涨，国内金饰克价涨至 1092 元",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+        "summary": "神舟二十三号和神舟二十四号航天员完成在轨交接，3 名航天员将携 “神秘礼物” 返回地球",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "巴基斯坦庆祝航天员进入太空",
+        "summary": "巴基斯坦庆祝航天员进入太空，宣布将每年的 11 月 25 日定为本国 “航天纪念日”",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
       {
         "title": "「黑五」值得买：不容错过的数码硬件优惠",
         "url": "https://sspai.com/post/119651",
@@ -154,115 +238,115 @@
   },
   "hot_topics": [
     {
-      "title": "从“深圳时间”到“天宫”迎客",
+      "title": "匠心护非遗 文脉续新篇",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BB%8E%E2%80%9C%E6%B7%B1%E5%9C%B3%E6%97%B6%E9%97%B4%E2%80%9D%E5%88%B0%E2%80%9C%E5%A4%A9%E5%AE%AB%E2%80%9D%E8%BF%8E%E5%AE%A2&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%8C%A0%E5%BF%83%E6%8A%A4%E9%9D%9E%E9%81%97+%E6%96%87%E8%84%89%E7%BB%AD%E6%96%B0%E7%AF%87&sa=fyb_news"
     },
     {
-      "title": "中国电视开机率降至30%",
+      "title": "一句“你好” 0.000528元",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E7%8E%87%E9%99%8D%E8%87%B330%25&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%8F%A5%E2%80%9C%E4%BD%A0%E5%A5%BD%E2%80%9D+0.000528%E5%85%83&sa=fyb_news"
     },
     {
-      "title": "日本拟调整“老人”定义",
+      "title": "猪肉价格涨了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E6%8B%9F%E8%B0%83%E6%95%B4%E2%80%9C%E8%80%81%E4%BA%BA%E2%80%9D%E5%AE%9A%E4%B9%89&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%8C%AA%E8%82%89%E4%BB%B7%E6%A0%BC%E6%B6%A8%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "冰雪季来了 解锁今年新玩法",
+      "title": "“数”看中国经济肌体中的市场活力",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%86%B0%E9%9B%AA%E5%AD%A3%E6%9D%A5%E4%BA%86+%E8%A7%A3%E9%94%81%E4%BB%8A%E5%B9%B4%E6%96%B0%E7%8E%A9%E6%B3%95&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%82%8C%E4%BD%93%E4%B8%AD%E7%9A%84%E5%B8%82%E5%9C%BA%E6%B4%BB%E5%8A%9B&sa=fyb_news"
     },
     {
-      "title": "实验猴价格飙涨至26万一只",
+      "title": "袁记云饺赚的不是饺子钱",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%AE%9E%E9%AA%8C%E7%8C%B4%E4%BB%B7%E6%A0%BC%E9%A3%99%E6%B6%A8%E8%87%B326%E4%B8%87%E4%B8%80%E5%8F%AA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%A2%81%E8%AE%B0%E4%BA%91%E9%A5%BA%E8%B5%9A%E7%9A%84%E4%B8%8D%E6%98%AF%E9%A5%BA%E5%AD%90%E9%92%B1&sa=fyb_news"
     },
     {
-      "title": "跟于东来在酒吧合影女生：他很接地气",
+      "title": "50多人摘橘留10元 果园主人拒绝和解",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%B7%9F%E4%BA%8E%E4%B8%9C%E6%9D%A5%E5%9C%A8%E9%85%92%E5%90%A7%E5%90%88%E5%BD%B1%E5%A5%B3%E7%94%9F%EF%BC%9A%E4%BB%96%E5%BE%88%E6%8E%A5%E5%9C%B0%E6%B0%94&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=50%E5%A4%9A%E4%BA%BA%E6%91%98%E6%A9%98%E7%95%9910%E5%85%83+%E6%9E%9C%E5%9B%AD%E4%B8%BB%E4%BA%BA%E6%8B%92%E7%BB%9D%E5%92%8C%E8%A7%A3&sa=fyb_news"
     },
     {
-      "title": "冯骥8千字长文刷屏：AI时代人该怎么办",
+      "title": "日本前首相为日本侵略历史道歉",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%86%AF%E9%AA%A58%E5%8D%83%E5%AD%97%E9%95%BF%E6%96%87%E5%88%B7%E5%B1%8F%EF%BC%9AAI%E6%97%B6%E4%BB%A3%E4%BA%BA%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E5%89%8D%E9%A6%96%E7%9B%B8%E4%B8%BA%E6%97%A5%E6%9C%AC%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2%E9%81%93%E6%AD%89&sa=fyb_news"
     },
     {
-      "title": "霍启山娜然正式官宣恋情",
+      "title": "30万亿市场大调整：大额存单10万能买",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E6%AD%A3%E5%BC%8F%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=30%E4%B8%87%E4%BA%BF%E5%B8%82%E5%9C%BA%E5%A4%A7%E8%B0%83%E6%95%B4%EF%BC%9A%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E8%83%BD%E4%B9%B0&sa=fyb_news"
     },
     {
-      "title": "歼-35A被“护送” 歼-10C：我沉默哈",
+      "title": "女子从领证到结婚400多天减了160斤",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%AD%BC-35A%E8%A2%AB%E2%80%9C%E6%8A%A4%E9%80%81%E2%80%9D+%E6%AD%BC-10C%EF%BC%9A%E6%88%91%E6%B2%89%E9%BB%98%E5%93%88&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E4%BB%8E%E9%A2%86%E8%AF%81%E5%88%B0%E7%BB%93%E5%A9%9A400%E5%A4%9A%E5%A4%A9%E5%87%8F%E4%BA%86160%E6%96%A4&sa=fyb_news"
     },
     {
-      "title": "多平台下架“纸质短剧”",
+      "title": "新人新婚夜被20个闹钟连环叫醒",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%B9%B3%E5%8F%B0%E4%B8%8B%E6%9E%B6%E2%80%9C%E7%BA%B8%E8%B4%A8%E7%9F%AD%E5%89%A7%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E4%BA%BA%E6%96%B0%E5%A9%9A%E5%A4%9C%E8%A2%AB20%E4%B8%AA%E9%97%B9%E9%92%9F%E8%BF%9E%E7%8E%AF%E5%8F%AB%E9%86%92&sa=fyb_news"
     },
     {
-      "title": "李思潼获金狮大赏最佳女主",
+      "title": "李若彤获奖感谢金庸《神雕侠侣》",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9D%8E%E6%80%9D%E6%BD%BC%E8%8E%B7%E9%87%91%E7%8B%AE%E5%A4%A7%E8%B5%8F%E6%9C%80%E4%BD%B3%E5%A5%B3%E4%B8%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%9D%8E%E8%8B%A5%E5%BD%A4%E8%8E%B7%E5%A5%96%E6%84%9F%E8%B0%A2%E9%87%91%E5%BA%B8%E3%80%8A%E7%A5%9E%E9%9B%95%E4%BE%A0%E4%BE%A3%E3%80%8B&sa=fyb_news"
     },
     {
-      "title": "绵竹辟谣“多次违停也要去烤肉店”",
+      "title": "“20万办篮球二级运动员证”系骗局",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%BB%B5%E7%AB%B9%E8%BE%9F%E8%B0%A3%E2%80%9C%E5%A4%9A%E6%AC%A1%E8%BF%9D%E5%81%9C%E4%B9%9F%E8%A6%81%E5%8E%BB%E7%83%A4%E8%82%89%E5%BA%97%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C20%E4%B8%87%E5%8A%9E%E7%AF%AE%E7%90%83%E4%BA%8C%E7%BA%A7%E8%BF%90%E5%8A%A8%E5%91%98%E8%AF%81%E2%80%9D%E7%B3%BB%E9%AA%97%E5%B1%80&sa=fyb_news"
     },
     {
-      "title": "我军45架艘次军机舰船位台岛周边活动",
+      "title": "巴基斯坦航天员返回后会做什么",
       "platform": "百度热搜/头条",
-      "hot": "9201858",
-      "url": "https://www.toutiao.com/trending/7713080906977886746/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713080906977886746%22%2C%22hot_board_impr_id%22%3A%2220261129050906DE199BD5FC716342EC8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%88%91%E5%86%9B45%E6%9E%B6%E8%89%98%E6%AC%A1%E5%86%9B%E6%9C%BA%E8%88%B0%E8%88%B9%E4%BD%8D%E5%8F%B0%E5%B2%9B%E5%91%A8%E8%BE%B9%E6%B4%BB%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7713080906977886746"
+      "hot": "8803274",
+      "url": "https://www.toutiao.com/trending/7713263419964526106/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713263419964526106%22%2C%22hot_board_impr_id%22%3A%2220261129112138E4CBB8EEED2BD82DBF6F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E8%BF%94%E5%9B%9E%E5%90%8E%E4%BC%9A%E5%81%9A%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7713263419964526106"
     },
     {
-      "title": "52人摘橘仅留10元警方提级办理",
+      "title": "梅朗雄称没有人能在军事上击败中国",
       "platform": "百度热搜/头条",
-      "hot": "8326186",
-      "url": "https://www.toutiao.com/trending/7712644569263079478/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712644569263079478%22%2C%22hot_board_impr_id%22%3A%2220261129050906DE199BD5FC716342EC8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2252%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E8%AD%A6%E6%96%B9%E6%8F%90%E7%BA%A7%E5%8A%9E%E7%90%86%22%7D&rank=&style_id=40132&topic_id=7712644569263079478"
+      "hot": "7965531",
+      "url": "https://www.toutiao.com/trending/7713187886937751571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713187886937751571%22%2C%22hot_board_impr_id%22%3A%2220261129112138E4CBB8EEED2BD82DBF6F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A2%85%E6%9C%97%E9%9B%84%E7%A7%B0%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E5%9C%A8%E5%86%9B%E4%BA%8B%E4%B8%8A%E5%87%BB%E8%B4%A5%E4%B8%AD%E5%9B%BD%22%7D&rank=&style_id=40132&topic_id=7713187886937751571"
     },
     {
-      "title": "“冰雪+”释放消费热动能",
+      "title": "外国观众眼中的高交会：真的太酷了",
       "platform": "百度热搜/头条",
-      "hot": "7533844",
-      "url": "https://www.toutiao.com/trending/7712846324189708298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712846324189708298%22%2C%22hot_board_impr_id%22%3A%2220261129050906DE199BD5FC716342EC8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%86%B0%E9%9B%AA%2B%E2%80%9D%E9%87%8A%E6%94%BE%E6%B6%88%E8%B4%B9%E7%83%AD%E5%8A%A8%E8%83%BD%22%7D&rank=&style_id=40132&topic_id=7712846324189708298"
+      "hot": "7207511",
+      "url": "https://www.toutiao.com/article/7713362397422961195"
     }
   ],
   "suggested_topics": [
     {
-      "title": "从“深圳时间”到“天宫”迎客",
+      "title": "匠心护非遗 文脉续新篇",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "中国电视开机率降至30%",
+      "title": "一句“你好” 0.000528元",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "日本拟调整“老人”定义",
+      "title": "猪肉价格涨了",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "冰雪季来了 解锁今年新玩法",
+      "title": "“数”看中国经济肌体中的市场活力",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "实验猴价格飙涨至26万一只",
+      "title": "袁记云饺赚的不是饺子钱",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
