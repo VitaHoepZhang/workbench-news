@@ -1,81 +1,77 @@
 {
-  "updated_at": "2026-11-30T11:49:27+08:00",
+  "updated_at": "2026-12-01T00:28:15+08:00",
   "science": [
     {
-      "title": "神舟二十三号载人飞船 29 日 23 时 42 ",
-      "summary": "神舟二十三号载人飞船 29 日 23 时 42 分顺利撤离空间站组合体，30 日凌晨在东风着陆场着陆",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 习近平对法治宣传教育工作作重要指示",
+      "summary": "「习近平对法治宣传教育工作作重要指示」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "2027 年度国考公共科目笔试举行：270.4 ",
-      "summary": "2027 年度国考公共科目笔试举行：270.4 万人参加考试，参考率约为 88.6%",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 捡14万戒指女生拿到酬金 失主道歉",
+      "summary": "「捡14万戒指女生拿到酬金 失主道歉」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "全国数学 “学霸榜” 出炉：浙江 26 人夺金",
-      "summary": "全国数学 “学霸榜” 出炉：浙江 26 人夺金，学军中学一对学子双双上榜",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 近千名大学生被卷入引流黑产",
+      "summary": "「近千名大学生被卷入引流黑产」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "食品委托生产新规 12 月 1 日起施行：杜绝食",
-      "summary": "食品委托生产新规 12 月 1 日起施行：杜绝食品 “贴牌代工” 中的 “甩锅” 行为",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 无人驾驶加速驶向现实生活",
+      "summary": "「无人驾驶加速驶向现实生活」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "网易 UU 远程悄悄更新免费版权益，新增支持不限分辨率、防窥模式功能",
-        "url": "https://www.ithome.com/1/034/361.htm",
-        "summary": "<p data-vmark=\"6f19\">IT之家 11 月 30 日消息，网易 UU 远程团队 11 月 19 日发布公告，计划于 2026 年 12 月 1 日推出高阶增值服务。在此日期前注册成功的用户，可领取年卡五折专属优惠。</p>",
+        "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
+        "url": "https://www.ithome.com/1/034/733.htm",
+        "summary": "<p data-vmark=\"1062\">IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6",
-        "url": "https://www.ithome.com/1/034/360.htm",
-        "summary": "<p data-vmark=\"6a27\">IT之家 11 月 30 日消息，据 Notebookcheck 报道，高通下一代旗舰手机芯片在一项关键规格上出现倒退。</p><p style=\"text-align: center;\" data",
+        "title": "第 96 条蔚来加电风景线“云南茶马古道”贯通，今年目标 100 条",
+        "url": "https://www.ithome.com/1/034/732.htm",
+        "summary": "<p data-vmark=\"b2cd\">IT之家 11 月 30 日消息，蔚来今日宣布，第 96 条蔚来加电风景线｜云南茶马古道正式贯通，全程 1,678 公里，沿途布局 13 座换电站，从西双版纳出发，途经普洱、临沧、保山、大理、丽江、",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "韩伯啸介绍 vivo S70 新功能“闪光定格 Live”：暗光下按快门，帮你定格最好看的一帧",
-        "url": "https://www.ithome.com/1/034/351.htm",
-        "summary": "<p data-vmark=\"52de\">IT之家 11 月 30 日消息，vivo 通信科技有限公司产品经理 @vivo韩伯啸 今天（30 日）上午发文介绍了新机 S70“好玩的 Live”：这一代机型有一个新玩法：「闪光定格 Live」",
+        "title": "联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板",
+        "url": "https://www.ithome.com/1/034/731.htm",
+        "summary": "<p data-vmark=\"9cfb\">IT之家 11 月 30 日消息，爆料人士<span class=\"css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3\">@94G8LA 今日在 X 平",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "闪光付款：英飞凌携手 AUSTRIACARD 推出内嵌 LED 支付卡方案",
-        "url": "https://www.ithome.com/1/034/344.htm",
-        "summary": "<p data-vmark=\"f261\">IT之家 11 月 30 日消息，Infineon（英飞凌）当地时间 26 日宣布与欧洲支付服务企业 AUSTRIACARD 合作，推出内嵌 LED 的支付卡方案：<strong>这种定制非接触卡在",
+        "title": "逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网",
+        "url": "https://www.ithome.com/1/034/730.htm",
+        "summary": "<p data-vmark=\"7aaa\">IT之家 11 月 30 日消息，据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲。</p><p data-vmark=\"9816\">张巍认",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "腾讯 AI 原生语音助手 Chatterfly 发布：首发上线四端，鸿蒙版稍后到来",
-        "url": "https://www.ithome.com/1/034/342.htm",
-        "summary": "<p data-vmark=\"4e84\">IT之家 11 月 30 日消息，腾讯 AI 原生语音助手 Chatterfly 今日正式发布，号称“能动口绝不动手”。</p><p data-vmark=\"7abe\" style=\"text-al",
+        "title": "蔚来李斌：纯电动车渗透率突破临界点后不可逆，预计 12 月进一步突破 50%",
+        "url": "https://www.ithome.com/1/034/729.htm",
+        "summary": "<p data-vmark=\"c3ef\">IT之家 11 月 30 日消息，日前，在 2026 广州车展期间，蔚来创始人、董事长兼 CEO 李斌接受《每日经济新闻》记者采访时表示，智能电动汽车时代出现“反规模效应”，存储芯片要得越多可能越贵",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "郑州日产 2027 款锋坦 Frontier Pro PHEV 新能源皮卡将于 12 月 1 日预售，搭 2.0T 插混发动机",
-        "url": "https://www.ithome.com/1/034/339.htm",
-        "summary": "<p data-vmark=\"936b\">IT之家 11 月 30 日消息，郑州日产宣布旗下 2027 款锋坦 Frontier Pro PHEV 皮卡将于 12 月 1 日预售，作为参考，现款锋坦 Frontier Pro PHEV 指导",
+        "title": "可维修模块化手机 Fairphone 6+ 获 Android 17 系统更新，App 启动速度最高提升 38%",
+        "url": "https://www.ithome.com/1/034/728.htm",
+        "summary": "<p data-vmark=\"8175\">IT之家 11 月 30 日消息，据科技媒体 Notebookcheck 今天报道，可维修模块化手机 Fairphone 6/6+ 现已获得 Android 17 系统更新，Fairphone 5 ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -85,84 +81,36 @@
   "mzu_briefing": {
     "items": [
       {
-        "title": "神舟二十三号载人飞船 29 日 23 时 42 ",
-        "summary": "神舟二十三号载人飞船 29 日 23 时 42 分顺利撤离空间站组合体，30 日凌晨在东风着陆场着陆",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
+        "title": "派评 | 近期值得关注的 App",
+        "url": "https://sspai.com/post/119811",
+        "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=&#34;https://sspai.com/post/119811&#34; target=&#34;_blank&#34",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
       },
       {
-        "title": "2027 年度国考公共科目笔试举行：270.4 ",
-        "summary": "2027 年度国考公共科目笔试举行：270.4 万人参加考试，参考率约为 88.6%",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
+        "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+        "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+        "summary": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
       },
       {
-        "title": "全国数学 “学霸榜” 出炉：浙江 26 人夺金",
-        "summary": "全国数学 “学霸榜” 出炉：浙江 26 人夺金，学军中学一对学子双双上榜",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
+        "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+        "url": "https://sspai.com/post/119669",
+        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
       },
       {
-        "title": "食品委托生产新规 12 月 1 日起施行：杜绝食",
-        "summary": "食品委托生产新规 12 月 1 日起施行：杜绝食品 “贴牌代工” 中的 “甩锅” 行为",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "融资保证金比例下限从 100% 降低至 80%",
-        "summary": "融资保证金比例下限从 100% 降低至 80%，30 日起实施，专家称理论上释放约 4000 亿增量资金",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "海南推出 139 元高铁一日票：畅达环岛沿线 2",
-        "summary": "海南推出 139 元高铁一日票：畅达环岛沿线 25 座车站，不限次数",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "全球首个乙肝功能性治愈新药在我国获批",
-        "summary": "全球首个乙肝功能性治愈新药在我国获批，患者有望不再终身服药",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "最强厄尔尼诺搅动全球物价：全球糖价连涨 4 个月",
-        "summary": "最强厄尔尼诺搅动全球物价：全球糖价连涨 4 个月，较去年同期高出近 30%",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "新疆油田天然气日产量首次突破 1700 万立方米",
-        "summary": "新疆油田天然气日产量首次突破 1700 万立方米，创下投产以来历史最高水平",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "运 20B、空警 - 500A、运油 - 20A",
-        "summary": "运 20B、空警 - 500A、运油 - 20A 抵达珠海，将亮相中国航展，均为我国自主研制",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
+        "title": "思维导图：要自己「画」，不要「读」别人的",
+        "url": "https://sspai.com/post/119533",
+        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
       },
       {
         "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
@@ -179,163 +127,142 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "「黑五」值得买：不容错过的数码硬件优惠",
-        "url": "https://sspai.com/post/119651",
-        "summary": "除了软件服务，这个黑五还有这些硬件值得一看。<a href=&#34;https://sspai.com/post/119651&#34; target=&#34;_blank&#34;>查看全文</a>",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
-        "url": "https://sspai.com/post/119686",
-        "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "本周看什么 | 最近值得一看的 8 部作品",
-        "url": "https://sspai.com/post/119658",
-        "summary": "☕️TL;DR近期佳作推荐：[电影]泥面人、[电影]峡湾、[电影]童话继姊妹、[英剧]警之光第四季、[加拿大]槲寄生谋杀案第三季、[国产]今天是太阳雨、[纪录片]一切如你所见、[真人秀]魔鬼的计谋：死 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "「黑五」值得买：不容错过的 App 和服务优惠",
-        "url": "https://sspai.com/post/119601",
-        "summary": "先预祝大家买得愉快、用得舒心。<a href=&#34;https://sspai.com/post/119601&#34; target=&#34;_blank&#34;>查看全文</a>",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
   "legal_briefing": {
     "items": [
       {
-        "title": "「韩安冉前男友曝韩安冉被拘留15天」涉及哪些法律点？",
-        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
+        "title": "被裁员，经济补偿 N / N+1 / 2N 怎么算？",
+        "summary": "经济补偿按工作年限算：每满一年一个月工资（N）；无过失性辞退未提前 30 天通知加一个月（N+1）；违法解除按二倍（2N）。",
         "source": "普法",
-        "heat": "高",
-        "url": "https://m.baidu.com/s?word=%E9%9F%A9%E5%AE%89%E5%86%89%E5%89%8D%E7%94%B7%E5%8F%8B%E6%9B%9D%E9%9F%A9%E5%AE%89%E5%86%89%E8%A2%AB%E6%8B%98%E7%95%9915%E5%A4%A9&sa=fyb_news"
+        "heat": "高"
+      },
+      {
+        "title": "买到问题商品，消费者维权的 3 条路",
+        "summary": "先与商家协商；协商不成可向 12315 投诉；数额较大可起诉。网购 7 天无理由退货是法定权利。",
+        "source": "普法",
+        "heat": "高"
+      },
+      {
+        "title": "加班费三档标准：1.5 / 2 / 3 倍",
+        "summary": "工作日延时 150%、休息日不补休 200%、法定节假日 300%。保留加班记录是维权关键证据。",
+        "source": "普法",
+        "heat": "高"
       }
     ]
   },
   "hot_topics": [
     {
-      "title": "保护好传承好利用好非物质文化遗产",
+      "title": "习近平对法治宣传教育工作作重要指示",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BF%9D%E6%8A%A4%E5%A5%BD%E4%BC%A0%E6%89%BF%E5%A5%BD%E5%88%A9%E7%94%A8%E5%A5%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E6%B3%95%E6%B2%BB%E5%AE%A3%E4%BC%A0%E6%95%99%E8%82%B2%E5%B7%A5%E4%BD%9C%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news"
     },
     {
-      "title": "金正恩将访华",
+      "title": "捡14万戒指女生拿到酬金 失主道歉",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E5%A5%B3%E7%94%9F%E6%8B%BF%E5%88%B0%E9%85%AC%E9%87%91+%E5%A4%B1%E4%B8%BB%E9%81%93%E6%AD%89&sa=fyb_news"
     },
     {
-      "title": "坏回暖真来了 南方多省将达30度",
+      "title": "近千名大学生被卷入引流黑产",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%9D%8F%E5%9B%9E%E6%9A%96%E7%9C%9F%E6%9D%A5%E4%BA%86+%E5%8D%97%E6%96%B9%E5%A4%9A%E7%9C%81%E5%B0%86%E8%BE%BE30%E5%BA%A6&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%BF%91%E5%8D%83%E5%90%8D%E5%A4%A7%E5%AD%A6%E7%94%9F%E8%A2%AB%E5%8D%B7%E5%85%A5%E5%BC%95%E6%B5%81%E9%BB%91%E4%BA%A7&sa=fyb_news"
     },
     {
-      "title": "圆满成功！神舟二十三号返回全记录",
+      "title": "无人驾驶加速驶向现实生活",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F%EF%BC%81%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E5%8A%A0%E9%80%9F%E9%A9%B6%E5%90%91%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB&sa=fyb_news"
     },
     {
-      "title": "武汉市委书记调整",
+      "title": "8颗脐橙188元 商家称仅0.01%贵族能吃",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E8%B0%83%E6%95%B4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=8%E9%A2%97%E8%84%90%E6%A9%99188%E5%85%83+%E5%95%86%E5%AE%B6%E7%A7%B0%E4%BB%850.01%25%E8%B4%B5%E6%97%8F%E8%83%BD%E5%90%83&sa=fyb_news"
     },
     {
-      "title": "美国家长骑中国产三蹦子接孩子放学",
+      "title": "法国前总统萨科齐被判5年实刑",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E5%AE%B6%E9%95%BF%E9%AA%91%E4%B8%AD%E5%9B%BD%E4%BA%A7%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%AD%A9%E5%AD%90%E6%94%BE%E5%AD%A6&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B3%95%E5%9B%BD%E5%89%8D%E6%80%BB%E7%BB%9F%E8%90%A8%E7%A7%91%E9%BD%90%E8%A2%AB%E5%88%A45%E5%B9%B4%E5%AE%9E%E5%88%91&sa=fyb_news"
     },
     {
-      "title": "霍家三“儿媳”三种国籍",
+      "title": "宇树王兴兴：当前芯片产能远远不够",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%9C%8D%E5%AE%B6%E4%B8%89%E2%80%9C%E5%84%BF%E5%AA%B3%E2%80%9D%E4%B8%89%E7%A7%8D%E5%9B%BD%E7%B1%8D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%AE%87%E6%A0%91%E7%8E%8B%E5%85%B4%E5%85%B4%EF%BC%9A%E5%BD%93%E5%89%8D%E8%8A%AF%E7%89%87%E4%BA%A7%E8%83%BD%E8%BF%9C%E8%BF%9C%E4%B8%8D%E5%A4%9F&sa=fyb_news"
     },
     {
-      "title": "巴基斯坦出兵了",
+      "title": "女飞行员称导弹锁定敌机声音最爽",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%87%BA%E5%85%B5%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E9%A3%9E%E8%A1%8C%E5%91%98%E7%A7%B0%E5%AF%BC%E5%BC%B9%E9%94%81%E5%AE%9A%E6%95%8C%E6%9C%BA%E5%A3%B0%E9%9F%B3%E6%9C%80%E7%88%BD&sa=fyb_news"
     },
     {
-      "title": "《两京十五日》大结局",
+      "title": "人民日报评88元20只“红烧小鸡”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E5%A4%A7%E7%BB%93%E5%B1%80&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%8488%E5%85%8320%E5%8F%AA%E2%80%9C%E7%BA%A2%E7%83%A7%E5%B0%8F%E9%B8%A1%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "巴航天员出舱 自己拉上拉链保暖",
+      "title": "载入史册的暖热真要来了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1+%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%BD%BD%E5%85%A5%E5%8F%B2%E5%86%8C%E7%9A%84%E6%9A%96%E7%83%AD%E7%9C%9F%E8%A6%81%E6%9D%A5%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "韩安冉前男友曝韩安冉被拘留15天",
+      "title": "拾金不昧不是拒付酬金的理由",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%9F%A9%E5%AE%89%E5%86%89%E5%89%8D%E7%94%B7%E5%8F%8B%E6%9B%9D%E9%9F%A9%E5%AE%89%E5%86%89%E8%A2%AB%E6%8B%98%E7%95%9915%E5%A4%A9&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%8B%BE%E9%87%91%E4%B8%8D%E6%98%A7%E4%B8%8D%E6%98%AF%E6%8B%92%E4%BB%98%E9%85%AC%E9%87%91%E7%9A%84%E7%90%86%E7%94%B1&sa=fyb_news"
     },
     {
-      "title": "谣言扰人心 正道定前程",
+      "title": "谣言退退退！守护一老一小网上冲浪",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%B0%A3%E8%A8%80%E6%89%B0%E4%BA%BA%E5%BF%83+%E6%AD%A3%E9%81%93%E5%AE%9A%E5%89%8D%E7%A8%8B&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%B0%A3%E8%A8%80%E9%80%80%E9%80%80%E9%80%80%EF%BC%81%E5%AE%88%E6%8A%A4%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E7%BD%91%E4%B8%8A%E5%86%B2%E6%B5%AA&sa=fyb_news"
     },
     {
-      "title": "一觉醒来3名航天员回地球了",
+      "title": "印度为何对中巴航天合作有心理落差",
       "platform": "百度热搜/头条",
-      "hot": "33624678",
-      "url": "https://www.toutiao.com/trending/7712726238955143219/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712726238955143219%22%2C%22hot_board_impr_id%22%3A%2220261130114926343DDBF72F2AD1D4E659%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A53%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E5%9B%9E%E5%9C%B0%E7%90%83%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7712726238955143219"
+      "hot": "36251858",
+      "url": "https://www.toutiao.com/trending/7713940624788950555/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713940624788950555%22%2C%22hot_board_impr_id%22%3A%22202612010028100998C99457FFF255A1A2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%B0%E5%BA%A6%E4%B8%BA%E4%BD%95%E5%AF%B9%E4%B8%AD%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%90%88%E4%BD%9C%E6%9C%89%E5%BF%83%E7%90%86%E8%90%BD%E5%B7%AE%22%7D&rank=&style_id=40132&topic_id=7713940624788950555"
     },
     {
-      "title": "巴航天员出舱自己拉上拉链保暖",
+      "title": "孙颖莎打出11比0笑了",
       "platform": "百度热搜/头条",
-      "hot": "30424867",
-      "url": "https://www.toutiao.com/trending/7713750023749520923/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713750023749520923%22%2C%22hot_board_impr_id%22%3A%2220261130114926343DDBF72F2AD1D4E659%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96%22%7D&rank=&style_id=40132&topic_id=7713750023749520923"
+      "hot": "32802037",
+      "url": "https://www.toutiao.com/trending/7713585740206358564/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713585740206358564%22%2C%22hot_board_impr_id%22%3A%22202612010028100998C99457FFF255A1A2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AD%99%E9%A2%96%E8%8E%8E%E6%89%93%E5%87%BA11%E6%AF%940%E7%AC%91%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7713585740206358564"
     },
     {
-      "title": "蓄势聚能阔步行",
+      "title": "“人工智能+交通运输”竞相创新",
       "platform": "百度热搜/头条",
-      "hot": "27529558",
-      "url": "https://www.toutiao.com/article/7713532544217612834"
+      "hot": "29680511",
+      "url": "https://www.toutiao.com/article/7713844361796108800"
     }
   ],
   "suggested_topics": [
     {
-      "title": "保护好传承好利用好非物质文化遗产",
+      "title": "习近平对法治宣传教育工作作重要指示",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "金正恩将访华",
+      "title": "捡14万戒指女生拿到酬金 失主道歉",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "坏回暖真来了 南方多省将达30度",
+      "title": "近千名大学生被卷入引流黑产",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "圆满成功！神舟二十三号返回全记录",
+      "title": "无人驾驶加速驶向现实生活",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "武汉市委书记调整",
+      "title": "8颗脐橙188元 商家称仅0.01%贵族能吃",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
