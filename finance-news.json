@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-11-30T05:24:05+08:00",
+  "updated_at": "2026-11-30T11:49:27+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3606.49,
-      "change": 129.61,
-      "pct": 3.73
+      "value": 3655.31,
+      "change": 48.82,
+      "pct": 1.35
     },
     {
       "name": "深证成指",
-      "value": 10814.02,
-      "change": 729.98,
-      "pct": 7.24
+      "value": 11067,
+      "change": 252.98,
+      "pct": 2.34
     },
     {
       "name": "创业板指",
-      "value": 2443.96,
-      "change": 254.14,
-      "pct": 11.61
+      "value": 2511.72,
+      "change": 67.76,
+      "pct": 2.77
     }
   ],
   "sectors": [
     {
+      "name": "其他数字媒体",
+      "change": 13.19
+    },
+    {
+      "name": "机床工具",
+      "change": 9.56
+    },
+    {
+      "name": "机器人",
+      "change": 9.46
+    },
+    {
       "name": "半导体设备",
-      "change": 17.6
+      "change": 8.54
+    },
+    {
+      "name": "视频媒体",
+      "change": 8.39
     },
     {
       "name": "半导体材料",
-      "change": 16.57
-    },
-    {
-      "name": "集成电路制造",
-      "change": 16.49
-    },
-    {
-      "name": "半导体",
-      "change": 15
-    },
-    {
-      "name": "电子化学品Ⅲ",
-      "change": 14.74
-    },
-    {
-      "name": "电子化学品Ⅱ",
-      "change": 14.74
+      "change": 7.63
     },
     {
       "name": "集成电路封测",
-      "change": 14.55
+      "change": 7.3
     },
     {
-      "name": "数字芯片设计",
-      "change": 14.32
+      "name": "自动化设备",
+      "change": 6.87
     }
   ],
   "macro": [],
