@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-01T00:28:15+08:00",
+  "updated_at": "2026-12-01T12:01:35+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3674.49,
-      "change": 68,
-      "pct": 1.89
+      "value": 3651.21,
+      "change": -23.28,
+      "pct": -0.63
     },
     {
       "name": "深证成指",
-      "value": 11153.74,
-      "change": 339.72,
-      "pct": 3.14
+      "value": 11021.22,
+      "change": -132.52,
+      "pct": -1.19
     },
     {
       "name": "创业板指",
-      "value": 2542.18,
-      "change": 98.22,
-      "pct": 4.02
+      "value": 2484.04,
+      "change": -58.14,
+      "pct": -2.29
     }
   ],
   "sectors": [
     {
-      "name": "其他数字媒体",
-      "change": 13.31
+      "name": "教育运营及其他",
+      "change": 9.02
     },
     {
-      "name": "半导体设备",
-      "change": 10.42
+      "name": "涂料",
+      "change": 5.82
     },
     {
-      "name": "机器人",
-      "change": 9.89
+      "name": "纺织鞋类制造",
+      "change": 4.57
     },
     {
-      "name": "机床工具",
-      "change": 9.89
+      "name": "物业管理",
+      "change": 3.67
     },
     {
-      "name": "集成电路封测",
-      "change": 8.68
+      "name": "医美耗材",
+      "change": 3.4
     },
     {
-      "name": "半导体材料",
-      "change": 8.59
+      "name": "房地产服务",
+      "change": 3.26
     },
     {
-      "name": "视频媒体",
-      "change": 8.06
+      "name": "医疗美容",
+      "change": 3.02
     },
     {
-      "name": "半导体",
-      "change": 7.6
+      "name": "房产租赁经纪",
+      "change": 2.47
     }
   ],
   "macro": [],
