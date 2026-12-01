@@ -1,81 +1,77 @@
 {
-  "updated_at": "2026-12-01T12:01:35+08:00",
+  "updated_at": "2026-12-01T19:17:57+08:00",
   "science": [
     {
-      "title": "“厄尔尼诺” 进入强度峰值期",
-      "summary": "“厄尔尼诺” 进入强度峰值期，未来几天我国大部地区气温异常偏高，中东部大部偏高 2~5℃，南方大部偏高超 8℃",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 纪念朱德同志诞辰140周年座谈会",
+      "summary": "「纪念朱德同志诞辰140周年座谈会」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "财政部：前 10 月全国国有企业营业总收入同比下",
-      "summary": "财政部：前 10 月全国国有企业营业总收入同比下降 3.2%，利润总额同比增长 1.3%",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 习近平举行仪式欢迎金正恩",
+      "summary": "「习近平举行仪式欢迎金正恩」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "11 月份中国制造业采购经理指数为 49.4%",
-      "summary": "11 月份中国制造业采购经理指数为 49.4%，景气水平略有回升，其中高技术制造业持续领跑",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · “中餐”申遗成功",
+      "summary": "「“中餐”申遗成功」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "国内航线燃油附加费再上涨：12 月 5 日起单程",
-      "summary": "国内航线燃油附加费再上涨：12 月 5 日起单程最高 150 元，800 公里及以下航线不变",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 前三季度增速4.6%怎么看",
+      "summary": "「前三季度增速4.6%怎么看」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "曝英伟达 CEO 黄仁勋为首次美国国会委员会质询高强度排练，特朗普发声力挺老黄",
-        "url": "https://www.ithome.com/1/034/872.htm",
-        "summary": "<p data-vmark=\"7fd7\">IT之家 12 月 1 日消息，据央视财经报道，当地时间 11 月 30 日，美国众议院外交事务委员会发言人表示，<strong>英伟达 CEO 黄仁勋 12 月 1 日将接受国会委员会质询</st",
+        "title": "PICO Space Pro 头显渲染图与规格曝光：采用独立计算单元设计、搭骁龙 8 Elite Gen 5 处理器",
+        "url": "https://www.ithome.com/1/035/287.htm",
+        "summary": "<p data-vmark=\"3804\">IT之家 12 月 1 日消息，PICO 下一代 VR 头显 Space Pro 将于明天发布，目前这款产品的更多渲染图及规格信息已被消息源 Nori 曝光，来源是 Muse Design Awar",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "机械革命上新三款无界 14X 轻薄本：H 365、H 449、8845HS 斗战版",
-        "url": "https://www.ithome.com/1/034/871.htm",
-        "summary": "<p data-vmark=\"676a\">IT之家 12 月 1 日消息，机械革命 (Mechevo) 现已在电商平台上架 3 款无界 14X 家族轻薄笔记本电脑新品，分别是<strong>搭载锐龙 AI 9 H 365、锐龙 7 H 44",
+        "title": "连续四个季度盈利：蔚来 2026 年三季度营收 339.6 亿元同比增长 55.8%、净利润 8.4 亿元创历史新高",
+        "url": "https://www.ithome.com/1/035/253.htm",
+        "summary": "<p data-vmark=\"dcbb\">IT之家 12 月 1 日消息，蔚来刚刚发布了最新的 2026 年第三季度财报。</p><p data-vmark=\"771b\">数据显示，公司第三季度实现经营利润 1.2 亿元、净利润 8.4 亿",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "苹果首款折叠 iPhone Duo 新特性，iOS 27.3 将支持外屏前摄解锁",
-        "url": "https://www.ithome.com/1/034/870.htm",
-        "summary": "<p data-vmark=\"8e67\">IT之家 12 月 1 日消息，消息源 @aaronp613 今天（12 月 1 日）在 X 平台发布长推文，通过挖掘 iOS 27.3 Beta 3 开发者预览版代码，发现苹果正为其首款折叠 iP",
+        "title": "上海交警启用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，部分车主称被罚 200 元、扣 3 分",
+        "url": "https://www.ithome.com/1/035/247.htm",
+        "summary": "<p data-vmark=\"6793\">IT之家 12 月 1 日消息，近期有不少网友称上海交警开始利用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，例如一位网友称自己被罚款 200 元、扣 3 分，交警向其“当面提供了龙门架摄像头拍摄",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "牛津词典 2026 年度词揭晓：AI 生成的低质量宣传内容“Slopaganda”",
-        "url": "https://www.ithome.com/1/034/869.htm",
-        "summary": "<p data-vmark=\"dfcb\">IT之家 12 月 1 日消息，Slopaganda（AI 低质宣传）获选 2026 年牛津年度词汇。这个词指利用人工智能生成低质量宣传内容，再将其大规模传播到网络上的现象。</p><p data-",
+        "title": "宜家推出全新蓝牙音箱 Kulturell，造型奇特",
+        "url": "https://www.ithome.com/1/035/240.htm",
+        "summary": "<p data-vmark=\"ee76\">IT之家 12 月 1 日消息，宜家现已在海外市场推出全新蓝牙音箱 Kulturell，造型十分奇特，<strong>售价 79.99 美元</strong><span class=\"exch-mo",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "单日大涨 15.9%，Anthropic 股价 IPO 以来首次突破 100 美元",
-        "url": "https://www.ithome.com/1/034/866.htm",
-        "summary": "<p data-vmark=\"67c8\">IT之家 12 月 1 日消息，近几周科技股大幅回调后，Anthropic 股价迎来反弹，自 IPO 以来首次突破 100 美元，与此同时，公司首席执行官达里奥 · 阿莫迪（Dario Amodei",
+        "title": "英伟达发现 Groq 3 LPX 意外适合量子计算：量子纠错解码性能接近提升 14 倍、准确率提升 5 倍",
+        "url": "https://www.ithome.com/1/035/214.htm",
+        "summary": "<p data-vmark=\"0000\">IT之家 12 月 1 日消息，英伟达在 GTC 华盛顿峰会上宣布，其 Groq 3 LPX 系统在量子纠错解码领域取得大幅突破。</p><p data-vmark=\"fbdd\">据介绍，该方案在运",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "九号电动宣布行业首发 ICCOA 两轮车数字钥匙，小米、OPPO、vivo 等手机 NFC 一碰解锁",
-        "url": "https://www.ithome.com/1/034/850.htm",
-        "summary": "<p data-vmark=\"02a8\">IT之家 12 月 1 日消息，九号电动今日宣布行业首发搭载<strong> ICCOA 两轮车数字钥匙</strong>，即将带来全新的手机与车辆互联方式。</p><p data-vmark=\"7",
+        "title": "转转就“低价回收 RTX 5090 显卡”、频繁在B站视频中投放广告致歉",
+        "url": "https://www.ithome.com/1/035/237.htm",
+        "summary": "<p data-vmark=\"e660\">IT之家 12 月 1 日消息，转转官方今日发布题为《给所有B站朋友的一封信》的长文，<strong>就近期发酵的“低价回收 RTX 5090 显卡”等争议进行回应</strong>。</p><p ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -85,84 +81,20 @@
   "mzu_briefing": {
     "items": [
       {
-        "title": "“厄尔尼诺” 进入强度峰值期",
-        "summary": "“厄尔尼诺” 进入强度峰值期，未来几天我国大部地区气温异常偏高，中东部大部偏高 2~5℃，南方大部偏高超 8℃",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
+        "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+        "url": "https://sspai.com/post/119862",
+        "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
       },
       {
-        "title": "财政部：前 10 月全国国有企业营业总收入同比下",
-        "summary": "财政部：前 10 月全国国有企业营业总收入同比下降 3.2%，利润总额同比增长 1.3%",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "11 月份中国制造业采购经理指数为 49.4%",
-        "summary": "11 月份中国制造业采购经理指数为 49.4%，景气水平略有回升，其中高技术制造业持续领跑",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "国内航线燃油附加费再上涨：12 月 5 日起单程",
-        "summary": "国内航线燃油附加费再上涨：12 月 5 日起单程最高 150 元，800 公里及以下航线不变",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "四川 12 月 1 日起上调最低工资标准：第一档",
-        "summary": "四川 12 月 1 日起上调最低工资标准：第一档调整为 2500 元，第二档调整为 2360 元",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "“医保定额报销” 政策扩围：上海覆盖药品数量增至",
-        "summary": "“医保定额报销” 政策扩围：上海覆盖药品数量增至百种，江西更新超千个品规的医保支付标准",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "2026 中国企业 500 强发布：资产总额 5",
-        "summary": "2026 中国企业 500 强发布：资产总额 505.63 万亿元，增长 9.72%；营业收入超千亿元企业 275 家，较上年增长 8 家",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "A 股 11 月收官：三大指数月线集体收阳",
-        "summary": "A 股 11 月收官：三大指数月线集体收阳，科创 50 指数涨超 22% 领跑，9 只股翻倍",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "我国高等教育男女比例基本均衡：女研究生占全部研究",
-        "summary": "我国高等教育男女比例基本均衡：女研究生占全部研究生的 49.2%，普通本专科在校生中女生占比为 49.9%",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "中国大模型周调用量已达到美国的 11.9 倍：D",
-        "summary": "中国大模型周调用量已达到美国的 11.9 倍：DeepSeek 单款模型达 100 万亿 Token 创新高",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
+        "title": "往返日本数次，这是我的东京购物地图",
+        "url": "https://sspai.com/post/119848",
+        "summary": "Hello Tokyo，下次我再带着空行李与你相见。<a href=&#34;https://sspai.com/post/119848&#34; target=&#34;_blank&#34;>查看全文</a>",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
       },
       {
         "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
@@ -195,147 +127,131 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
-        "url": "https://sspai.com/post/119669",
-        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "思维导图：要自己「画」，不要「读」别人的",
-        "url": "https://sspai.com/post/119533",
-        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
   "legal_briefing": {
     "items": [
       {
-        "title": "「泰国最大商业财团继承人身亡 仅37岁」涉及哪些法律点？",
+        "title": "「受贿2.43亿余元 叶寒冰一审被判死缓」涉及哪些法律点？",
         "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
         "source": "普法",
         "heat": "高",
-        "url": "https://m.baidu.com/s?word=%E6%B3%B0%E5%9B%BD%E6%9C%80%E5%A4%A7%E5%95%86%E4%B8%9A%E8%B4%A2%E5%9B%A2%E7%BB%A7%E6%89%BF%E4%BA%BA%E8%BA%AB%E4%BA%A1+%E4%BB%8537%E5%B2%81&sa=fyb_news"
+        "url": "https://m.baidu.com/s?word=%E5%8F%97%E8%B4%BF2.43%E4%BA%BF%E4%BD%99%E5%85%83+%E5%8F%B6%E5%AF%92%E5%86%B0%E4%B8%80%E5%AE%A1%E8%A2%AB%E5%88%A4%E6%AD%BB%E7%BC%93&sa=fyb_news"
       }
     ]
   },
   "hot_topics": [
     {
-      "title": "非遗保护传承利用的中国智慧",
+      "title": "纪念朱德同志诞辰140周年座谈会",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%9D%9E%E9%81%97%E4%BF%9D%E6%8A%A4%E4%BC%A0%E6%89%BF%E5%88%A9%E7%94%A8%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%99%BA%E6%85%A7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%BA%AA%E5%BF%B5%E6%9C%B1%E5%BE%B7%E5%90%8C%E5%BF%97%E8%AF%9E%E8%BE%B0140%E5%91%A8%E5%B9%B4%E5%BA%A7%E8%B0%88%E4%BC%9A&sa=fyb_news"
     },
     {
-      "title": "金正恩乘专列离开平壤 启程访问中国",
+      "title": "习近平举行仪式欢迎金正恩",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B9%98%E4%B8%93%E5%88%97%E7%A6%BB%E5%BC%80%E5%B9%B3%E5%A3%A4+%E5%90%AF%E7%A8%8B%E8%AE%BF%E9%97%AE%E4%B8%AD%E5%9B%BD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BE%E8%A1%8C%E4%BB%AA%E5%BC%8F%E6%AC%A2%E8%BF%8E%E9%87%91%E6%AD%A3%E6%81%A9&sa=fyb_news"
     },
     {
-      "title": "中东土豪扑向中国",
+      "title": "“中餐”申遗成功",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E4%B8%9C%E5%9C%9F%E8%B1%AA%E6%89%91%E5%90%91%E4%B8%AD%E5%9B%BD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F&sa=fyb_news"
     },
     {
-      "title": "潮见中国 看千年时序里的新故事",
+      "title": "前三季度增速4.6%怎么看",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%BD%AE%E8%A7%81%E4%B8%AD%E5%9B%BD+%E7%9C%8B%E5%8D%83%E5%B9%B4%E6%97%B6%E5%BA%8F%E9%87%8C%E7%9A%84%E6%96%B0%E6%95%85%E4%BA%8B&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%89%8D%E4%B8%89%E5%AD%A3%E5%BA%A6%E5%A2%9E%E9%80%9F4.6%25%E6%80%8E%E4%B9%88%E7%9C%8B&sa=fyb_news"
     },
     {
-      "title": "多地气温超25℃ 为什么叫“坏回暖”",
+      "title": "受贿2.43亿余元 叶寒冰一审被判死缓",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E8%B6%8525%E2%84%83+%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AB%E2%80%9C%E5%9D%8F%E5%9B%9E%E6%9A%96%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%8F%97%E8%B4%BF2.43%E4%BA%BF%E4%BD%99%E5%85%83+%E5%8F%B6%E5%AF%92%E5%86%B0%E4%B8%80%E5%AE%A1%E8%A2%AB%E5%88%A4%E6%AD%BB%E7%BC%93&sa=fyb_news"
     },
     {
-      "title": "大学生扎堆回炉读技校",
+      "title": "景区百元门票穿秋裤只要9块9",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%89%8E%E5%A0%86%E5%9B%9E%E7%82%89%E8%AF%BB%E6%8A%80%E6%A0%A1&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%99%AF%E5%8C%BA%E7%99%BE%E5%85%83%E9%97%A8%E7%A5%A8%E7%A9%BF%E7%A7%8B%E8%A3%A4%E5%8F%AA%E8%A6%819%E5%9D%979&sa=fyb_news"
     },
     {
-      "title": "婚礼前一天发现93年的新娘是86年的",
+      "title": "医生：艾滋病人可接近正常人寿命",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A9%9A%E7%A4%BC%E5%89%8D%E4%B8%80%E5%A4%A9%E5%8F%91%E7%8E%B093%E5%B9%B4%E7%9A%84%E6%96%B0%E5%A8%98%E6%98%AF86%E5%B9%B4%E7%9A%84&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%89%BE%E6%BB%8B%E7%97%85%E4%BA%BA%E5%8F%AF%E6%8E%A5%E8%BF%91%E6%AD%A3%E5%B8%B8%E4%BA%BA%E5%AF%BF%E5%91%BD&sa=fyb_news"
     },
     {
-      "title": "泰国最大商业财团继承人身亡 仅37岁",
+      "title": "12月的31℃不是“热闹”是信号",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B3%B0%E5%9B%BD%E6%9C%80%E5%A4%A7%E5%95%86%E4%B8%9A%E8%B4%A2%E5%9B%A2%E7%BB%A7%E6%89%BF%E4%BA%BA%E8%BA%AB%E4%BA%A1+%E4%BB%8537%E5%B2%81&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=12%E6%9C%88%E7%9A%8431%E2%84%83%E4%B8%8D%E6%98%AF%E2%80%9C%E7%83%AD%E9%97%B9%E2%80%9D%E6%98%AF%E4%BF%A1%E5%8F%B7&sa=fyb_news"
     },
     {
-      "title": "黄渤接不到戏？汪海林：也就你们信",
+      "title": "走路赚钱的App到底在赚谁的钱",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%BB%84%E6%B8%A4%E6%8E%A5%E4%B8%8D%E5%88%B0%E6%88%8F%EF%BC%9F%E6%B1%AA%E6%B5%B7%E6%9E%97%EF%BC%9A%E4%B9%9F%E5%B0%B1%E4%BD%A0%E4%BB%AC%E4%BF%A1&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%B5%B0%E8%B7%AF%E8%B5%9A%E9%92%B1%E7%9A%84App%E5%88%B0%E5%BA%95%E5%9C%A8%E8%B5%9A%E8%B0%81%E7%9A%84%E9%92%B1&sa=fyb_news"
     },
     {
-      "title": "2026尖叫之夜阵容持续官宣",
+      "title": "吃饭这么平常 为什么要申遗",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=2026%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E9%98%B5%E5%AE%B9%E6%8C%81%E7%BB%AD%E5%AE%98%E5%AE%A3&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%90%83%E9%A5%AD%E8%BF%99%E4%B9%88%E5%B9%B3%E5%B8%B8+%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E7%94%B3%E9%81%97&sa=fyb_news"
     },
     {
-      "title": "张雨霏拟任新职",
+      "title": "中国航展 一架从未公开亮相的无人机",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%BC%A0%E9%9B%A8%E9%9C%8F%E6%8B%9F%E4%BB%BB%E6%96%B0%E8%81%8C&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95+%E4%B8%80%E6%9E%B6%E4%BB%8E%E6%9C%AA%E5%85%AC%E5%BC%80%E4%BA%AE%E7%9B%B8%E7%9A%84%E6%97%A0%E4%BA%BA%E6%9C%BA&sa=fyb_news"
     },
     {
-      "title": "朝阳群众 朝真相出发",
+      "title": "“石门桔子含致癌物”不实",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9C%9D%E9%98%B3%E7%BE%A4%E4%BC%97+%E6%9C%9D%E7%9C%9F%E7%9B%B8%E5%87%BA%E5%8F%91&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%9F%B3%E9%97%A8%E6%A1%94%E5%AD%90%E5%90%AB%E8%87%B4%E7%99%8C%E7%89%A9%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
     },
     {
-      "title": "日本被美国敲了一笔大竹杠",
+      "title": "习近平为金正恩举行欢迎仪式",
       "platform": "百度热搜/头条",
-      "hot": "9378851",
-      "url": "https://www.toutiao.com/trending/7713742240526647337/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713742240526647337%22%2C%22hot_board_impr_id%22%3A%222026120112013011980E7A6166AD7B52AE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E8%A2%AB%E7%BE%8E%E5%9B%BD%E6%95%B2%E4%BA%86%E4%B8%80%E7%AC%94%E5%A4%A7%E7%AB%B9%E6%9D%A0%22%7D&rank=&style_id=40132&topic_id=7713742240526647337"
+      "hot": "4653021",
+      "url": "https://www.toutiao.com/article/7714250671943418383"
     },
     {
-      "title": "城市更新锻韧性",
+      "title": "南天门计划将亮相珠海航展",
       "platform": "百度热搜/头条",
-      "hot": "8486335",
-      "url": "https://www.toutiao.com/article/7713907170643690011"
+      "hot": "4210228",
+      "url": "https://www.toutiao.com/trending/7714260059413791241/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714260059413791241%22%2C%22hot_board_impr_id%22%3A%2220261201191755EB99C4E3951468CF8E7B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E5%B0%86%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%22%7D&rank=&style_id=40132&topic_id=7714260059413791241"
     },
     {
-      "title": "中国留学生将日本女子推下站台撞死",
+      "title": "十年十项中国项目列入人类非遗",
       "platform": "百度热搜/头条",
-      "hot": "7678753",
-      "url": "https://www.toutiao.com/trending/7714139349226422335/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714139349226422335%22%2C%22hot_board_impr_id%22%3A%222026120112013011980E7A6166AD7B52AE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E5%B0%86%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E6%8E%A8%E4%B8%8B%E7%AB%99%E5%8F%B0%E6%92%9E%E6%AD%BB%22%7D&rank=&style_id=40132&topic_id=7714139349226422335"
+      "hot": "3809571",
+      "url": "https://www.toutiao.com/article/7714175254456779264"
     }
   ],
   "suggested_topics": [
     {
-      "title": "非遗保护传承利用的中国智慧",
+      "title": "纪念朱德同志诞辰140周年座谈会",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "金正恩乘专列离开平壤 启程访问中国",
+      "title": "习近平举行仪式欢迎金正恩",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "中东土豪扑向中国",
+      "title": "“中餐”申遗成功",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "潮见中国 看千年时序里的新故事",
+      "title": "前三季度增速4.6%怎么看",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "多地气温超25℃ 为什么叫“坏回暖”",
+      "title": "受贿2.43亿余元 叶寒冰一审被判死缓",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
