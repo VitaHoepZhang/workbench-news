@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-02T07:23:13+08:00",
+  "updated_at": "2026-12-02T19:54:14+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3653.22,
-      "change": -21.27,
-      "pct": -0.58
+      "value": 3667.76,
+      "change": 14.54,
+      "pct": 0.4
     },
     {
       "name": "深证成指",
-      "value": 11001.46,
-      "change": -152.28,
-      "pct": -1.37
+      "value": 11062.43,
+      "change": 60.97,
+      "pct": 0.55
     },
     {
       "name": "创业板指",
-      "value": 2469.09,
-      "change": -73.09,
-      "pct": -2.88
+      "value": 2484.3,
+      "change": 15.21,
+      "pct": 0.62
     }
   ],
   "sectors": [
     {
-      "name": "稀土",
-      "change": 10
+      "name": "横向通用软件",
+      "change": 5.79
     },
     {
-      "name": "磁性材料",
-      "change": 8.78
+      "name": "其他数字媒体",
+      "change": 5.14
     },
     {
-      "name": "教育运营及其他",
-      "change": 7.77
+      "name": "通信应用增值服务",
+      "change": 4.78
     },
     {
-      "name": "钨",
-      "change": 6.17
+      "name": "IT服务Ⅲ",
+      "change": 4.75
     },
     {
-      "name": "钴",
-      "change": 6.08
+      "name": "IT服务Ⅱ",
+      "change": 4.75
     },
     {
       "name": "涂料",
-      "change": 5.15
+      "change": 4.61
     },
     {
-      "name": "纺织鞋类制造",
-      "change": 4.46
+      "name": "通信工程及服务",
+      "change": 4.47
     },
     {
-      "name": "物业管理",
-      "change": 4.2
+      "name": "超市",
+      "change": 4.4
     }
   ],
   "macro": [],
