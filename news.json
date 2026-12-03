@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:58:55+08:00",
+  "updated_at": "2026-12-04T05:53:15+08:00",
   "science": [
     {
       "title": "今日热点速览 · 总书记多次引用这句诗",
@@ -29,6 +29,30 @@
   "tech_briefing": {
     "items": [
       {
+        "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
+        "url": "https://www.ithome.com/1/036/673.htm",
+        "summary": "<p data-vmark=\"6be9\">IT之家 12 月 4 日消息，EA《钢铁侠》游戏今日凌晨释出首支正式预告。</p><p style=\"text-align: center;\" data-vmark=\"203e\"><a href=",
+        "source": "IT之家",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
+        "url": "https://www.ithome.com/1/036/671.htm",
+        "summary": "<p data-vmark=\"0000\">IT之家 12 月 4 日消息，Epic 游戏商城本周免费赠送的游戏为《Strange Antiquities》，玩家现可前往 Epic 游戏商城领取。</p><p data-vmark=\"0001",
+        "source": "IT之家",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
+        "url": "https://www.ithome.com/1/036/669.htm",
+        "summary": "<p data-vmark=\"0000\">IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高",
+        "source": "IT之家",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
         "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
         "url": "https://www.ithome.com/1/036/668.htm",
         "summary": "<p data-vmark=\"3f93\">IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布，<strong>绿联 NAS 私有云正式接入鸿蒙生态，移动端 &amp; 电脑端均可搜索下载「绿联云」应用</strong>，适配 H",
@@ -48,30 +72,6 @@
         "title": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里",
         "url": "https://www.ithome.com/1/036/657.htm",
         "summary": "<p data-vmark=\"03e8\">IT之家 12 月 3 日消息，华为智能汽车解决方案 BU 官方微博今日正式发布华为乾崑 11 月安全出行报告。</p><p style=\"text-align: center;\" data-vma",
-        "source": "IT之家",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》",
-        "url": "https://www.ithome.com/1/036/648.htm",
-        "summary": "<p data-vmark=\"6232\">IT之家 12 月 3 日消息，据《卫报》今天报道，欧盟指控 Meta 公司未能有效打击诈骗广告，导致 Facebook、Instagram 等平台的用户面临严重经济损失风险。</p><p styl",
-        "source": "IT之家",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "微信安卓版 8.0.81 最新官方内测版下载发布",
-        "url": "https://www.ithome.com/1/036/647.htm",
-        "summary": "<p data-vmark=\"0000\"> IT之家 12 月 3 日消息，微信安卓平台迎来了 8.0.81 测试版更新，本次更新安装包文件详细信息如下：</p> <table> <tbody class=\"weixin-file\"> <t",
-        "source": "IT之家",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电",
-        "url": "https://www.ithome.com/1/036/646.htm",
-        "summary": "<p data-vmark=\"7977\">IT之家 12 月 3 日消息，华为 WATCH 6 系列智能手表已开启鸿蒙 <strong>HarmonyOS 7.0.0.115 SP15</strong> 版本升级推送，系统包大小约 704.",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -133,11 +133,22 @@
   "legal_briefing": {
     "items": [
       {
-        "title": "「奈雪的茶创始人夫妇已申报缴纳个税」涉及哪些法律点？",
-        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
+        "title": "被裁员，经济补偿 N / N+1 / 2N 怎么算？",
+        "summary": "经济补偿按工作年限算：每满一年一个月工资（N）；无过失性辞退未提前 30 天通知加一个月（N+1）；违法解除按二倍（2N）。",
         "source": "普法",
-        "heat": "高",
-        "url": "https://m.baidu.com/s?word=%E5%A5%88%E9%9B%AA%E7%9A%84%E8%8C%B6%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A4%AB%E5%A6%87%E5%B7%B2%E7%94%B3%E6%8A%A5%E7%BC%B4%E7%BA%B3%E4%B8%AA%E7%A8%8E&sa=fyb_news"
+        "heat": "高"
+      },
+      {
+        "title": "买到问题商品，消费者维权的 3 条路",
+        "summary": "先与商家协商；协商不成可向 12315 投诉；数额较大可起诉。网购 7 天无理由退货是法定权利。",
+        "source": "普法",
+        "heat": "高"
+      },
+      {
+        "title": "加班费三档标准：1.5 / 2 / 3 倍",
+        "summary": "工作日延时 150%、休息日不补休 200%、法定节假日 300%。保留加班记录是维权关键证据。",
+        "source": "普法",
+        "heat": "高"
       }
     ]
   },
@@ -179,16 +190,10 @@
       "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%85%AB%E6%AD%A5%E8%B5%B6%E8%9D%89%E2%80%9D%E6%AD%A5%E6%B3%95%E8%B5%B0%E7%BA%A2&sa=fyb_news"
     },
     {
-      "title": "“最美大众”正式停产",
+      "title": "西部第一大省再迎新机场",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%9C%80%E7%BE%8E%E5%A4%A7%E4%BC%97%E2%80%9D%E6%AD%A3%E5%BC%8F%E5%81%9C%E4%BA%A7&sa=fyb_news"
-    },
-    {
-      "title": "李一桐塑料袋飞天舞惊艳全场",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9D%8E%E4%B8%80%E6%A1%90%E5%A1%91%E6%96%99%E8%A2%8B%E9%A3%9E%E5%A4%A9%E8%88%9E%E6%83%8A%E8%89%B3%E5%85%A8%E5%9C%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA&sa=fyb_news"
     },
     {
       "title": "张展硕破世界纪录夺冠",
@@ -197,16 +202,22 @@
       "url": "https://m.baidu.com/s?word=%E5%BC%A0%E5%B1%95%E7%A1%95%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E5%86%A0&sa=fyb_news"
     },
     {
-      "title": "吴孟达遗作《骗我一辈子》定档跨年",
+      "title": "“短途蹭饭商务座”将成历史",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AD%9F%E8%BE%BE%E9%81%97%E4%BD%9C%E3%80%8A%E9%AA%97%E6%88%91%E4%B8%80%E8%BE%88%E5%AD%90%E3%80%8B%E5%AE%9A%E6%A1%A3%E8%B7%A8%E5%B9%B4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%9F%AD%E9%80%94%E8%B9%AD%E9%A5%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E2%80%9D%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2&sa=fyb_news"
     },
     {
-      "title": "奈雪的茶创始人夫妇已申报缴纳个税",
+      "title": "金正恩参观天津随行人员一路记笔记",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A5%88%E9%9B%AA%E7%9A%84%E8%8C%B6%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A4%AB%E5%A6%87%E5%B7%B2%E7%94%B3%E6%8A%A5%E7%BC%B4%E7%BA%B3%E4%B8%AA%E7%A8%8E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E9%9A%8F%E8%A1%8C%E4%BA%BA%E5%91%98%E4%B8%80%E8%B7%AF%E8%AE%B0%E7%AC%94%E8%AE%B0&sa=fyb_news"
+    },
+    {
+      "title": "金正恩逛天津 满满的松弛感",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E9%80%9B%E5%A4%A9%E6%B4%A5+%E6%BB%A1%E6%BB%A1%E7%9A%84%E6%9D%BE%E5%BC%9B%E6%84%9F&sa=fyb_news"
     },
     {
       "title": "河南一地猪瘟致大量生猪死亡？不实",
@@ -217,19 +228,19 @@
     {
       "title": "日本右翼在中使馆外闹事高喊辱华口号",
       "platform": "百度热搜/头条",
-      "hot": "21252539",
-      "url": "https://www.toutiao.com/trending/7715065021989916196/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715065021989916196%22%2C%22hot_board_impr_id%22%3A%22202612032358534FAC6BE85B6A449963AC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9C%A8%E4%B8%AD%E4%BD%BF%E9%A6%86%E5%A4%96%E9%97%B9%E4%BA%8B%E9%AB%98%E5%96%8A%E8%BE%B1%E5%8D%8E%E5%8F%A3%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7715065021989916196"
+      "hot": "22781977",
+      "url": "https://www.toutiao.com/trending/7715065021989916196/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715065021989916196%22%2C%22hot_board_impr_id%22%3A%2220261204055314ABC8DDF92FF413E2CC74%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9C%A8%E4%B8%AD%E4%BD%BF%E9%A6%86%E5%A4%96%E9%97%B9%E4%BA%8B%E9%AB%98%E5%96%8A%E8%BE%B1%E5%8D%8E%E5%8F%A3%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7715065021989916196"
     },
     {
       "title": "40秒回顾那威生平",
       "platform": "百度热搜/头条",
-      "hot": "19230093",
-      "url": "https://www.toutiao.com/trending/7715075335154306570/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715075335154306570%22%2C%22hot_board_impr_id%22%3A%22202612032358534FAC6BE85B6A449963AC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2240%E7%A7%92%E5%9B%9E%E9%A1%BE%E9%82%A3%E5%A8%81%E7%94%9F%E5%B9%B3%22%7D&rank=&style_id=40132&topic_id=7715075335154306570"
+      "hot": "20613985",
+      "url": "https://www.toutiao.com/trending/7715075335154306570/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715075335154306570%22%2C%22hot_board_impr_id%22%3A%2220261204055314ABC8DDF92FF413E2CC74%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2240%E7%A7%92%E5%9B%9E%E9%A1%BE%E9%82%A3%E5%A8%81%E7%94%9F%E5%B9%B3%22%7D&rank=&style_id=40132&topic_id=7715075335154306570"
     },
     {
       "title": "“冰雪+”乘数效应持续释放",
       "platform": "百度热搜/头条",
-      "hot": "17400107",
+      "hot": "18652305",
       "url": "https://www.toutiao.com/article/7714993068029592083"
     }
   ],
