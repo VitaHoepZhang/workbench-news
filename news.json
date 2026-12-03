@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-03T01:55:05+08:00",
+  "updated_at": "2026-12-03T12:30:57+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 读懂中国关键要读懂中国共产党",
-      "summary": "「读懂中国关键要读懂中国共产党」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "秦始皇陵陪葬墓出土铁质鳞甲胸甲",
+      "summary": "秦始皇陵陪葬墓出土铁质鳞甲胸甲，或为中国目前已知最早的完整铁质鳞甲胸甲实例",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 华为超6.1万名员工工资升一等",
-      "summary": "「华为超6.1万名员工工资升一等」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "联合国报告：2025 年中国人类发展指数达到 0",
+      "summary": "联合国报告：2025 年中国人类发展指数达到 0.813，位列全球第 74 位，首次迈入 “极高人类发展水平”",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 沈晓明被查",
-      "summary": "「沈晓明被查」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "12306 购票新增 “不分配静音车厢” 选项！",
+      "summary": "12306 购票新增 “不分配静音车厢” 选项！勾选后若仅剩静音席购票无法成功，网友：太听劝了",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 这四座城承载读懂中国的时间坐标",
-      "summary": "「这四座城承载读懂中国的时间坐标」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "广东明确推动延长婚假时长",
+      "summary": "广东明确推动延长婚假时长，优化调整育儿补贴标准，目前广东婚假仍为 3 天‌",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
-        "url": "https://www.ithome.com/1/036/051.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 3 日消息，谷歌正式推出 <strong>Gemini 4 Live</strong> 与 <strong>Gemini 4 Live Translate</strong>，两款",
+        "title": "Epic《堡垒之夜》官宣支持 Linux，已在 Fedora、Ubuntu 等系统完成测试",
+        "url": "https://www.ithome.com/1/036/230.htm",
+        "summary": "<p data-vmark=\"7e69\">IT之家 12 月 3 日消息，继当地时间 2 日，Epic Games 宣布，《堡垒之夜》Windows 版现已支持<strong>通过 Valve 的 Proton 兼容层在 Linux 系统上",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
-        "url": "https://www.ithome.com/1/036/049.htm",
-        "summary": "<p data-vmark=\"a7d6\">IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。</p><p style=\"text-align: center;\" da",
+        "title": "TCL 华星、UDC 续签长期 OLED 材料与技术合作协议",
+        "url": "https://www.ithome.com/1/036/229.htm",
+        "summary": "<p data-vmark=\"8427\">IT之家 12 月 3 日消息，OLED 材料与技术企业 Universal Display Corporation (UDC) 当地时间本月 2 日宣布与 TCL 华星签署新的长期 OLED 材料",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
-        "url": "https://www.ithome.com/1/036/048.htm",
-        "summary": "<p data-vmark=\"0118\">IT之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。</p><p data-vmark=\"27b6\" st",
+        "title": "特斯拉 FSD v15.0.2 开启推送，有望优化泊车功能",
+        "url": "https://www.ithome.com/1/036/228.htm",
+        "summary": "<p data-vmark=\"e9c7\">IT之家 12 月 3 日消息，特斯拉已提前开始推送 FSD（监督版）v15.0.2，该版本包含在软件更新 2026.38.6.12 中。</p><p style=\"text-align: cent",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松",
-        "url": "https://www.ithome.com/1/036/047.htm",
-        "summary": "<p data-vmark=\"5190\">IT之家 12 月 2 日消息，在华为今天的“鸿蒙生态集体大功连表彰大会”上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表了题为《山花烂漫，万紫千红》主题讲话。</p><p s",
+        "title": "微软纳德拉发话：Win11 先修更新、驱动和性能，再谈 AI",
+        "url": "https://www.ithome.com/1/036/227.htm",
+        "summary": "<p data-vmark=\"1f3f\">IT之家 12 月 3 日消息，科技媒体 Windows Latest 昨日（12 月 2 日）发布博文，报道称微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）定调 Windows 1",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
-        "url": "https://www.ithome.com/1/036/046.htm",
-        "summary": "<p data-vmark=\"644d\">IT之家 12 月 2 日消息，欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。</p><p data-vmark=\"c2f2\">欧盟委员会表示，",
+        "title": "AOC 推出 AG277UXW 显示器：27\" UHD 160Hz 双模，白色机身，圆偏振光护眼",
+        "url": "https://www.ithome.com/1/036/225.htm",
+        "summary": "<p data-vmark=\"8c13\">IT之家 12 月 3 日消息，AOC 本月 1 日上线了 AG277UXW 显示器。该型号拥有白色机身，搭载 27\" <strong>UHD 160Hz</strong> / <strong>FH",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时",
-        "url": "https://www.ithome.com/1/036/045.htm",
-        "summary": "<p data-vmark=\"326f\">IT之家 12 月 2 日消息，《地铁 2039》确认开发完成，进入压盘阶段。IGN 今日公布了一段长达 18 分钟的《地铁 2039》独家实机演示。</p><p style=\"text-align",
+        "title": "豆包工作向企业开放“AI 同事”，支持团队共用智能体、协同开展工作",
+        "url": "https://www.ithome.com/1/036/224.htm",
+        "summary": "<p data-vmark=\"ae90\">IT之家 12 月 3 日消息，今天（3 日）上午，豆包工作宣布向企业客户正式开放“AI 同事”功能。企业可在飞书中创建团队共用的 AI 智能体，让它以<strong>独立身份参与协作、执行任务</",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,94 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "秦始皇陵陪葬墓出土铁质鳞甲胸甲",
+        "summary": "秦始皇陵陪葬墓出土铁质鳞甲胸甲，或为中国目前已知最早的完整铁质鳞甲胸甲实例",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "联合国报告：2025 年中国人类发展指数达到 0",
+        "summary": "联合国报告：2025 年中国人类发展指数达到 0.813，位列全球第 74 位，首次迈入 “极高人类发展水平”",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "12306 购票新增 “不分配静音车厢” 选项！",
+        "summary": "12306 购票新增 “不分配静音车厢” 选项！勾选后若仅剩静音席购票无法成功，网友：太听劝了",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "广东明确推动延长婚假时长",
+        "summary": "广东明确推动延长婚假时长，优化调整育儿补贴标准，目前广东婚假仍为 3 天‌",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "体育总局：着力推动 “三大球” 改革振兴",
+        "summary": "体育总局：着力推动 “三大球” 改革振兴，积极调动社会力量参与 “三大球” 发展",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "9 部门：到 2030 年将建成一批 “人工智能",
+        "summary": "9 部门：到 2030 年将建成一批 “人工智能 + 城市治理” 标志性创新工程",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "A 股 11 月新开户数回升至 201 万户",
+        "summary": "A 股 11 月新开户数回升至 201 万户，环比增长 34.13%，机构新开户数同比增逾六成",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "96 岁 “股神” 巴菲特离世：60 年创造 6",
+        "summary": "96 岁 “股神” 巴菲特离世：60 年创造 6.1 万倍回报，个人财富约 1600 亿美元，仅留 0.5% 给三个孩子",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "上海年度入境游客首破千万",
+        "summary": "上海年度入境游客首破千万，成为全国首个年入境游客量迈过千万门槛的城市",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "前 11 个月中国大陆往返日本航班量为 5844",
+        "summary": "前 11 个月中国大陆往返日本航班量为 58447 班次，较 2025 年同期下降 52.9%",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+        "url": "https://sspai.com/post/119930",
+        "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。<a href=&#34;https://sspai.com/post/119930&#34; target=&#34;_bl",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
         "url": "https://sspai.com/post/119918",
@@ -119,153 +211,142 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "往返日本数次，这是我的东京购物地图",
-        "url": "https://sspai.com/post/119848",
-        "summary": "Hello Tokyo，下次我再带着空行李与你相见。<a href=&#34;https://sspai.com/post/119848&#34; target=&#34;_blank&#34;>查看全文</a>",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
   "legal_briefing": {
     "items": [
       {
-        "title": "「华为超6.1万名员工工资升一等」涉及哪些法律点？",
-        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
+        "title": "被裁员，经济补偿 N / N+1 / 2N 怎么算？",
+        "summary": "经济补偿按工作年限算：每满一年一个月工资（N）；无过失性辞退未提前 30 天通知加一个月（N+1）；违法解除按二倍（2N）。",
         "source": "普法",
-        "heat": "高",
-        "url": "https://m.baidu.com/s?word=%E5%8D%8E%E4%B8%BA%E8%B6%856.1%E4%B8%87%E5%90%8D%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89&sa=fyb_news"
+        "heat": "高"
       },
       {
-        "title": "「杭州女子48元租到58平廉租房」涉及哪些法律点？",
-        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
+        "title": "买到问题商品，消费者维权的 3 条路",
+        "summary": "先与商家协商；协商不成可向 12315 投诉；数额较大可起诉。网购 7 天无理由退货是法定权利。",
         "source": "普法",
-        "heat": "高",
-        "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E5%A5%B3%E5%AD%9048%E5%85%83%E7%A7%9F%E5%88%B058%E5%B9%B3%E5%BB%89%E7%A7%9F%E6%88%BF&sa=fyb_news"
+        "heat": "高"
       },
       {
-        "title": "「50亿“诈骗”案宣判 金龙鱼：坚决不认」涉及哪些法律点？",
-        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
+        "title": "加班费三档标准：1.5 / 2 / 3 倍",
+        "summary": "工作日延时 150%、休息日不补休 200%、法定节假日 300%。保留加班记录是维权关键证据。",
         "source": "普法",
-        "heat": "高",
-        "url": "https://m.baidu.com/s?word=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4&sa=fyb_news"
+        "heat": "高"
       }
     ]
   },
   "hot_topics": [
     {
-      "title": "读懂中国关键要读懂中国共产党",
+      "title": "总书记关心非遗保护传承的故事",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%85%B3%E5%BF%83%E9%9D%9E%E9%81%97%E4%BF%9D%E6%8A%A4%E4%BC%A0%E6%89%BF%E7%9A%84%E6%95%85%E4%BA%8B&sa=fyb_news"
     },
     {
-      "title": "华为超6.1万名员工工资升一等",
+      "title": "全面推行中小学教师交流轮岗",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%8D%8E%E4%B8%BA%E8%B6%856.1%E4%B8%87%E5%90%8D%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97&sa=fyb_news"
     },
     {
-      "title": "沈晓明被查",
+      "title": "张雪峰公司现状曝光",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89&sa=fyb_news"
     },
     {
-      "title": "这四座城承载读懂中国的时间坐标",
+      "title": "我国残疾人文化体育生活日益丰富",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%88%91%E5%9B%BD%E6%AE%8B%E7%96%BE%E4%BA%BA%E6%96%87%E5%8C%96%E4%BD%93%E8%82%B2%E7%94%9F%E6%B4%BB%E6%97%A5%E7%9B%8A%E4%B8%B0%E5%AF%8C&sa=fyb_news"
     },
     {
-      "title": "杭州女子48元租到58平廉租房",
+      "title": "冷暖将大逆转",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E5%A5%B3%E5%AD%9048%E5%85%83%E7%A7%9F%E5%88%B058%E5%B9%B3%E5%BB%89%E7%A7%9F%E6%88%BF&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%86%B7%E6%9A%96%E5%B0%86%E5%A4%A7%E9%80%86%E8%BD%AC&sa=fyb_news"
     },
     {
-      "title": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
+      "title": "深圳卫健委提醒减少接触购物小票",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E5%8D%AB%E5%81%A5%E5%A7%94%E6%8F%90%E9%86%92%E5%87%8F%E5%B0%91%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8&sa=fyb_news"
     },
     {
-      "title": "杨毅硬刚篮协",
+      "title": "悉尼华人一家四口24小时内相继离世",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%82%89%E5%B0%BC%E5%8D%8E%E4%BA%BA%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A324%E5%B0%8F%E6%97%B6%E5%86%85%E7%9B%B8%E7%BB%A7%E7%A6%BB%E4%B8%96&sa=fyb_news"
     },
     {
-      "title": "中国“机器狼群”亮相珠海航展",
+      "title": "混团世界杯：中国vs克罗地亚",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E2%80%9C%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%BE%A4%E2%80%9D%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E4%B8%AD%E5%9B%BDvs%E5%85%8B%E7%BD%97%E5%9C%B0%E4%BA%9A&sa=fyb_news"
     },
     {
-      "title": "国产取暖小家电在西班牙火了",
+      "title": "三巨头休战 76人爆冷大胜掘金",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%89%E5%B7%A8%E5%A4%B4%E4%BC%91%E6%88%98+76%E4%BA%BA%E7%88%86%E5%86%B7%E5%A4%A7%E8%83%9C%E6%8E%98%E9%87%91&sa=fyb_news"
     },
     {
-      "title": "“谢娜盗图”引热议 摄影师致歉",
+      "title": "谢娜全平台删除争议AI图",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE+%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE&sa=fyb_news"
     },
     {
-      "title": "中办、国办：中小学生每天一节体育课",
+      "title": "歼-10CE挂上了“神秘导弹”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%8A%9E%E3%80%81%E5%9B%BD%E5%8A%9E%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%AF%8F%E5%A4%A9%E4%B8%80%E8%8A%82%E4%BD%93%E8%82%B2%E8%AF%BE&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%AD%BC-10CE%E6%8C%82%E4%B8%8A%E4%BA%86%E2%80%9C%E7%A5%9E%E7%A7%98%E5%AF%BC%E5%BC%B9%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "“金沙江畔有人偷拆成昆铁路”不实",
+      "title": "金融监管部门要求提前退保？假",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%87%91%E6%B2%99%E6%B1%9F%E7%95%94%E6%9C%89%E4%BA%BA%E5%81%B7%E6%8B%86%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%EF%BC%9F%E5%81%87&sa=fyb_news"
     },
     {
-      "title": "DeepSeek交出国产芯片最需要的命脉",
+      "title": "“中国创新”出海记",
       "platform": "百度热搜/头条",
-      "hot": "38349159",
-      "url": "https://www.toutiao.com/trending/7714661238466154038/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714661238466154038%22%2C%22hot_board_impr_id%22%3A%2220261203015503F93C60050F3F93EFA712%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22DeepSeek%E4%BA%A4%E5%87%BA%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E6%9C%80%E9%9C%80%E8%A6%81%E7%9A%84%E5%91%BD%E8%84%89%22%7D&rank=&style_id=40132&topic_id=7714661238466154038"
+      "hot": "14493967",
+      "url": "https://www.toutiao.com/article/7714695933857940031"
     },
     {
-      "title": "湖南省委原书记沈晓明被查",
+      "title": "金正恩在天津夜游海河",
       "platform": "百度热搜/头条",
-      "hot": "34699754",
-      "url": "https://www.toutiao.com/trending/7714674896651075603/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714674896651075603%22%2C%22hot_board_impr_id%22%3A%2220261203015503F93C60050F3F93EFA712%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5%22%7D&rank=&style_id=40132&topic_id=7714674896651075603"
+      "hot": "13114683",
+      "url": "https://www.toutiao.com/article/7714862184412480063"
     },
     {
-      "title": "文明交通 共启新程",
+      "title": "北京交通大学原校长余祖俊主动投案",
       "platform": "百度热搜/头条",
-      "hot": "31397636",
-      "url": "https://www.toutiao.com/article/7714646789705499179"
+      "hot": "11866656",
+      "url": "https://www.toutiao.com/trending/7714890397729931785/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714890397729931785%22%2C%22hot_board_impr_id%22%3A%2220261203123055427E692544C1ECEE667D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8C%97%E4%BA%AC%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%E5%8E%9F%E6%A0%A1%E9%95%BF%E4%BD%99%E7%A5%96%E4%BF%8A%E4%B8%BB%E5%8A%A8%E6%8A%95%E6%A1%88%22%7D&rank=&style_id=40132&topic_id=7714890397729931785"
     }
   ],
   "suggested_topics": [
     {
-      "title": "读懂中国关键要读懂中国共产党",
+      "title": "总书记关心非遗保护传承的故事",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "华为超6.1万名员工工资升一等",
+      "title": "全面推行中小学教师交流轮岗",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "沈晓明被查",
+      "title": "张雪峰公司现状曝光",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "这四座城承载读懂中国的时间坐标",
+      "title": "我国残疾人文化体育生活日益丰富",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "杭州女子48元租到58平廉租房",
+      "title": "冷暖将大逆转",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
