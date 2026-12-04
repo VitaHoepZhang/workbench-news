@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-04T19:20:19+08:00",
+  "updated_at": "2026-12-05T05:32:35+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 誓言铮铮 重温这神圣一刻",
-      "summary": "「誓言铮铮 重温这神圣一刻」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 山不再高 路不再长",
+      "summary": "「山不再高 路不再长」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 未来10年 孩子要往这些方向培养",
-      "summary": "「未来10年 孩子要往这些方向培养」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 中小学幼儿园全面设置公安机关护学岗",
+      "summary": "「中小学幼儿园全面设置公安机关护学岗」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 降温可超20℃！多地气温大跳水",
-      "summary": "「降温可超20℃！多地气温大跳水」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 蔡天凤丈夫和继父听到裁决失声痛哭",
+      "summary": "「蔡天凤丈夫和继父听到裁决失声痛哭」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 中国的三张“身份牌”亮了",
-      "summary": "「中国的三张“身份牌”亮了」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 从“世界工厂”到“方案提供者”",
+      "summary": "「从“世界工厂”到“方案提供者”」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     }
@@ -29,49 +29,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "广汽集团：2026 年 11 月汽车销量 12.56 万辆，同比下降 30.11%",
-        "url": "https://www.ithome.com/1/037/239.htm",
-        "summary": "<p data-vmark=\"eddc\">IT之家 12 月 4 日消息，广汽集团今日发布 11 月份产销快报，11 月汽车产量为 140,883 辆，同比下降 24.85%，本年累计产量为 1,457,878 辆，同比下降 7.68%；1",
+        "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+        "url": "https://www.ithome.com/1/037/316.htm",
+        "summary": "<p data-vmark=\"2383\">IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。</p",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "迄今最详细银河系地图数据公布：28 亿颗天体，距离地球最近黑洞只有 650 光年",
-        "url": "https://www.ithome.com/1/037/237.htm",
-        "summary": "<p data-vmark=\"381f\">IT之家 12 月 4 日消息，欧洲空间局（ESA）于当地时间 12 月 2 日发布了盖亚（Gaia）空间望远镜第四批观测数据（DR4），首次集中公开该任务的主体观测成果。</p><p style=",
+        "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+        "url": "https://www.ithome.com/1/037/315.htm",
+        "summary": "<p data-vmark=\"dd85\">IT之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（Divinity）打造更加开放、复杂的世界交互系统。</p><p data-vmark=\"e484\">拉瑞安创始人兼 CEO 斯温 ·",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070",
-        "url": "https://www.ithome.com/1/037/236.htm",
-        "summary": "<p data-vmark=\"6f5d\">IT之家 12 月 4 日消息，联想来酷斗战者今日宣布，斗战者战 7000P 锐龙版 2026 笔记本开售，<strong>售价 12999 元</strong>，国补到手价 11499 元。</p",
+        "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
+        "url": "https://www.ithome.com/1/037/314.htm",
+        "summary": "<p data-vmark=\"7157\">IT之家 12 月 5 日消息，自 2026 年 12 月 5 日起，国内航线旅客运输燃油附加费征收标准调整。</p><p data-vmark=\"8ca8\">对于出票日期自 2026 年 12 月",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "比亚迪巴西工厂员工规模突破 1 万人，累计下线新能源车 16 万辆",
-        "url": "https://www.ithome.com/1/037/234.htm",
-        "summary": "<p data-vmark=\"33f6\">IT之家 12 月 4 日消息，比亚迪汽车发文宣布，当地时间 12 月 2 日，比亚迪巴西工厂员工规模突破 1 万人，累计下线新能源汽车 16 万辆。</p><p style=\"text-align",
+        "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
+        "url": "https://www.ithome.com/1/037/313.htm",
+        "summary": "<p data-vmark=\"e95a\" style=\"text-align: left;\">IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
-        "url": "https://www.ithome.com/1/037/232.htm",
-        "summary": "<p data-vmark=\"8af9\">IT之家 12 月 4 日消息，Intel（英特尔）将于明年推出第 4 代酷睿 Ultra \"Nova Lake\" 处理器，而华擎 (ASRock) 的主板产品线中正好有 Phantom Gamin",
+        "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
+        "url": "https://www.ithome.com/1/037/312.htm",
+        "summary": "<p data-vmark=\"4efd\">IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。</p><p data-vmark=\"8374\">大部分财经媒体认为，此次市场抛售与英伟达公",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系",
-        "url": "https://www.ithome.com/1/037/209.htm",
-        "summary": "<p data-vmark=\"1efd\">IT之家 12 月 4 日消息，字节旗下扣子宣布，12 月 11 日起，<strong>扣子将正式升级为 TRAE 轻量版</strong>，网页、客户端和 App 将同步启用全新名称与品牌标识。<",
+        "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+        "url": "https://www.ithome.com/1/037/311.htm",
+        "summary": "<p data-vmark=\"b656\">IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。</p><p dat",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +80,14 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "本周看什么 | 最近值得一看的 9 部作品",
+        "url": "https://sspai.com/post/120038",
+        "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...<a href=&#34;ht",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
         "url": "https://sspai.com/post/119145",
@@ -119,14 +127,6 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
-        "url": "https://sspai.com/post/119957",
-        "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。<a href=&#34;https://sspai.com/post/119957&#34; target=&#34;_blank&#34;>查看全文</a>",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
@@ -154,10 +154,46 @@
   },
   "hot_topics": [
     {
-      "title": "誓言铮铮 重温这神圣一刻",
+      "title": "山不再高 路不再长",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%AA%93%E8%A8%80%E9%93%AE%E9%93%AE+%E9%87%8D%E6%B8%A9%E8%BF%99%E7%A5%9E%E5%9C%A3%E4%B8%80%E5%88%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98+%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF&sa=fyb_news"
+    },
+    {
+      "title": "中小学幼儿园全面设置公安机关护学岗",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news"
+    },
+    {
+      "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD&sa=fyb_news"
+    },
+    {
+      "title": "从“世界工厂”到“方案提供者”",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "title": "老外吃中餐吃成了“老内”",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E8%80%81%E5%A4%96%E5%90%83%E4%B8%AD%E9%A4%90%E5%90%83%E6%88%90%E4%BA%86%E2%80%9C%E8%80%81%E5%86%85%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "title": "明星火锅店贤合庄成失信被执行人",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E6%98%8E%E6%98%9F%E7%81%AB%E9%94%85%E5%BA%97%E8%B4%A4%E5%90%88%E5%BA%84%E6%88%90%E5%A4%B1%E4%BF%A1%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA&sa=fyb_news"
+    },
+    {
+      "title": "双枪机器人出枪",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA&sa=fyb_news"
     },
     {
       "title": "未来10年 孩子要往这些方向培养",
@@ -166,58 +202,22 @@
       "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
     },
     {
-      "title": "降温可超20℃！多地气温大跳水",
+      "title": "一到睡前就忍不住想吃东西怎么办",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%99%8D%E6%B8%A9%E5%8F%AF%E8%B6%8520%E2%84%83%EF%BC%81%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E5%A4%A7%E8%B7%B3%E6%B0%B4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news"
     },
     {
-      "title": "中国的三张“身份牌”亮了",
+      "title": "中国游客接连失联 泰警方发保护措施",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%89%E5%BC%A0%E2%80%9C%E8%BA%AB%E4%BB%BD%E7%89%8C%E2%80%9D%E4%BA%AE%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94+%E6%B3%B0%E8%AD%A6%E6%96%B9%E5%8F%91%E4%BF%9D%E6%8A%A4%E6%8E%AA%E6%96%BD&sa=fyb_news"
     },
     {
-      "title": "微信读书回应大量账号被封",
+      "title": "《没那么简单》版税16年前就入账6060万",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6%E5%9B%9E%E5%BA%94%E5%A4%A7%E9%87%8F%E8%B4%A6%E5%8F%B7%E8%A2%AB%E5%B0%81&sa=fyb_news"
-    },
-    {
-      "title": "87版《红楼梦》遭低俗改编",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=87%E7%89%88%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E9%81%AD%E4%BD%8E%E4%BF%97%E6%94%B9%E7%BC%96&sa=fyb_news"
-    },
-    {
-      "title": "歼-20A一出场就是满屏压迫感",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%AD%BC-20A%E4%B8%80%E5%87%BA%E5%9C%BA%E5%B0%B1%E6%98%AF%E6%BB%A1%E5%B1%8F%E5%8E%8B%E8%BF%AB%E6%84%9F&sa=fyb_news"
-    },
-    {
-      "title": "黄仁勋听证会遭炮轰 特朗普声援",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E9%81%AD%E7%82%AE%E8%BD%B0+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E6%8F%B4&sa=fyb_news"
-    },
-    {
-      "title": "网红脆皮捏捏火了",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%BD%91%E7%BA%A2%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E7%81%AB%E4%BA%86&sa=fyb_news"
-    },
-    {
-      "title": "中国中小学幼儿园教师1577万人",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E6%95%99%E5%B8%881577%E4%B8%87%E4%BA%BA&sa=fyb_news"
-    },
-    {
-      "title": "《两京十五日》豆瓣6.6分",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E8%B1%86%E7%93%A36.6%E5%88%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
     },
     {
       "title": "金融监管部门要求提前退保系谣言",
@@ -226,43 +226,43 @@
       "url": "https://m.baidu.com/s?word=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news"
     },
     {
-      "title": "近百人抬1.5吨变压器上泰山",
+      "title": "中小学幼儿园全面设置警察护学岗",
       "platform": "百度热搜/头条",
-      "hot": "34582864",
-      "url": "https://www.toutiao.com/trending/7715083478405120522/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715083478405120522%22%2C%22hot_board_impr_id%22%3A%222026120419201226C9BBA98B28B663F8A4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%91%E7%99%BE%E4%BA%BA%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E4%B8%8A%E6%B3%B0%E5%B1%B1%22%7D&rank=&style_id=40132&topic_id=7715083478405120522"
+      "hot": "15978070",
+      "url": "https://www.toutiao.com/trending/7715370296655561267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715370296655561267%22%2C%22hot_board_impr_id%22%3A%2220261205053228CF5B68F52F3A579110BC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E8%AD%A6%E5%AF%9F%E6%8A%A4%E5%AD%A6%E5%B2%97%22%7D&rank=&style_id=40132&topic_id=7715370296655561267"
     },
     {
       "title": "黄仁勋听证会特朗普都看不下去了",
       "platform": "百度热搜/头条",
-      "hot": "31291870",
-      "url": "https://www.toutiao.com/trending/7715360024729636378/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715360024729636378%22%2C%22hot_board_impr_id%22%3A%222026120419201226C9BBA98B28B663F8A4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E9%83%BD%E7%9C%8B%E4%B8%8D%E4%B8%8B%E5%8E%BB%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7715360024729636378"
+      "hot": "14457555",
+      "url": "https://www.toutiao.com/trending/7715360024729636378/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715360024729636378%22%2C%22hot_board_impr_id%22%3A%2220261205053228CF5B68F52F3A579110BC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E9%83%BD%E7%9C%8B%E4%B8%8D%E4%B8%8B%E5%8E%BB%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7715360024729636378"
     },
     {
-      "title": "一张用电表读出产业升级新空间",
+      "title": "中国纺织智造赋能海外传统产业升级",
       "platform": "百度热搜/头条",
-      "hot": "28314054",
-      "url": "https://www.toutiao.com/article/7715259219397755432"
+      "hot": "13081737",
+      "url": "https://www.toutiao.com/article/7715357820794847787"
     }
   ],
   "suggested_topics": [
     {
-      "title": "誓言铮铮 重温这神圣一刻",
+      "title": "山不再高 路不再长",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "未来10年 孩子要往这些方向培养",
+      "title": "中小学幼儿园全面设置公安机关护学岗",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "降温可超20℃！多地气温大跳水",
+      "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "中国的三张“身份牌”亮了",
+      "title": "从“世界工厂”到“方案提供者”",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "微信读书回应大量账号被封",
+      "title": "老外吃中餐吃成了“老内”",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
