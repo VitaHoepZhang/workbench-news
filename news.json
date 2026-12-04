@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-04T05:53:15+08:00",
+  "updated_at": "2026-12-04T13:41:07+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 总书记多次引用这句诗",
-      "summary": "「总书记多次引用这句诗」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "超强厄尔尼诺峰值状态将持续",
+      "summary": "超强厄尔尼诺峰值状态将持续，本月将有 4 次冷空气，分别为：4 日至 8 日，强度偏强；10 日至 12 日、22 日至 24 日、28 日至 30 日，均为中等强度",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · “五险一金”升级为“六险一金”",
-      "summary": "「“五险一金”升级为“六险一金”」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "中疾控：流感病毒检测阳性率继续上升",
+      "summary": "中疾控：流感病毒检测阳性率继续上升，全国整体处于中流行水平",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 成都：已全域取消“积分落户”",
-      "summary": "「成都：已全域取消“积分落户”」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "机构：重点城市二手住宅 11 月成交同比增 17",
+      "summary": "机构：重点城市二手住宅 11 月成交同比增 17%，港澳居民赴大湾区购房需求升温",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · “中餐”申遗成功 都经历了什么",
-      "summary": "「“中餐”申遗成功 都经历了什么」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "四川户籍再放开：成都全域取消积分落户",
+      "summary": "四川户籍再放开：成都全域取消积分落户，省内其他地区持续推进城镇落户“零门槛”",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
-        "url": "https://www.ithome.com/1/036/673.htm",
-        "summary": "<p data-vmark=\"6be9\">IT之家 12 月 4 日消息，EA《钢铁侠》游戏今日凌晨释出首支正式预告。</p><p style=\"text-align: center;\" data-vmark=\"203e\"><a href=",
+        "title": "理想汽车 CEO 李想：汽车行业将走向理性化整合，具身智能形成规模化经济价值至少还需五年",
+        "url": "https://www.ithome.com/1/036/897.htm",
+        "summary": "<p data-vmark=\"0a54\">IT之家 12 月 4 日消息，车百会研究院今日发文称，11 月 30 日，<strong>车百会研究院理事长张永伟一行赴理想汽车北京研发总部调研</strong>，与理想汽车董事长兼首席执行官李想",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
-        "url": "https://www.ithome.com/1/036/671.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 4 日消息，Epic 游戏商城本周免费赠送的游戏为《Strange Antiquities》，玩家现可前往 Epic 游戏商城领取。</p><p data-vmark=\"0001",
+        "title": "“你相信猫王还活着吗？”英伟达黄仁勋遭离谱提问，频现无语表情包",
+        "url": "https://www.ithome.com/1/036/896.htm",
+        "summary": "<p data-vmark=\"8c10\">IT之家 12 月 4 日消息，路透社今天（12 月 4 日）发布博文，报道称在美国参议院听证会上，英伟达首席执行官黄仁勋接受超过 3 个小时的公开质询，<strong>不过共和党参议员约翰 · 肯",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
-        "url": "https://www.ithome.com/1/036/669.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高",
+        "title": "国产抗日 FPS 游戏《烽火十四》公布 12 分钟实机演示视频",
+        "url": "https://www.ithome.com/1/036/895.htm",
+        "summary": "<p data-vmark=\"5a33\">IT之家 12 月 4 日消息，国产抗日 FPS 游戏《烽火十四》今日公布了一段 <strong>12 分钟实机演示视频</strong>，表示资金和人手都有限，产品仍在打磨。</p><p data",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
-        "url": "https://www.ithome.com/1/036/668.htm",
-        "summary": "<p data-vmark=\"3f93\">IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布，<strong>绿联 NAS 私有云正式接入鸿蒙生态，移动端 &amp; 电脑端均可搜索下载「绿联云」应用</strong>，适配 H",
+        "title": "消息称追觅开启复工复产，计划以销售回款支付供应商欠款",
+        "url": "https://www.ithome.com/1/036/894.htm",
+        "summary": "<p data-vmark=\"6d53\">IT之家 12 月 4 日消息，据“财经杂志”公众号，该媒体从多家供应商处了解到，家电公司追觅科技开始推动复工复产。</p><p data-vmark=\"fc1d\">在最近一次向供应商提出的支付计划",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录",
-        "url": "https://www.ithome.com/1/036/665.htm",
-        "summary": "<p data-vmark=\"b963\" style=\"text-align: start;\">IT之家 12 月 3 日消息，当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 ",
+        "title": "领克 900L 旗舰大七座 SUV 将于 12 月 12 日上市，预售价 32.98 万元起",
+        "url": "https://www.ithome.com/1/036/893.htm",
+        "summary": "<p data-vmark=\"5d76\">IT之家 12 月 4 日消息，领克汽车宣布旗下领克 900L 将于 12 月 12 日正式上市，该车已经在 11 月 27 日开幕的广州车展上开启预售，共推出 4 款车型，预售价区间 32.98-",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里",
-        "url": "https://www.ithome.com/1/036/657.htm",
-        "summary": "<p data-vmark=\"03e8\">IT之家 12 月 3 日消息，华为智能汽车解决方案 BU 官方微博今日正式发布华为乾崑 11 月安全出行报告。</p><p style=\"text-align: center;\" data-vma",
+        "title": "微信读书回应大量账号被封：部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利",
+        "url": "https://www.ithome.com/1/036/892.htm",
+        "summary": "<p data-vmark=\"a839\">IT之家 12 月 4 日消息，近日有大量网友发帖，表示自己的微信读书账号突然被封禁，提示原因为“<strong>通过非官方软件登录或使用微信读书</strong>”，封号日期基本都是 3 天。</",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,102 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "超强厄尔尼诺峰值状态将持续",
+        "summary": "超强厄尔尼诺峰值状态将持续，本月将有 4 次冷空气，分别为：4 日至 8 日，强度偏强；10 日至 12 日、22 日至 24 日、28 日至 30 日，均为中等强度",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "中疾控：流感病毒检测阳性率继续上升",
+        "summary": "中疾控：流感病毒检测阳性率继续上升，全国整体处于中流行水平",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "机构：重点城市二手住宅 11 月成交同比增 17",
+        "summary": "机构：重点城市二手住宅 11 月成交同比增 17%，港澳居民赴大湾区购房需求升温",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "四川户籍再放开：成都全域取消积分落户",
+        "summary": "四川户籍再放开：成都全域取消积分落户，省内其他地区持续推进城镇落户“零门槛”",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "广东“五险一金”将变“六险一金”：2027 年初",
+        "summary": "广东“五险一金”将变“六险一金”：2027 年初全省职工将参保缴费“长护险”并纳入保障范围",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "2026 字节跳动奖学金名单公布：24 位青年研",
+        "summary": "2026 字节跳动奖学金名单公布：24 位青年研究者各获 20 万元，平均 25 岁，有本科生首次入选",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "两办：全面推行中小学校教师交流轮岗",
+        "summary": "两办：全面推行中小学校教师交流轮岗，严禁以升学率等奖评学校和师生",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "央行：12 月 4 日开展 8000 亿元买断式",
+        "summary": "央行：12 月 4 日开展 8000 亿元买断式逆回购操作，期限为 3 个月",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "港交所拟增设两个交易时段：最早 6 时开、最晚翌",
+        "summary": "港交所拟增设两个交易时段：最早 6 时开、最晚翌日凌晨 1 时收，5.5 小时扩至 19 小时",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "世界经济论坛：预计到 2032 年",
+        "summary": "世界经济论坛：预计到 2032 年，AI 将带来 1900 万个新岗位并淘汰 1800 万个岗位",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+        "url": "https://sspai.com/post/119956",
+        "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+        "url": "https://sspai.com/post/119998",
+        "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。<a href=&#34;https://sspai.com/post/119998&#34; target=&#34;_blank&#34;>查看全文</a>",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
         "url": "https://sspai.com/post/119984",
@@ -111,22 +211,6 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-        "url": "https://sspai.com/post/119918",
-        "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……<a href=&#34;https://sspai.com/post/119918&#34; target=&#34;_blank&#34;>查看全文</a>",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "入门到精通：从今天开始成为感冒专家",
-        "url": "https://sspai.com/post/84574",
-        "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。<a href=&#34;https://sspai.com/post/84574&#34; target=&#34;_blank&#34;>查看全文</a>",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
@@ -154,115 +238,115 @@
   },
   "hot_topics": [
     {
-      "title": "总书记多次引用这句诗",
+      "title": "总书记这些用典意蕴深远",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A4%9A%E6%AC%A1%E5%BC%95%E7%94%A8%E8%BF%99%E5%8F%A5%E8%AF%97&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E8%BF%99%E4%BA%9B%E7%94%A8%E5%85%B8%E6%84%8F%E8%95%B4%E6%B7%B1%E8%BF%9C&sa=fyb_news"
     },
     {
-      "title": "“五险一金”升级为“六险一金”",
+      "title": "全国中小学幼儿园在校生2.2亿人",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%9C%A8%E6%A0%A1%E7%94%9F2.2%E4%BA%BF%E4%BA%BA&sa=fyb_news"
     },
     {
-      "title": "成都：已全域取消“积分落户”",
+      "title": "“敌人看到它得多绝望啊”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%88%90%E9%83%BD%EF%BC%9A%E5%B7%B2%E5%85%A8%E5%9F%9F%E5%8F%96%E6%B6%88%E2%80%9C%E7%A7%AF%E5%88%86%E8%90%BD%E6%88%B7%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%95%8C%E4%BA%BA%E7%9C%8B%E5%88%B0%E5%AE%83%E5%BE%97%E5%A4%9A%E7%BB%9D%E6%9C%9B%E5%95%8A%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "“中餐”申遗成功 都经历了什么",
+      "title": "中央八项规定重塑全党 改变中国",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%85%AB%E9%A1%B9%E8%A7%84%E5%AE%9A%E9%87%8D%E5%A1%91%E5%85%A8%E5%85%9A+%E6%94%B9%E5%8F%98%E4%B8%AD%E5%9B%BD&sa=fyb_news"
     },
     {
-      "title": "全球最轻大口径机枪亮相中国航展",
+      "title": "演员刘诗诗在《人民日报》发文",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%BC%94%E5%91%98%E5%88%98%E8%AF%97%E8%AF%97%E5%9C%A8%E3%80%8A%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E3%80%8B%E5%8F%91%E6%96%87&sa=fyb_news"
     },
     {
-      "title": "“八步赶蝉”步法走红",
+      "title": "蔡天凤案宣判！前夫家3人判终身监禁",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%85%AB%E6%AD%A5%E8%B5%B6%E8%9D%89%E2%80%9D%E6%AD%A5%E6%B3%95%E8%B5%B0%E7%BA%A2&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%AE%A3%E5%88%A4%EF%BC%81%E5%89%8D%E5%A4%AB%E5%AE%B63%E4%BA%BA%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81&sa=fyb_news"
     },
     {
-      "title": "西部第一大省再迎新机场",
+      "title": "特朗普：中国4年建11座 美国40年1座",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E5%9B%BD4%E5%B9%B4%E5%BB%BA11%E5%BA%A7+%E7%BE%8E%E5%9B%BD40%E5%B9%B41%E5%BA%A7&sa=fyb_news"
     },
     {
-      "title": "张展硕破世界纪录夺冠",
+      "title": "国乒豪取9连胜 小组第1晋级4强",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%BC%A0%E5%B1%95%E7%A1%95%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E5%86%A0&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%B9%92%E8%B1%AA%E5%8F%969%E8%BF%9E%E8%83%9C+%E5%B0%8F%E7%BB%84%E7%AC%AC1%E6%99%8B%E7%BA%A74%E5%BC%BA&sa=fyb_news"
     },
     {
-      "title": "“短途蹭饭商务座”将成历史",
+      "title": "诗人江一苇因病逝世 终年45岁",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%9F%AD%E9%80%94%E8%B9%AD%E9%A5%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E2%80%9D%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%AF%97%E4%BA%BA%E6%B1%9F%E4%B8%80%E8%8B%87%E5%9B%A0%E7%97%85%E9%80%9D%E4%B8%96+%E7%BB%88%E5%B9%B445%E5%B2%81&sa=fyb_news"
     },
     {
-      "title": "金正恩参观天津随行人员一路记笔记",
+      "title": "男子对AI扬言“炸掉你总部”被AI举报",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E9%9A%8F%E8%A1%8C%E4%BA%BA%E5%91%98%E4%B8%80%E8%B7%AF%E8%AE%B0%E7%AC%94%E8%AE%B0&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%AF%B9AI%E6%89%AC%E8%A8%80%E2%80%9C%E7%82%B8%E6%8E%89%E4%BD%A0%E6%80%BB%E9%83%A8%E2%80%9D%E8%A2%ABAI%E4%B8%BE%E6%8A%A5&sa=fyb_news"
     },
     {
-      "title": "金正恩逛天津 满满的松弛感",
+      "title": "孙艺洲回应演啥都像《爱情公寓》",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E9%80%9B%E5%A4%A9%E6%B4%A5+%E6%BB%A1%E6%BB%A1%E7%9A%84%E6%9D%BE%E5%BC%9B%E6%84%9F&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%AD%99%E8%89%BA%E6%B4%B2%E5%9B%9E%E5%BA%94%E6%BC%94%E5%95%A5%E9%83%BD%E5%83%8F%E3%80%8A%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93%E3%80%8B&sa=fyb_news"
     },
     {
-      "title": "河南一地猪瘟致大量生猪死亡？不实",
+      "title": "开水烫一下餐具能杀菌？谣言",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%9C%B0%E7%8C%AA%E7%98%9F%E8%87%B4%E5%A4%A7%E9%87%8F%E7%94%9F%E7%8C%AA%E6%AD%BB%E4%BA%A1%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%BC%80%E6%B0%B4%E7%83%AB%E4%B8%80%E4%B8%8B%E9%A4%90%E5%85%B7%E8%83%BD%E6%9D%80%E8%8F%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news"
     },
     {
-      "title": "日本右翼在中使馆外闹事高喊辱华口号",
+      "title": "义务教育免试就近入学全面落地",
       "platform": "百度热搜/头条",
-      "hot": "22781977",
-      "url": "https://www.toutiao.com/trending/7715065021989916196/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715065021989916196%22%2C%22hot_board_impr_id%22%3A%2220261204055314ABC8DDF92FF413E2CC74%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9C%A8%E4%B8%AD%E4%BD%BF%E9%A6%86%E5%A4%96%E9%97%B9%E4%BA%8B%E9%AB%98%E5%96%8A%E8%BE%B1%E5%8D%8E%E5%8F%A3%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7715065021989916196"
+      "hot": "28677676",
+      "url": "https://www.toutiao.com/trending/7715288829477322779/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715288829477322779%22%2C%22hot_board_impr_id%22%3A%2220261204134105BC43C6765A91DBDBDBB8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%85%8D%E8%AF%95%E5%B0%B1%E8%BF%91%E5%85%A5%E5%AD%A6%E5%85%A8%E9%9D%A2%E8%90%BD%E5%9C%B0%22%7D&rank=&style_id=40132&topic_id=7715288829477322779"
     },
     {
-      "title": "40秒回顾那威生平",
+      "title": "金正恩结束访华 站车门前挥手作别",
       "platform": "百度热搜/头条",
-      "hot": "20613985",
-      "url": "https://www.toutiao.com/trending/7715075335154306570/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715075335154306570%22%2C%22hot_board_impr_id%22%3A%2220261204055314ABC8DDF92FF413E2CC74%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2240%E7%A7%92%E5%9B%9E%E9%A1%BE%E9%82%A3%E5%A8%81%E7%94%9F%E5%B9%B3%22%7D&rank=&style_id=40132&topic_id=7715075335154306570"
+      "hot": "25948634",
+      "url": "https://www.toutiao.com/article/7715243934259921451"
     },
     {
-      "title": "“冰雪+”乘数效应持续释放",
+      "title": "非遗万象 美美与共",
       "platform": "百度热搜/头条",
-      "hot": "18652305",
-      "url": "https://www.toutiao.com/article/7714993068029592083"
+      "hot": "23479295",
+      "url": "https://www.toutiao.com/article/7715058632248820239"
     }
   ],
   "suggested_topics": [
     {
-      "title": "总书记多次引用这句诗",
+      "title": "总书记这些用典意蕴深远",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "“五险一金”升级为“六险一金”",
+      "title": "全国中小学幼儿园在校生2.2亿人",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "成都：已全域取消“积分落户”",
+      "title": "“敌人看到它得多绝望啊”",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "“中餐”申遗成功 都经历了什么",
+      "title": "中央八项规定重塑全党 改变中国",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "全球最轻大口径机枪亮相中国航展",
+      "title": "演员刘诗诗在《人民日报》发文",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
