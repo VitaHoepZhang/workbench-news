@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-05T21:57:36+08:00",
-  "indices": [],
-  "sectors": [],
+  "updated_at": "2026-12-06T05:22:59+08:00",
+  "indices": [
+    {
+      "name": "上证指数",
+      "value": 3618.69,
+      "change": -45.33,
+      "pct": -1.24
+    },
+    {
+      "name": "深证成指",
+      "value": 10701.06,
+      "change": -334.14,
+      "pct": -3.03
+    },
+    {
+      "name": "创业板指",
+      "value": 2354.09,
+      "change": -110.42,
+      "pct": -4.48
+    }
+  ],
+  "sectors": [
+    {
+      "name": "白酒Ⅲ",
+      "change": 2.13
+    },
+    {
+      "name": "白酒Ⅱ",
+      "change": 2.13
+    },
+    {
+      "name": "冰洗",
+      "change": 1.95
+    },
+    {
+      "name": "涂料",
+      "change": 1.86
+    },
+    {
+      "name": "国有大型银行Ⅲ",
+      "change": 1.76
+    },
+    {
+      "name": "白色家电",
+      "change": 1.48
+    },
+    {
+      "name": "彩电",
+      "change": 1.06
+    },
+    {
+      "name": "种子",
+      "change": 1.06
+    }
+  ],
   "macro": [],
   "policy": [],
   "watch": []
