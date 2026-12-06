@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:07:23+08:00",
+  "updated_at": "2026-12-07T05:24:50+08:00",
   "science": [
     {
       "title": "今日热点速览 · 从张居正法之必行看总书记用典考量",
@@ -14,8 +14,8 @@
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 孙颖莎3比0横扫张本美和",
-      "summary": "「孙颖莎3比0横扫张本美和」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 杭州12月气温31°C 西湖边上演乱穿衣",
+      "summary": "「杭州12月气温31°C 西湖边上演乱穿衣」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
@@ -29,49 +29,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
-        "url": "https://www.ithome.com/1/037/778.htm",
-        "summary": "<p data-vmark=\"7a5e\">IT之家 12 月 6 日消息，据韩联社报道，韩国教育部今日表示，将从明年 3 月起推进“大学生 AI 共同订阅支持项目”，<strong>让大学生无需承担个人费用即可在学业和研究中使用生成式人工智",
+        "title": "今日大雪：雪纷飞，仲冬始",
+        "url": "https://www.ithome.com/1/037/794.htm",
+        "summary": "<p data-vmark=\"087b\">IT之家 12 月 7 日消息，今天是二十四节气中的第 21 个节气大雪，也是冬季的第 3 个节气，标志着仲冬（即农历十一月）时节的正式开始，气温将更低，白昼也将更短。</p><p data-vma",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
-        "url": "https://www.ithome.com/1/037/777.htm",
-        "summary": "<p data-vmark=\"eb32\">IT之家 12 月 6 日消息，12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，小鹏集团董事长兼 CEO 何小鹏与员工及员工家属共庆小鹏成立十二周年。</p><p data-vma",
+        "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+        "url": "https://www.ithome.com/1/037/793.htm",
+        "summary": "<p data-vmark=\"3bd5\">IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPho",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录，7 个平台面向行业开放共享",
-        "url": "https://www.ithome.com/1/037/776.htm",
-        "summary": "<p data-vmark=\"2af6\">IT之家 12 月 6 日消息，12 月 6 日，国家航天局在 2026 珠海论坛上发布首批商业航天公共试验与中试验证平台目录，<strong>首批共 7 个平台</strong>。</p><p d",
+        "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+        "url": "https://www.ithome.com/1/037/792.htm",
+        "summary": "<p data-vmark=\"e3a0\">IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、M",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "安克在欧洲败诉飞利浦：涉及无线充电“握手”专利，涉案产品被勒令停售",
-        "url": "https://www.ithome.com/1/037/775.htm",
-        "summary": "<p data-vmark=\"0bcc\">IT之家 12 月 6 日消息，据德媒 Golem 今天报道，统一专利法院（UPC）近期裁定，安克（Anker）旗下多款无线充电产品侵犯飞利浦专利，安克必须立即停售涉案产品，并从销售渠道撤回相关设备",
+        "title": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物",
+        "url": "https://www.ithome.com/1/037/791.htm",
+        "summary": "<p data-vmark=\"1f96\">IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日在新一期《Power On》通讯中透露，苹果在推出精织斜纹、科技织物后，仍在持续为 iPhone 配件探索皮革替代材料。</p><p s",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "美国纽约州 High NA EUV 光刻中心正式启动研发活动",
-        "url": "https://www.ithome.com/1/037/774.htm",
-        "summary": "<p data-vmark=\"a5ff\">IT之家 12 月 6 日消息，根据奥尔巴尼纳米技术综合体运营方 NY Creates 当地时间 1 日公告，位于美国纽约州境内的 <strong>High NA EUV 光刻中心正式启动研发活动<",
+        "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
+        "url": "https://www.ithome.com/1/037/790.htm",
+        "summary": "<p data-vmark=\"62d3\">IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑，<strong>纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天</strong>、<strong",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "近四成为首次亮相：中国航空工业集团官宣携 370 余项产品参加第十六届中国航展",
-        "url": "https://www.ithome.com/1/037/773.htm",
-        "summary": "<p data-vmark=\"c150\">IT之家 12 月 6 日消息，12 月 7 日，第十六届中国国际航空航天博览会将在广东珠海盛大启幕。中国航空工业集团今日宣布携 370 余项产品参展，<strong>其中近四成为首次亮相</str",
+        "title": "Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门",
+        "url": "https://www.ithome.com/1/037/789.htm",
+        "summary": "<p data-vmark=\"6e83\">IT之家 12 月 6 日消息，Axcel 最近在日本市场推出 Daylight 傻瓜胶片相机。这款产品主打廉价，<strong>售价 3,000 日元<span class=\"exch-money",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -166,10 +166,10 @@
       "url": "https://m.baidu.com/s?word=%E5%9B%9B%E8%BF%9E%E5%86%A0%EF%BC%81%E5%9B%BD%E4%B9%928%E6%AF%941%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC&sa=fyb_news"
     },
     {
-      "title": "孙颖莎3比0横扫张本美和",
+      "title": "杭州12月气温31°C 西湖边上演乱穿衣",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E3%E6%AF%940%E6%A8%AA%E6%89%AB%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E12%E6%9C%88%E6%B0%94%E6%B8%A931%C2%B0C+%E8%A5%BF%E6%B9%96%E8%BE%B9%E4%B8%8A%E6%BC%94%E4%B9%B1%E7%A9%BF%E8%A1%A3&sa=fyb_news"
     },
     {
       "title": "蓝天上的答卷",
@@ -178,40 +178,40 @@
       "url": "https://m.baidu.com/s?word=%E8%93%9D%E5%A4%A9%E4%B8%8A%E7%9A%84%E7%AD%94%E5%8D%B7&sa=fyb_news"
     },
     {
-      "title": "王楚钦倒地爆冲救球",
+      "title": "你在南方艳阳高照 我在北方大雪纷飞",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%80%92%E5%9C%B0%E7%88%86%E5%86%B2%E6%95%91%E7%90%83&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%BD%A0%E5%9C%A8%E5%8D%97%E6%96%B9%E8%89%B3%E9%98%B3%E9%AB%98%E7%85%A7+%E6%88%91%E5%9C%A8%E5%8C%97%E6%96%B9%E5%A4%A7%E9%9B%AA%E7%BA%B7%E9%A3%9E&sa=fyb_news"
     },
     {
-      "title": "北京大雪被外卖员的背影戳中了",
+      "title": "王楚钦打崩张本智和",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%9B%AA%E8%A2%AB%E5%A4%96%E5%8D%96%E5%91%98%E7%9A%84%E8%83%8C%E5%BD%B1%E6%88%B3%E4%B8%AD%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%89%93%E5%B4%A9%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C&sa=fyb_news"
     },
     {
-      "title": "36岁妈妈满头白发去墓地看望孩子",
+      "title": "机器狼狼窝将展出",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=36%E5%B2%81%E5%A6%88%E5%A6%88%E6%BB%A1%E5%A4%B4%E7%99%BD%E5%8F%91%E5%8E%BB%E5%A2%93%E5%9C%B0%E7%9C%8B%E6%9C%9B%E5%AD%A9%E5%AD%90&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%8B%BC%E7%AA%9D%E5%B0%86%E5%B1%95%E5%87%BA&sa=fyb_news"
     },
     {
-      "title": "徐冬冬：将退出演员行业 免费代言椰树",
+      "title": "新郎被挤到里面 主持人高情商救场",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%BE%90%E5%86%AC%E5%86%AC%EF%BC%9A%E5%B0%86%E9%80%80%E5%87%BA%E6%BC%94%E5%91%98%E8%A1%8C%E4%B8%9A+%E5%85%8D%E8%B4%B9%E4%BB%A3%E8%A8%80%E6%A4%B0%E6%A0%91&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E9%83%8E%E8%A2%AB%E6%8C%A4%E5%88%B0%E9%87%8C%E9%9D%A2+%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%AB%98%E6%83%85%E5%95%86%E6%95%91%E5%9C%BA&sa=fyb_news"
     },
     {
-      "title": "“我以后也 neng cheng wei 海军”",
+      "title": "大同强降雪 红墙飞檐美如水墨画",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E4%BB%A5%E5%90%8E%E4%B9%9F+neng+cheng+wei+%E6%B5%B7%E5%86%9B%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%90%8C%E5%BC%BA%E9%99%8D%E9%9B%AA+%E7%BA%A2%E5%A2%99%E9%A3%9E%E6%AA%90%E7%BE%8E%E5%A6%82%E6%B0%B4%E5%A2%A8%E7%94%BB&sa=fyb_news"
     },
     {
-      "title": "浪琴向赵丽颖道歉",
+      "title": "大雪",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B5%AA%E7%90%B4%E5%90%91%E8%B5%B5%E4%B8%BD%E9%A2%96%E9%81%93%E6%AD%89&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E9%9B%AA&sa=fyb_news"
     },
     {
       "title": "斯诺克要成我们的新国球了吗",
@@ -228,19 +228,19 @@
     {
       "title": "纽约市长回应华人厨师被殴身亡",
       "platform": "百度热搜/头条",
-      "hot": "35465402",
-      "url": "https://www.toutiao.com/trending/7715729393872502793/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715729393872502793%22%2C%22hot_board_impr_id%22%3A%2220261206220719BBCFD4A6C2F1514AF12F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1%22%7D&rank=&style_id=40132&topic_id=7715729393872502793"
+      "hot": "39146217",
+      "url": "https://www.toutiao.com/trending/7715729393872502793/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715729393872502793%22%2C%22hot_board_impr_id%22%3A%222026120705244808E925BC89C0A764F6FA%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1%22%7D&rank=&style_id=40132&topic_id=7715729393872502793"
     },
     {
-      "title": "天安门武警雪中站成最美风景",
+      "title": "梅德韦杰夫再次当选统俄党主席",
       "platform": "百度热搜/头条",
-      "hot": "32090422",
-      "url": "https://www.toutiao.com/trending/7716045119564710427/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716045119564710427%22%2C%22hot_board_impr_id%22%3A%2220261206220719BBCFD4A6C2F1514AF12F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AD%A6%E8%AD%A6%E9%9B%AA%E4%B8%AD%E7%AB%99%E6%88%90%E6%9C%80%E7%BE%8E%E9%A3%8E%E6%99%AF%22%7D&rank=&style_id=40132&topic_id=7716045119564710427"
+      "hot": "35420962",
+      "url": "https://www.toutiao.com/trending/7716168132125196851/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716168132125196851%22%2C%22hot_board_impr_id%22%3A%222026120705244808E925BC89C0A764F6FA%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A2%85%E5%BE%B7%E9%9F%A6%E6%9D%B0%E5%A4%AB%E5%86%8D%E6%AC%A1%E5%BD%93%E9%80%89%E7%BB%9F%E4%BF%84%E5%85%9A%E4%B8%BB%E5%B8%AD%22%7D&rank=&style_id=40132&topic_id=7716168132125196851"
     },
     {
       "title": "读懂中国经济发展中的“政策耐心”",
       "platform": "百度热搜/头条",
-      "hot": "29036615",
+      "hot": "32050212",
       "url": "https://www.toutiao.com/article/7716072244648329791"
     }
   ],
@@ -254,7 +254,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "孙颖莎3比0横扫张本美和",
+      "title": "杭州12月气温31°C 西湖边上演乱穿衣",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
@@ -262,7 +262,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "王楚钦倒地爆冲救球",
+      "title": "你在南方艳阳高照 我在北方大雪纷飞",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
