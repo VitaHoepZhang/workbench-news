@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-06T05:22:59+08:00",
+  "updated_at": "2026-12-06T11:35:21+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 从党性入手 抓住作风问题本质",
-      "summary": "「从党性入手 抓住作风问题本质」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "11 月中国仓储指数为 51.4%",
+      "summary": "11 月中国仓储指数为 51.4%，较上月回升 1.6 个百分点，时隔三个月重回扩张区间",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · “生1个奖励1万 生10个奖励10万”",
-      "summary": "「“生1个奖励1万 生10个奖励10万”」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "11 月中国大宗商品价格指数为 131.9 点",
+      "summary": "11 月中国大宗商品价格指数为 131.9 点，同比上涨 15.5%",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 最帅保洁大叔入职4A级景区",
-      "summary": "「最帅保洁大叔入职4A级景区」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "多家银行宣布：下调存款利率",
+      "summary": "多家银行宣布：下调存款利率，调整覆盖短、中、长期多个期限",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 世界最快高铁列车完成设计定型",
-      "summary": "「世界最快高铁列车完成设计定型」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "浙江：推行小学每周一天 “无作业日”",
+      "summary": "浙江：推行小学每周一天 “无作业日”，初中每周一天 “半小时作业日”，探索落实 “作业熔断” 机制",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
-        "url": "https://www.ithome.com/1/037/558.htm",
-        "summary": "<p data-vmark=\"5d4c\">IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。</p><p data-vmark=\"2",
+        "title": "张雪机车 ZX450RALLY 竞技版 + MX450 竞技版摩托车发售：厂队同款战车，3.48 万元起",
+        "url": "https://www.ithome.com/1/037/616.htm",
+        "summary": "<p data-vmark=\"3987\">IT之家 12 月 6 日消息，张雪机车今日发布了两款摩托车新品 —— ZX450RALLY 竞技版和 MX450 竞技版，宣传语为“不能上牌，能上强度”，<strong>是 W2RC、MXGP 张",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入",
-        "url": "https://www.ithome.com/1/037/557.htm",
-        "summary": "<p data-vmark=\"e194\">IT之家 12 月 5 日消息，华为董事、终端 BG CEO 何刚今日发文称，鸿蒙终端设备数突破一亿是全新起点，<strong>华为将持续加码鸿蒙投入</strong>。</p><p style=\"",
+        "title": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑",
+        "url": "https://www.ithome.com/1/037/614.htm",
+        "summary": "<p data-vmark=\"0f8d\">IT之家 12 月 6 日消息，<a href=\"https://www.ithome.com/1/036/244.htm\" target=\"_blank\">2026 字节跳动奖学金颁奖典礼于 12",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
-        "url": "https://www.ithome.com/1/037/556.htm",
-        "summary": "<p data-vmark=\"12cc\">IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。</p>",
+        "title": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责",
+        "url": "https://www.ithome.com/1/037/613.htm",
+        "summary": "<p data-vmark=\"f5ee\">IT之家 12 月 6 日消息，今日凯迪拉克官方微信公众号发布声明称，近日有不法分子冒用“上汽通用”“凯迪拉克”等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，“以逾期召回将取消质保",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
-        "url": "https://www.ithome.com/1/037/555.htm",
-        "summary": "<p data-vmark=\"d6cb\">IT之家 12 月 5 日消息，Windows XP 经典壁纸的拍摄者查尔斯 · 奥里尔（Charles O'Rear）于 11 月 17 日在北卡罗来纳州亨德森维尔（Hendersonville）",
+        "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
+        "url": "https://www.ithome.com/1/037/612.htm",
+        "summary": "<p data-vmark=\"801a\">IT之家 12 月 6 日消息，当地时间 12 月 6 日，梅赛德斯-奔驰集团股份公司和工会代表达成初步协议，将保留德国所有工厂并投入数十亿欧元升级；作为交换，员工不再维持 35 小时工作制且不会因",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
-        "url": "https://www.ithome.com/1/037/554.htm",
-        "summary": "<p data-vmark=\"cc75\">IT之家 12 月 5 日消息，据央视新闻报道，12 月 3 日至 4 日，2026 国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026 版）》显示，依托国内产能稳步抬升、能",
+        "title": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售，售 15999 元起",
+        "url": "https://www.ithome.com/1/037/611.htm",
+        "summary": "<p data-vmark=\"04db\">IT之家 12 月 6 日消息，字节旗下 XR 品牌 PICO 今日宣布，PICO Space Pro 头显首销期已结束，将于今日（12 月 6 日）上午 11:00 按照零售价 15999 元（2",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "国产科幻动画《灵笼：落子无悔》前瞻 PV 发布：承接第二季剧情，2027 年 B 站独播",
-        "url": "https://www.ithome.com/1/037/553.htm",
-        "summary": "<p data-vmark=\"d417\">IT之家 12 月 5 日消息，国产科幻动画《灵笼》全新主线篇章《灵笼：落子无悔》前瞻 PV 今日正式发布。</p><p data-vmark=\"8a87\">该作品由哔哩哔哩与艺画开天联合出品，剧情",
+        "title": "用时 45 小时，《GTA 6》玩家完成首个无击杀通关",
+        "url": "https://www.ithome.com/1/037/609.htm",
+        "summary": "<p data-vmark=\"a185\">IT之家 12 月 6 日消息，在《GTA 6》里全程不击杀任何人通关，很多人都说这根本做不到。但游戏发售不到两周，一名玩家就完成了这项看似不可能的挑战，成为了首个完成《GTA 6》无杀戮通关流程的",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,86 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "11 月中国仓储指数为 51.4%",
+        "summary": "11 月中国仓储指数为 51.4%，较上月回升 1.6 个百分点，时隔三个月重回扩张区间",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "11 月中国大宗商品价格指数为 131.9 点",
+        "summary": "11 月中国大宗商品价格指数为 131.9 点，同比上涨 15.5%",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "多家银行宣布：下调存款利率",
+        "summary": "多家银行宣布：下调存款利率，调整覆盖短、中、长期多个期限",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "浙江：推行小学每周一天 “无作业日”",
+        "summary": "浙江：推行小学每周一天 “无作业日”，初中每周一天 “半小时作业日”，探索落实 “作业熔断” 机制",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "《我不是药神》原型明年 1 月停药",
+        "summary": "《我不是药神》原型明年 1 月停药，从曾经一年吃掉一套房，到现在每月最低只要 100 多块钱",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "世界最快高铁列车 CR450 动车组完成设计定型",
+        "summary": "世界最快高铁列车 CR450 动车组完成设计定型，标志着我国率先构建起时速 400 公里高速列车技术体系",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "天问二号探测器对小行星 2016HO3 实施首次",
+        "summary": "天问二号探测器对小行星 2016HO3 实施首次采样，成功获取到小行星样品",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "张雪机车新工厂正式动工：达产后预计年产摩托车 5",
+        "summary": "张雪机车新工厂正式动工：达产后预计年产摩托车 50 万辆、年产值突破百亿元",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "“南天门计划：” 新机型 “寒光” 乙型概念战机",
+        "summary": "“南天门计划：” 新机型 “寒光” 乙型概念战机模型，首次亮相中国航展",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "证监会拟立处罚新规：严打内幕交易、“老鼠仓”",
+        "summary": "证监会拟立处罚新规：严打内幕交易、“老鼠仓”",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
       {
         "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
         "url": "https://sspai.com/prime/story/inside-release-notes-261205",
@@ -154,115 +238,115 @@
   },
   "hot_topics": [
     {
-      "title": "从党性入手 抓住作风问题本质",
+      "title": "坚定维护宪法权威和尊严",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BB%8E%E5%85%9A%E6%80%A7%E5%85%A5%E6%89%8B+%E6%8A%93%E4%BD%8F%E4%BD%9C%E9%A3%8E%E9%97%AE%E9%A2%98%E6%9C%AC%E8%B4%A8&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%9D%9A%E5%AE%9A%E7%BB%B4%E6%8A%A4%E5%AE%AA%E6%B3%95%E6%9D%83%E5%A8%81%E5%92%8C%E5%B0%8A%E4%B8%A5&sa=fyb_news"
     },
     {
-      "title": "“生1个奖励1万 生10个奖励10万”",
+      "title": "“婆婆妈妈公司”火了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A9%86%E5%A9%86%E5%A6%88%E5%A6%88%E5%85%AC%E5%8F%B8%E2%80%9D%E7%81%AB%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "最帅保洁大叔入职4A级景区",
+      "title": "华裔男子被殴打致死 美国华人愤怒了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C4A%E7%BA%A7%E6%99%AF%E5%8C%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%8D%8E%E8%A3%94%E7%94%B7%E5%AD%90%E8%A2%AB%E6%AE%B4%E6%89%93%E8%87%B4%E6%AD%BB+%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%84%A4%E6%80%92%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "世界最快高铁列车完成设计定型",
+      "title": "持续提升！“数”看中国经济活力",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%8C%81%E7%BB%AD%E6%8F%90%E5%8D%87%EF%BC%81%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%B4%BB%E5%8A%9B&sa=fyb_news"
     },
     {
-      "title": "有参照物才知道万吨级导弹驱逐舰多大",
+      "title": "阿勒泰鹅毛大雪竟然是地里长的",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9C%89%E5%8F%82%E7%85%A7%E7%89%A9%E6%89%8D%E7%9F%A5%E9%81%93%E4%B8%87%E5%90%A8%E7%BA%A7%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E5%A4%9A%E5%A4%A7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%98%BF%E5%8B%92%E6%B3%B0%E9%B9%85%E6%AF%9B%E5%A4%A7%E9%9B%AA%E7%AB%9F%E7%84%B6%E6%98%AF%E5%9C%B0%E9%87%8C%E9%95%BF%E7%9A%84&sa=fyb_news"
     },
     {
-      "title": "田曦薇获尖叫女演员奖",
+      "title": "集体协商“谈”涨薪 全国总工会通报",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%94%B0%E6%9B%A6%E8%96%87%E8%8E%B7%E5%B0%96%E5%8F%AB%E5%A5%B3%E6%BC%94%E5%91%98%E5%A5%96&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%9B%86%E4%BD%93%E5%8D%8F%E5%95%86%E2%80%9C%E8%B0%88%E2%80%9D%E6%B6%A8%E8%96%AA+%E5%85%A8%E5%9B%BD%E6%80%BB%E5%B7%A5%E4%BC%9A%E9%80%9A%E6%8A%A5&sa=fyb_news"
     },
     {
-      "title": "陆毅女儿出道首秀",
+      "title": "《情深深雨濛濛》梦萍扮演者近况",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%83%85%E6%B7%B1%E6%B7%B1%E9%9B%A8%E6%BF%9B%E6%BF%9B%E3%80%8B%E6%A2%A6%E8%90%8D%E6%89%AE%E6%BC%94%E8%80%85%E8%BF%91%E5%86%B5&sa=fyb_news"
     },
     {
-      "title": "遭围殴身亡华人厨师每天工作超11小时",
+      "title": "中国航展首公开无人机饱和攻击",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%81%AD%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%AF%8F%E5%A4%A9%E5%B7%A5%E4%BD%9C%E8%B6%8511%E5%B0%8F%E6%97%B6&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E9%A6%96%E5%85%AC%E5%BC%80%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%A5%B1%E5%92%8C%E6%94%BB%E5%87%BB&sa=fyb_news"
     },
     {
-      "title": "父母给精神发育迟滞女儿留千万遗产",
+      "title": "“橘子”写成“桔子”算不算错",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%88%B6%E6%AF%8D%E7%BB%99%E7%B2%BE%E7%A5%9E%E5%8F%91%E8%82%B2%E8%BF%9F%E6%BB%9E%E5%A5%B3%E5%84%BF%E7%95%99%E5%8D%83%E4%B8%87%E9%81%97%E4%BA%A7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%A9%98%E5%AD%90%E2%80%9D%E5%86%99%E6%88%90%E2%80%9C%E6%A1%94%E5%AD%90%E2%80%9D%E7%AE%97%E4%B8%8D%E7%AE%97%E9%94%99&sa=fyb_news"
     },
     {
-      "title": "国务院安委会对福建隧道火灾挂牌督办",
+      "title": "杨紫得知自己获奖满脸懵",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%9D%A8%E7%B4%AB%E5%BE%97%E7%9F%A5%E8%87%AA%E5%B7%B1%E8%8E%B7%E5%A5%96%E6%BB%A1%E8%84%B8%E6%87%B5&sa=fyb_news"
     },
     {
-      "title": "丽江罗马斗兽场被拆：与当地风貌不符",
+      "title": "安东尼奥出任U21国足主帅",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%BD%E6%B1%9F%E7%BD%97%E9%A9%AC%E6%96%97%E5%85%BD%E5%9C%BA%E8%A2%AB%E6%8B%86%EF%BC%9A%E4%B8%8E%E5%BD%93%E5%9C%B0%E9%A3%8E%E8%B2%8C%E4%B8%8D%E7%AC%A6&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%E5%87%BA%E4%BB%BBU21%E5%9B%BD%E8%B6%B3%E4%B8%BB%E5%B8%85&sa=fyb_news"
     },
     {
-      "title": "两人街头摆拍“殴打老人”被行拘",
+      "title": "“爷爷手写退货申请书”是剧本",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%A4%E4%BA%BA%E8%A1%97%E5%A4%B4%E6%91%86%E6%8B%8D%E2%80%9C%E6%AE%B4%E6%89%93%E8%80%81%E4%BA%BA%E2%80%9D%E8%A2%AB%E8%A1%8C%E6%8B%98&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%88%B7%E7%88%B7%E6%89%8B%E5%86%99%E9%80%80%E8%B4%A7%E7%94%B3%E8%AF%B7%E4%B9%A6%E2%80%9D%E6%98%AF%E5%89%A7%E6%9C%AC&sa=fyb_news"
     },
     {
       "title": "国务院安委会挂牌督办26死隧道事故",
       "platform": "百度热搜/头条",
-      "hot": "86979378",
-      "url": "https://www.toutiao.com/trending/7715698554051759652/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715698554051759652%22%2C%22hot_board_impr_id%22%3A%22202612060522561DBD78B5BEF4740039BE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E26%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%22%7D&rank=&style_id=40132&topic_id=7715698554051759652"
+      "hot": "96903457",
+      "url": "https://www.toutiao.com/trending/7715698554051759652/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715698554051759652%22%2C%22hot_board_impr_id%22%3A%22202612061135206065955829F9B4A57A94%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E26%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%22%7D&rank=&style_id=40132&topic_id=7715698554051759652"
     },
     {
       "title": "专家：歼-35性能大大超过美国F-35",
       "platform": "百度热搜/头条",
-      "hot": "78702195",
-      "url": "https://www.toutiao.com/trending/7713203310610219571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713203310610219571%22%2C%22hot_board_impr_id%22%3A%22202612060522561DBD78B5BEF4740039BE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%93%E5%AE%B6%EF%BC%9A%E6%AD%BC-35%E6%80%A7%E8%83%BD%E5%A4%A7%E5%A4%A7%E8%B6%85%E8%BF%87%E7%BE%8E%E5%9B%BDF-35%22%7D&rank=&style_id=40132&topic_id=7713203310610219571"
+      "hot": "87681874",
+      "url": "https://www.toutiao.com/trending/7713203310610219571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713203310610219571%22%2C%22hot_board_impr_id%22%3A%22202612061135206065955829F9B4A57A94%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%93%E5%AE%B6%EF%BC%9A%E6%AD%BC-35%E6%80%A7%E8%83%BD%E5%A4%A7%E5%A4%A7%E8%B6%85%E8%BF%87%E7%BE%8E%E5%9B%BDF-35%22%7D&rank=&style_id=40132&topic_id=7713203310610219571"
     },
     {
-      "title": "2026航展这些首秀有亿点震撼",
+      "title": "比尔·盖茨炮轰马斯克撒谎",
       "platform": "百度热搜/头条",
-      "hot": "71212691",
-      "url": "https://www.toutiao.com/article/7715698254542471722"
+      "hot": "79337840",
+      "url": "https://www.toutiao.com/trending/7715721813188739622/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715721813188739622%22%2C%22hot_board_impr_id%22%3A%22202612061135206065955829F9B4A57A94%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B%E6%92%92%E8%B0%8E%22%7D&rank=&style_id=40132&topic_id=7715721813188739622"
     }
   ],
   "suggested_topics": [
     {
-      "title": "从党性入手 抓住作风问题本质",
+      "title": "坚定维护宪法权威和尊严",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "“生1个奖励1万 生10个奖励10万”",
+      "title": "“婆婆妈妈公司”火了",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "最帅保洁大叔入职4A级景区",
+      "title": "华裔男子被殴打致死 美国华人愤怒了",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "世界最快高铁列车完成设计定型",
+      "title": "持续提升！“数”看中国经济活力",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "有参照物才知道万吨级导弹驱逐舰多大",
+      "title": "阿勒泰鹅毛大雪竟然是地里长的",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
