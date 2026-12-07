@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-07T05:24:50+08:00",
+  "updated_at": "2026-12-07T11:51:24+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3618.69,
-      "change": -45.33,
-      "pct": -1.24
+      "value": 3601.98,
+      "change": -16.71,
+      "pct": -0.46
     },
     {
       "name": "深证成指",
-      "value": 10701.06,
-      "change": -334.14,
-      "pct": -3.03
+      "value": 10644.95,
+      "change": -56.11,
+      "pct": -0.52
     },
     {
       "name": "创业板指",
-      "value": 2354.09,
-      "change": -110.42,
-      "pct": -4.48
+      "value": 2318.08,
+      "change": -36.01,
+      "pct": -1.53
     }
   ],
   "sectors": [
     {
-      "name": "白酒Ⅲ",
-      "change": 2.13
+      "name": "医美服务",
+      "change": 4.82
     },
     {
-      "name": "白酒Ⅱ",
-      "change": 2.13
+      "name": "餐饮",
+      "change": 3.96
+    },
+    {
+      "name": "医院",
+      "change": 3.35
+    },
+    {
+      "name": "黄金",
+      "change": 3.31
+    },
+    {
+      "name": "品牌化妆品",
+      "change": 3.29
+    },
+    {
+      "name": "化妆品",
+      "change": 3.12
     },
     {
       "name": "冰洗",
-      "change": 1.95
+      "change": 3.05
     },
     {
-      "name": "涂料",
-      "change": 1.86
-    },
-    {
-      "name": "国有大型银行Ⅲ",
-      "change": 1.76
-    },
-    {
-      "name": "白色家电",
-      "change": 1.48
-    },
-    {
-      "name": "彩电",
-      "change": 1.06
-    },
-    {
-      "name": "种子",
-      "change": 1.06
+      "name": "贵金属",
+      "change": 3.03
     }
   ],
   "macro": [],
