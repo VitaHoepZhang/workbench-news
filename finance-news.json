@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-08T00:34:38+08:00",
+  "updated_at": "2026-12-08T11:05:11+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3600.62,
-      "change": -18.07,
-      "pct": -0.5
+      "value": 3620.2,
+      "change": 19.58,
+      "pct": 0.54
     },
     {
       "name": "深证成指",
-      "value": 10599.24,
-      "change": -101.82,
-      "pct": -0.95
+      "value": 10743.85,
+      "change": 144.61,
+      "pct": 1.36
     },
     {
       "name": "创业板指",
-      "value": 2301.07,
-      "change": -53.02,
-      "pct": -2.25
+      "value": 2332.7,
+      "change": 31.63,
+      "pct": 1.37
     }
   ],
   "sectors": [
     {
-      "name": "人力资源服务",
-      "change": 6.58
+      "name": "其他数字媒体",
+      "change": 7.47
     },
     {
-      "name": "白酒Ⅲ",
-      "change": 4.22
+      "name": "水产养殖",
+      "change": 6.75
     },
     {
-      "name": "白酒Ⅱ",
-      "change": 4.22
+      "name": "黄金",
+      "change": 6.71
     },
     {
-      "name": "医美服务",
-      "change": 4.09
+      "name": "贵金属",
+      "change": 6.44
+    },
+    {
+      "name": "其他金属新材料",
+      "change": 6.26
+    },
+    {
+      "name": "其他饰品",
+      "change": 5.65
     },
     {
       "name": "餐饮",
-      "change": 3.79
+      "change": 5.56
     },
     {
-      "name": "冰洗",
-      "change": 3.44
-    },
-    {
-      "name": "品牌化妆品",
-      "change": 3.39
-    },
-    {
-      "name": "酒店餐饮",
-      "change": 3.04
+      "name": "白银",
+      "change": 5.56
     }
   ],
   "macro": [],
