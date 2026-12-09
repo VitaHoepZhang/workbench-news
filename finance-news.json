@@ -1,59 +1,7 @@
 {
-  "updated_at": "2026-12-09T08:12:45+08:00",
-  "indices": [
-    {
-      "name": "上证指数",
-      "value": 3639.59,
-      "change": 38.97,
-      "pct": 1.08
-    },
-    {
-      "name": "深证成指",
-      "value": 10768.18,
-      "change": 168.94,
-      "pct": 1.59
-    },
-    {
-      "name": "创业板指",
-      "value": 2335.84,
-      "change": 34.77,
-      "pct": 1.51
-    }
-  ],
-  "sectors": [
-    {
-      "name": "其他数字媒体",
-      "change": 7.99
-    },
-    {
-      "name": "其他金属新材料",
-      "change": 7.61
-    },
-    {
-      "name": "会展服务",
-      "change": 7.02
-    },
-    {
-      "name": "航天装备Ⅲ",
-      "change": 6.96
-    },
-    {
-      "name": "航天装备Ⅱ",
-      "change": 6.96
-    },
-    {
-      "name": "黄金",
-      "change": 6.92
-    },
-    {
-      "name": "水产养殖",
-      "change": 6.83
-    },
-    {
-      "name": "餐饮",
-      "change": 6.69
-    }
-  ],
+  "updated_at": "2026-12-09T15:15:59+08:00",
+  "indices": [],
+  "sectors": [],
   "macro": [],
   "policy": [],
   "watch": []
