@@ -1,59 +1,26 @@
 {
-  "updated_at": "2026-12-11T14:42:16+08:00",
+  "updated_at": "2026-12-11T19:50:27+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3633.1,
-      "change": -19.61,
-      "pct": -0.54
+      "value": 3629.1,
+      "change": -23.61,
+      "pct": -0.65
     },
     {
       "name": "深证成指",
-      "value": 10731.48,
-      "change": -63.62,
-      "pct": -0.59
+      "value": 10684.36,
+      "change": -110.74,
+      "pct": -1.03
     },
     {
       "name": "创业板指",
-      "value": 2334.03,
-      "change": -5.28,
-      "pct": -0.23
+      "value": 2316.96,
+      "change": -22.35,
+      "pct": -0.96
     }
   ],
-  "sectors": [
-    {
-      "name": "其他养殖",
-      "change": 8.46
-    },
-    {
-      "name": "院线",
-      "change": 4.93
-    },
-    {
-      "name": "清洁小家电",
-      "change": 4.78
-    },
-    {
-      "name": "蓄电池及其他电池",
-      "change": 4.64
-    },
-    {
-      "name": "餐饮",
-      "change": 4.4
-    },
-    {
-      "name": "培训教育",
-      "change": 4.39
-    },
-    {
-      "name": "百货",
-      "change": 4.31
-    },
-    {
-      "name": "厨房小家电",
-      "change": 4.3
-    }
-  ],
+  "sectors": [],
   "macro": [],
   "policy": [],
   "watch": []
