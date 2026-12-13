@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-13T04:20:19+08:00",
+  "updated_at": "2026-12-13T13:18:34+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 聚焦发展 “G20时间”的中国声音",
-      "summary": "「聚焦发展 “G20时间”的中国声音」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "中央气象台：14 日至 15 日为雨雪最强时段",
+      "summary": "中央气象台：14 日至 15 日为雨雪最强时段，陕西、河南、湖北、安徽等地雪量历史同期罕见",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 央视曝光康养水骗局",
-      "summary": "「央视曝光康养水骗局」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "2026 最具幸福感城市名单揭晓：杭州连续 20",
+      "summary": "2026 最具幸福感城市名单揭晓：杭州连续 20 年上榜，全国唯一；浙江 13 地入选，全国第一",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 顺丰真正的问题是什么",
-      "summary": "「顺丰真正的问题是什么」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "长江经济带协同指数最新发布：110 城综合指数平",
+      "summary": "长江经济带协同指数最新发布：110 城综合指数平均值提高 5.32%，上海连续 12 年居首位",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 追雪航线火了",
-      "summary": "「追雪航线火了」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "南水北调东中线一期工程全面通水 12 周年：累计",
+      "summary": "南水北调东中线一期工程全面通水 12 周年：累计调水 929 亿立方米，为近 2 亿人提供水资源",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "领克预告首款量产性能 SUV，配车顶激光雷达",
-        "url": "https://www.ithome.com/1/041/054.htm",
-        "summary": "<p data-vmark=\"00c9\">IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 今晚发布，本次发布会还预告了一款新车 —— 首款量产性能 SUV。</p><p data-vmark=\"9865\" style=",
+        "title": "卢放回应辞任岚图汽车董事长：在东风的新岗位上，会一如既往地关心和支持岚图",
+        "url": "https://www.ithome.com/1/041/132.htm",
+        "summary": "<p data-vmark=\"da6d\">IT之家 12 月 13 日消息，岚图汽车 12 月 11 日晚间在港交所发布公告，因工作安排调整，<a href=\"https://www.ithome.com/1/040/758.htm\" ta",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录",
-        "url": "https://www.ithome.com/1/041/053.htm",
-        "summary": "<p data-vmark=\"ec75\">IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。</p><p data-vma",
+        "title": "AMD 新增 6 款锐龙 PRO 8000 系列 Refresh 处理器，技嘉、华擎主板已支持",
+        "url": "https://www.ithome.com/1/041/129.htm",
+        "summary": "<p data-vmark=\"60a6\">IT之家 12 月 13 日消息，AMD 本月 11 日正式发布了 13 款锐龙 &amp; 锐龙 PRO 8000 处理器，这些型号均采用 \"8x95\" 的命名格式，包括此前报道过的 <a tar",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "科学家首次实现自由电子与光子之间的量子纠缠",
-        "url": "https://www.ithome.com/1/041/052.htm",
-        "summary": "<p data-vmark=\"4dfe\">IT之家 12 月 12 日消息，德国马克斯 · 普朗克多学科科学研究所与哥廷根大学的研究人员近日实现了一项量子物理领域的新突破：首次在实验中实现自由电子与光子之间的量子纠缠，并利用电子显微镜对这一",
+        "title": "微软有望为 Win11 任务管理器带来 WinUI 升级，进程列表更现代化",
+        "url": "https://www.ithome.com/1/041/128.htm",
+        "summary": "<p data-vmark=\"a212\">IT之家 12 月 13 日消息，过去几个月来，微软一直致力于对 Windows 11 的设计进行现代化升级，并清理系统中新旧界面混杂的“烂摊子”。此前“运行（Run）”对话框已经迎来了 WinUI",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元",
-        "url": "https://www.ithome.com/1/041/051.htm",
-        "summary": "<p data-vmark=\"4696\">IT之家 12 月 12 日消息，AYANEO Controller FLEX 拉伸手柄今晚正式发布，提供曜石黑、冰魄白两种配色，定价 599 元，<strong>首发价 399 元</strong",
+        "title": "漫威《复仇者联盟 5》全新打戏片段发布：复联对上 X 战警，内地 12 月 16 日全球领先上映",
+        "url": "https://www.ithome.com/1/041/127.htm",
+        "summary": "<p data-vmark=\"c046\">IT之家 12 月 13 日消息，<strong>漫威《复仇者联盟 5：毁灭之日》全新打戏片段已发布</strong>。在该片段中，复联成员对上 X 战警，美国队长、尚气与镭射眼、牌皇展开大战。</",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入",
-        "url": "https://www.ithome.com/1/041/050.htm",
-        "summary": "<p data-vmark=\"aa3f\">IT之家 12 月 12 日消息，埃隆 · 马斯克旗下隧道挖掘公司 The Boring Company 今日宣布，已完成拉斯维加斯 Vegas Loop 地下交通网络的一段新隧道施工。</p><p",
+        "title": "华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果",
+        "url": "https://www.ithome.com/1/041/126.htm",
+        "summary": "<p data-vmark=\"a0f5\">IT之家 12 月 13 日消息，12 月 12 日，2026 昇腾开源软件大会在北京中关村国际创新中心举办，本次大会以“AI 新时代共建新生态”为主题，汇集头部模型厂商、行业客户及主流开源社区参与",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃",
-        "url": "https://www.ithome.com/1/041/049.htm",
-        "summary": "<p data-vmark=\"28dc\">IT之家 12 月 12 日消息，GitHub 首席信息安全官（CISO）亚历克西斯 · 威尔士（Alexis Wales）于当地时间 12 月 10 日发布调查更新称，攻击者在 2026 年 5 ",
+        "title": "《潜水员戴夫》“哥斯拉”联动免费 DLC 将于 12 月 31 日下架，主机玩家需手动领取",
+        "url": "https://www.ithome.com/1/041/125.htm",
+        "summary": "<p data-vmark=\"8075\">IT之家 12 月 13 日消息，开发商 MINTROCKET 发布公告，称《潜水员戴夫》与《哥斯拉》联动推出的 DLC“哥斯拉 Content Pack”将于 2026 年 12 月 31 日结束",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,94 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "中央气象台：14 日至 15 日为雨雪最强时段",
+        "summary": "中央气象台：14 日至 15 日为雨雪最强时段，陕西、河南、湖北、安徽等地雪量历史同期罕见",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "2026 最具幸福感城市名单揭晓：杭州连续 20",
+        "summary": "2026 最具幸福感城市名单揭晓：杭州连续 20 年上榜，全国唯一；浙江 13 地入选，全国第一",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "长江经济带协同指数最新发布：110 城综合指数平",
+        "summary": "长江经济带协同指数最新发布：110 城综合指数平均值提高 5.32%，上海连续 12 年居首位",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "南水北调东中线一期工程全面通水 12 周年：累计",
+        "summary": "南水北调东中线一期工程全面通水 12 周年：累计调水 929 亿立方米，为近 2 亿人提供水资源",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "18 部门联合印发《家庭教育发展 “十五五” 规",
+        "summary": "18 部门联合印发《家庭教育发展 “十五五” 规划》：德育为先，注重家庭家教家风建设",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "医保局：2027 年居民医保个人缴费标准明确为 ",
+        "summary": "医保局：2027 年居民医保个人缴费标准明确为 400 元，实现个人缴费标准连续 3 年不涨",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "医保局：2027 年新增 107 种药品可由医保",
+        "summary": "医保局：2027 年新增 107 种药品可由医保报销；职工医保个账有望买商保产品",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "央行：羊年贺岁普通纪念币、纪念钞将于 2027 ",
+        "summary": "央行：羊年贺岁普通纪念币、纪念钞将于 2027 年 1 月 5 日发行，总量各 1 亿，12 月 22 日开启预约，每人限额 10 枚/张",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "甘肃省博镇馆之宝 “马踏飞燕” 将被国博 “借”",
+        "summary": "甘肃省博镇馆之宝 “马踏飞燕” 将被国博 “借” 走，预计明年 5 月 1 日返还",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "“马东铁” 开通运营 中国标准轨距客运动车组首次",
+        "summary": "“马东铁” 开通运营 中国标准轨距客运动车组首次在马来西亚投入商用",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+        "url": "https://sspai.com/post/118271",
+        "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？<a href=&#34;https://sspai.com/post/118271&#34; target=&#34;_blank&#",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "如何看待可穿戴设备给出的健康建议？",
         "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
@@ -119,14 +211,6 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "派早报：小米推出多款新品等",
-        "url": "https://sspai.com/post/120372",
-        "summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。<a href=&#34;https://sspai.com/post/120372&#34; target=&#34;_blank&#34;>查看全文</a>",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
@@ -154,115 +238,115 @@
   },
   "hot_topics": [
     {
-      "title": "聚焦发展 “G20时间”的中国声音",
+      "title": "共创发展繁荣的美好未来",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95+%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%B1%E5%88%9B%E5%8F%91%E5%B1%95%E7%B9%81%E8%8D%A3%E7%9A%84%E7%BE%8E%E5%A5%BD%E6%9C%AA%E6%9D%A5&sa=fyb_news"
     },
     {
-      "title": "央视曝光康养水骗局",
+      "title": "“如果有来生 还要帮中国人”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%BA%B7%E5%85%BB%E6%B0%B4%E9%AA%97%E5%B1%80&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A6%82%E6%9E%9C%E6%9C%89%E6%9D%A5%E7%94%9F+%E8%BF%98%E8%A6%81%E5%B8%AE%E4%B8%AD%E5%9B%BD%E4%BA%BA%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "顺丰真正的问题是什么",
+      "title": "“领导比较重视” 3个小时就解决了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%A1%BA%E4%B8%B0%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E4%BB%80%E4%B9%88&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%A2%86%E5%AF%BC%E6%AF%94%E8%BE%83%E9%87%8D%E8%A7%86%E2%80%9D+3%E4%B8%AA%E5%B0%8F%E6%97%B6%E5%B0%B1%E8%A7%A3%E5%86%B3%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "追雪航线火了",
+      "title": "26万亿资金流向“六张网”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%BF%BD%E9%9B%AA%E8%88%AA%E7%BA%BF%E7%81%AB%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=26%E4%B8%87%E4%BA%BF%E8%B5%84%E9%87%91%E6%B5%81%E5%90%91%E2%80%9C%E5%85%AD%E5%BC%A0%E7%BD%91%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "国补还在 但变了",
+      "title": "“果然长得好看的都上交国家了”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%9B%BD%E8%A1%A5%E8%BF%98%E5%9C%A8+%E4%BD%86%E5%8F%98%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%9E%9C%E7%84%B6%E9%95%BF%E5%BE%97%E5%A5%BD%E7%9C%8B%E7%9A%84%E9%83%BD%E4%B8%8A%E4%BA%A4%E5%9B%BD%E5%AE%B6%E4%BA%86%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "00后“最快女教师”：没考虑辞职",
+      "title": "南京全城默哀1分钟",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=00%E5%90%8E%E2%80%9C%E6%9C%80%E5%BF%AB%E5%A5%B3%E6%95%99%E5%B8%88%E2%80%9D%EF%BC%9A%E6%B2%A1%E8%80%83%E8%99%91%E8%BE%9E%E8%81%8C&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%8D%97%E4%BA%AC%E5%85%A8%E5%9F%8E%E9%BB%98%E5%93%801%E5%88%86%E9%92%9F&sa=fyb_news"
     },
     {
-      "title": "小狼舔铁管舌头被冻住",
+      "title": "82岁任正非现身",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%B0%8F%E7%8B%BC%E8%88%94%E9%93%81%E7%AE%A1%E8%88%8C%E5%A4%B4%E8%A2%AB%E5%86%BB%E4%BD%8F&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=82%E5%B2%81%E4%BB%BB%E6%AD%A3%E9%9D%9E%E7%8E%B0%E8%BA%AB&sa=fyb_news"
     },
     {
-      "title": "王楚钦与孙颖莎冠军自拍",
+      "title": "A股重要调整明起实施",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%8E%8B%E6%A5%9A%E9%92%A6%E4%B8%8E%E5%AD%99%E9%A2%96%E8%8E%8E%E5%86%A0%E5%86%9B%E8%87%AA%E6%8B%8D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=A%E8%82%A1%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD&sa=fyb_news"
     },
     {
-      "title": "塞尔维亚爆炸波及中企 20余人受伤",
+      "title": "海狸家跑了 牙套还在孩子们嘴里",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E6%B3%A2%E5%8F%8A%E4%B8%AD%E4%BC%81+20%E4%BD%99%E4%BA%BA%E5%8F%97%E4%BC%A4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B5%B7%E7%8B%B8%E5%AE%B6%E8%B7%91%E4%BA%86+%E7%89%99%E5%A5%97%E8%BF%98%E5%9C%A8%E5%AD%A9%E5%AD%90%E4%BB%AC%E5%98%B4%E9%87%8C&sa=fyb_news"
     },
     {
-      "title": "风靡全球的千元“丑鞋”遇到麻烦",
+      "title": "经常缺觉的人全身可能处于炎症状态",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%A3%8E%E9%9D%A1%E5%85%A8%E7%90%83%E7%9A%84%E5%8D%83%E5%85%83%E2%80%9C%E4%B8%91%E9%9E%8B%E2%80%9D%E9%81%87%E5%88%B0%E9%BA%BB%E7%83%A6&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%BB%8F%E5%B8%B8%E7%BC%BA%E8%A7%89%E7%9A%84%E4%BA%BA%E5%85%A8%E8%BA%AB%E5%8F%AF%E8%83%BD%E5%A4%84%E4%BA%8E%E7%82%8E%E7%97%87%E7%8A%B6%E6%80%81&sa=fyb_news"
     },
     {
-      "title": "飞行员签完你的签你的",
+      "title": "孙颖莎4比1蒯曼进决赛",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%A3%9E%E8%A1%8C%E5%91%98%E7%AD%BE%E5%AE%8C%E4%BD%A0%E7%9A%84%E7%AD%BE%E4%BD%A0%E7%9A%84&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%941%E8%92%AF%E6%9B%BC%E8%BF%9B%E5%86%B3%E8%B5%9B&sa=fyb_news"
     },
     {
-      "title": "铁路畅行积分不会12月31日统一清零",
+      "title": "“全麻一次记忆力退三年”系误区",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%93%81%E8%B7%AF%E7%95%85%E8%A1%8C%E7%A7%AF%E5%88%86%E4%B8%8D%E4%BC%9A12%E6%9C%8831%E6%97%A5%E7%BB%9F%E4%B8%80%E6%B8%85%E9%9B%B6&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%85%A8%E9%BA%BB%E4%B8%80%E6%AC%A1%E8%AE%B0%E5%BF%86%E5%8A%9B%E9%80%80%E4%B8%89%E5%B9%B4%E2%80%9D%E7%B3%BB%E8%AF%AF%E5%8C%BA&sa=fyb_news"
     },
     {
-      "title": "重庆市委：坚决拥护党中央决定",
+      "title": "南京街头车辆停车鸣笛市民驻足默哀",
       "platform": "百度热搜/头条",
-      "hot": "29203730",
-      "url": "https://www.toutiao.com/trending/7718022036161266227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718022036161266227%22%2C%22hot_board_impr_id%22%3A%2220261213042016963A95AF2EDB0279CA23%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%8D%E5%BA%86%E5%B8%82%E5%A7%94%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%8B%A5%E6%8A%A4%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%22%7D&rank=&style_id=40132&topic_id=7718022036161266227"
+      "hot": "57658503",
+      "url": "https://www.toutiao.com/trending/7715448767087903270/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715448767087903270%22%2C%22hot_board_impr_id%22%3A%2220261213131833668153982B2D9571BAA7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%97%E4%BA%AC%E8%A1%97%E5%A4%B4%E8%BD%A6%E8%BE%86%E5%81%9C%E8%BD%A6%E9%B8%A3%E7%AC%9B%E5%B8%82%E6%B0%91%E9%A9%BB%E8%B6%B3%E9%BB%98%E5%93%80%22%7D&rank=&style_id=40132&topic_id=7715448767087903270"
     },
     {
-      "title": "塞尔维亚爆炸致14名中国公民留院治疗",
+      "title": "孙颖莎挺进女单决赛",
       "platform": "百度热搜/头条",
-      "hot": "26424628",
-      "url": "https://www.toutiao.com/trending/7718384026360221220/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718384026360221220%22%2C%22hot_board_impr_id%22%3A%2220261213042016963A95AF2EDB0279CA23%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E8%87%B414%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%95%99%E9%99%A2%E6%B2%BB%E7%96%97%22%7D&rank=&style_id=40132&topic_id=7718384026360221220"
+      "hot": "52171571",
+      "url": "https://www.toutiao.com/trending/7718632879453900315/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718632879453900315%22%2C%22hot_board_impr_id%22%3A%2220261213131833668153982B2D9571BAA7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8C%BA%E8%BF%9B%E5%A5%B3%E5%8D%95%E5%86%B3%E8%B5%9B%22%7D&rank=&style_id=40132&topic_id=7718632879453900315"
     },
     {
-      "title": "培育和激发内需潜力，我们有底气",
+      "title": "把准六大问题 抓好明年经济",
       "platform": "百度热搜/头条",
-      "hot": "23909992",
-      "url": "https://www.toutiao.com/article/7718303967981912586"
+      "hot": "47206789",
+      "url": "https://www.toutiao.com/article/7718415849241068072"
     }
   ],
   "suggested_topics": [
     {
-      "title": "聚焦发展 “G20时间”的中国声音",
+      "title": "共创发展繁荣的美好未来",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "央视曝光康养水骗局",
+      "title": "“如果有来生 还要帮中国人”",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "顺丰真正的问题是什么",
+      "title": "“领导比较重视” 3个小时就解决了",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "追雪航线火了",
+      "title": "26万亿资金流向“六张网”",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "国补还在 但变了",
+      "title": "“果然长得好看的都上交国家了”",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
