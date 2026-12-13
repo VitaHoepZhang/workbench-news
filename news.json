@@ -1,81 +1,77 @@
 {
-  "updated_at": "2026-12-13T17:50:00+08:00",
+  "updated_at": "2026-12-14T03:40:16+08:00",
   "science": [
     {
-      "title": "中央气象台：14 日至 15 日为雨雪最强时段",
-      "summary": "中央气象台：14 日至 15 日为雨雪最强时段，陕西、河南、湖北、安徽等地雪量历史同期罕见",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 一起“秒懂”G20 迈阿密峰会谈什么",
+      "summary": "「一起“秒懂”G20 迈阿密峰会谈什么」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "2026 最具幸福感城市名单揭晓：杭州连续 20",
-      "summary": "2026 最具幸福感城市名单揭晓：杭州连续 20 年上榜，全国唯一；浙江 13 地入选，全国第一",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 习近平抵达美国迈阿密出席G20峰会",
+      "summary": "「习近平抵达美国迈阿密出席G20峰会」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "长江经济带协同指数最新发布：110 城综合指数平",
-      "summary": "长江经济带协同指数最新发布：110 城综合指数平均值提高 5.32%，上海连续 12 年居首位",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 礼兵分列红毯两侧欢迎习主席",
+      "summary": "「礼兵分列红毯两侧欢迎习主席」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     },
     {
-      "title": "南水北调东中线一期工程全面通水 12 周年：累计",
-      "summary": "南水北调东中线一期工程全面通水 12 周年：累计调水 929 亿立方米，为近 2 亿人提供水资源",
-      "source": "60s读懂世界",
-      "url": "",
-      "heat": "中"
+      "title": "今日热点速览 · 从APEC到G20 中国方案汇聚发展合力",
+      "summary": "「从APEC到G20 中国方案汇聚发展合力」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "消息称比亚迪天神之眼明年将在欧洲正式启用，包含城市领航",
-        "url": "https://www.ithome.com/1/041/198.htm",
-        "summary": "<p data-vmark=\"e7ed\">IT之家 12 月 13 日消息，博主 @向北不断电 今日爆料称，明年（2027 年）天神之眼将在欧洲正式启用，包含城市领航。</p><p style=\"text-align: center;\" d",
+        "title": "乐元素 UE5 侦探开放世界《白银之城》今日公测，登陆 PC、PS5 与移动平台",
+        "url": "https://www.ithome.com/1/041/263.htm",
+        "summary": "<p data-vmark=\"b5c8\">IT之家 12 月 14 日消息，乐元素旗下基于虚幻引擎 5 打造的二次元大世界动作 RPG《白银之城》今日正式开启全球公测，登陆 PC、PlayStation 5、安卓和 iOS 平台。</p><",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "长三角首个“华龙一号”核电项目，中广核浙江三澳 2 号机组首次并网成功",
-        "url": "https://www.ithome.com/1/041/197.htm",
-        "summary": "<p data-vmark=\"6afc\">IT之家 12 月 13 日消息，据“苍南核电”公众号，2026 年 12 月 13 日 12 时 38 分，长三角首个“华龙一号”核电项目 —— 中广核浙江<span>三澳核电项目</span> ",
+        "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
+        "url": "https://www.ithome.com/1/041/262.htm",
+        "summary": "<p data-vmark=\"42e5\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027 年 AI 产品阵容。</p><p data-vmark=\"3d92\">他表示",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布",
-        "url": "https://www.ithome.com/1/041/196.htm",
-        "summary": "<p data-vmark=\"b435\">IT之家 12 月 13 日消息，科技媒体 Sammobile 今日发文，报道称三星正开发 Galaxy Watch 9 Golf Edition 和 Galaxy Watch Ultra 2 Go",
+        "title": "古尔曼：苹果将在 iOS 28 系统重塑 iPhone 多任务体验",
+        "url": "https://www.ithome.com/1/041/261.htm",
+        "summary": "<p data-vmark=\"035c\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼在新一期《Power On》通讯中透露，苹果正着力改善 iPhone 的多任务处理功能。</p><p data-vmark=\"326a\" ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
-        "url": "https://www.ithome.com/1/041/195.htm",
-        "summary": "<p data-vmark=\"2e6e\">IT之家 12 月 13 日消息，今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。</p><p data",
+        "title": "史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品",
+        "url": "https://www.ithome.com/1/041/260.htm",
+        "summary": "<p data-vmark=\"0d53\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，称苹果计划在 iPhone 诞生 20 周年之际掀起有史以来最大规模的产品热潮。</p><p data",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
-        "url": "https://www.ithome.com/1/041/194.htm",
-        "summary": "<p data-vmark=\"86b1\">IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Displa",
+        "title": "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视",
+        "url": "https://www.ithome.com/1/041/259.htm",
+        "summary": "<p data-vmark=\"7272\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果计划在 2027 年推出一系列重磅产品，庆祝 iPhone 问世 20 周年，并考虑为 ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
-        "url": "https://www.ithome.com/1/041/191.htm",
-        "summary": "<p data-vmark=\"3532\">IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售，<strong>补贴到手价约 1439.1 元</strong>。该产品采用八核处理器，最高可扩容至 64TB",
+        "title": "《生化奇兵：典藏版》游戏 Steam 新史低，Steam 国区 24.12 元",
+        "url": "https://www.ithome.com/1/041/258.htm",
+        "summary": "<p data-vmark=\"c7f8\">IT之家 12 月 13 日消息，发行商 2K 近日将《生化奇兵：典藏版》Steam 捆绑包升级为《生化奇兵：传承合集》，已拥有原版的玩家可以免费升级。</p><p style=\"text-alig",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -84,86 +80,6 @@
   },
   "mzu_briefing": {
     "items": [
-      {
-        "title": "中央气象台：14 日至 15 日为雨雪最强时段",
-        "summary": "中央气象台：14 日至 15 日为雨雪最强时段，陕西、河南、湖北、安徽等地雪量历史同期罕见",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "2026 最具幸福感城市名单揭晓：杭州连续 20",
-        "summary": "2026 最具幸福感城市名单揭晓：杭州连续 20 年上榜，全国唯一；浙江 13 地入选，全国第一",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "长江经济带协同指数最新发布：110 城综合指数平",
-        "summary": "长江经济带协同指数最新发布：110 城综合指数平均值提高 5.32%，上海连续 12 年居首位",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "南水北调东中线一期工程全面通水 12 周年：累计",
-        "summary": "南水北调东中线一期工程全面通水 12 周年：累计调水 929 亿立方米，为近 2 亿人提供水资源",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "18 部门联合印发《家庭教育发展 “十五五” 规",
-        "summary": "18 部门联合印发《家庭教育发展 “十五五” 规划》：德育为先，注重家庭家教家风建设",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "医保局：2027 年居民医保个人缴费标准明确为 ",
-        "summary": "医保局：2027 年居民医保个人缴费标准明确为 400 元，实现个人缴费标准连续 3 年不涨",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "医保局：2027 年新增 107 种药品可由医保",
-        "summary": "医保局：2027 年新增 107 种药品可由医保报销；职工医保个账有望买商保产品",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "央行：羊年贺岁普通纪念币、纪念钞将于 2027 ",
-        "summary": "央行：羊年贺岁普通纪念币、纪念钞将于 2027 年 1 月 5 日发行，总量各 1 亿，12 月 22 日开启预约，每人限额 10 枚/张",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "甘肃省博镇馆之宝 “马踏飞燕” 将被国博 “借”",
-        "summary": "甘肃省博镇馆之宝 “马踏飞燕” 将被国博 “借” 走，预计明年 5 月 1 日返还",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
-      {
-        "title": "“马东铁” 开通运营 中国标准轨距客运动车组首次",
-        "summary": "“马东铁” 开通运营 中国标准轨距客运动车组首次在马来西亚投入商用",
-        "source": "60s读懂世界",
-        "url": "",
-        "category": "要闻",
-        "heat": "中"
-      },
       {
         "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
         "url": "https://sspai.com/post/118271",
@@ -217,125 +133,136 @@
   "legal_briefing": {
     "items": [
       {
-        "title": "「日本否认南京大屠杀就是新的犯罪」涉及哪些法律点？",
-        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
+        "title": "被裁员，经济补偿 N / N+1 / 2N 怎么算？",
+        "summary": "经济补偿按工作年限算：每满一年一个月工资（N）；无过失性辞退未提前 30 天通知加一个月（N+1）；违法解除按二倍（2N）。",
         "source": "普法",
-        "heat": "高",
-        "url": "https://www.toutiao.com/trending/7718683541110030875/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718683541110030875%22%2C%22hot_board_impr_id%22%3A%222026121317495712F7A03D7ABEF58D2602%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%90%A6%E8%AE%A4%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E5%B0%B1%E6%98%AF%E6%96%B0%E7%9A%84%E7%8A%AF%E7%BD%AA%22%7D&rank=&style_id=40132&topic_id=7718683541110030875"
+        "heat": "高"
+      },
+      {
+        "title": "买到问题商品，消费者维权的 3 条路",
+        "summary": "先与商家协商；协商不成可向 12315 投诉；数额较大可起诉。网购 7 天无理由退货是法定权利。",
+        "source": "普法",
+        "heat": "高"
+      },
+      {
+        "title": "加班费三档标准：1.5 / 2 / 3 倍",
+        "summary": "工作日延时 150%、休息日不补休 200%、法定节假日 300%。保留加班记录是维权关键证据。",
+        "source": "普法",
+        "heat": "高"
       }
     ]
   },
   "hot_topics": [
     {
-      "title": "习近平离京赴迈阿密出席G20峰会",
+      "title": "一起“秒懂”G20 迈阿密峰会谈什么",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%A6%BB%E4%BA%AC%E8%B5%B4%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%80%E8%B5%B7%E2%80%9C%E7%A7%92%E6%87%82%E2%80%9DG20+%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E8%B0%88%E4%BB%80%E4%B9%88&sa=fyb_news"
     },
     {
-      "title": "人民日报：对蛮横霸座者就该霸气出击",
+      "title": "习近平抵达美国迈阿密出席G20峰会",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%AF%B9%E8%9B%AE%E6%A8%AA%E9%9C%B8%E5%BA%A7%E8%80%85%E5%B0%B1%E8%AF%A5%E9%9C%B8%E6%B0%94%E5%87%BA%E5%87%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news"
     },
     {
-      "title": "国家公祭日南京地铁有1站只过不停",
+      "title": "礼兵分列红毯两侧欢迎习主席",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%A4%BC%E5%85%B5%E5%88%86%E5%88%97%E7%BA%A2%E6%AF%AF%E4%B8%A4%E4%BE%A7%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD&sa=fyb_news"
     },
     {
-      "title": "G20峰会看点前瞻",
+      "title": "从APEC到G20 中国方案汇聚发展合力",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news"
     },
     {
-      "title": "理发35元 顾客转账1035元潇洒离开",
+      "title": "特朗普：将为G20与会政要举行晚宴",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%90%86%E5%8F%9135%E5%85%83+%E9%A1%BE%E5%AE%A2%E8%BD%AC%E8%B4%A61035%E5%85%83%E6%BD%87%E6%B4%92%E7%A6%BB%E5%BC%80&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news"
     },
     {
-      "title": "“日本右翼围攻中使馆账号 作死！”",
+      "title": "8省区部分地区有大到暴雪",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E4%B8%AD%E4%BD%BF%E9%A6%86%E8%B4%A6%E5%8F%B7+%E4%BD%9C%E6%AD%BB%EF%BC%81%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news"
     },
     {
-      "title": "专家提醒：这类人最好滴酒不沾",
+      "title": "医保不再为价高药多付费",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%EF%BC%9A%E8%BF%99%E7%B1%BB%E4%BA%BA%E6%9C%80%E5%A5%BD%E6%BB%B4%E9%85%92%E4%B8%8D%E6%B2%BE&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news"
     },
     {
-      "title": "刘震云：网上我的视频99.9%都是假的",
+      "title": "孙颖莎4比3王艺迪夺得女单冠军",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%88%98%E9%9C%87%E4%BA%91%EF%BC%9A%E7%BD%91%E4%B8%8A%E6%88%91%E7%9A%84%E8%A7%86%E9%A2%9199.9%25%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_news"
     },
     {
-      "title": "财政部：将适当提高养老金",
+      "title": "“我是人民警察 不会害你”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F+%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "一组数据看经济蓬勃新动能",
+      "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B%E7%BB%8F%E6%B5%8E%E8%93%AC%E5%8B%83%E6%96%B0%E5%8A%A8%E8%83%BD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_news"
     },
     {
-      "title": "南京大屠杀照片震动欧美",
+      "title": "60秒看G20峰会举办地迈阿密",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
     },
     {
-      "title": "“全麻一次记忆力退三年”系误区",
+      "title": "光伏板辐射大、快充伤电池？谣言",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%85%A8%E9%BA%BB%E4%B8%80%E6%AC%A1%E8%AE%B0%E5%BF%86%E5%8A%9B%E9%80%80%E4%B8%89%E5%B9%B4%E2%80%9D%E7%B3%BB%E8%AF%AF%E5%8C%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%89%E4%BC%8F%E6%9D%BF%E8%BE%90%E5%B0%84%E5%A4%A7%E3%80%81%E5%BF%AB%E5%85%85%E4%BC%A4%E7%94%B5%E6%B1%A0%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news"
     },
     {
-      "title": "日本否认南京大屠杀就是新的犯罪",
+      "title": "伊朗切断全国最大购物中心天然气",
       "platform": "百度热搜/头条",
-      "hot": "62470028",
-      "url": "https://www.toutiao.com/trending/7718683541110030875/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718683541110030875%22%2C%22hot_board_impr_id%22%3A%222026121317495712F7A03D7ABEF58D2602%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%90%A6%E8%AE%A4%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E5%B0%B1%E6%98%AF%E6%96%B0%E7%9A%84%E7%8A%AF%E7%BD%AA%22%7D&rank=&style_id=40132&topic_id=7718683541110030875"
+      "hot": "53586836",
+      "url": "https://www.toutiao.com/trending/7718755968414990858/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718755968414990858%22%2C%22hot_board_impr_id%22%3A%22202612140340142B0590D7E89781BD650F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E5%88%87%E6%96%AD%E5%85%A8%E5%9B%BD%E6%9C%80%E5%A4%A7%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83%E5%A4%A9%E7%84%B6%E6%B0%94%22%7D&rank=&style_id=40132&topic_id=7718755968414990858"
     },
     {
-      "title": "特朗普：将在海湖庄园举行G20晚宴",
+      "title": "坐飞机带充电宝要求再升级",
       "platform": "百度热搜/头条",
-      "hot": "56525219",
-      "url": "https://www.toutiao.com/trending/7718718671086079515/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718718671086079515%22%2C%22hot_board_impr_id%22%3A%222026121317495712F7A03D7ABEF58D2602%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E5%9C%A8%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E4%B8%BE%E8%A1%8CG20%E6%99%9A%E5%AE%B4%22%7D&rank=&style_id=40132&topic_id=7718718671086079515"
+      "hot": "48487374",
+      "url": "https://www.toutiao.com/trending/7717961969135796260/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717961969135796260%22%2C%22hot_board_impr_id%22%3A%22202612140340142B0590D7E89781BD650F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%22%7D&rank=&style_id=40132&topic_id=7717961969135796260"
     },
     {
-      "title": "锚定合作初心笃行多边主义",
+      "title": "从APEC到G20，中国方案汇聚发展合力",
       "platform": "百度热搜/头条",
-      "hot": "51146133",
-      "url": "https://www.toutiao.com/article/7718556262681674281"
+      "hot": "43873190",
+      "url": "https://www.toutiao.com/article/7718705359749218843"
     }
   ],
   "suggested_topics": [
     {
-      "title": "习近平离京赴迈阿密出席G20峰会",
+      "title": "一起“秒懂”G20 迈阿密峰会谈什么",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "人民日报：对蛮横霸座者就该霸气出击",
+      "title": "习近平抵达美国迈阿密出席G20峰会",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "国家公祭日南京地铁有1站只过不停",
+      "title": "礼兵分列红毯两侧欢迎习主席",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "G20峰会看点前瞻",
+      "title": "从APEC到G20 中国方案汇聚发展合力",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "理发35元 顾客转账1035元潇洒离开",
+      "title": "特朗普：将为G20与会政要举行晚宴",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
