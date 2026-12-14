@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-14T18:18:37+08:00",
-  "indices": [],
-  "sectors": [],
+  "updated_at": "2026-12-15T05:54:42+08:00",
+  "indices": [
+    {
+      "name": "上证指数",
+      "value": 3632.59,
+      "change": 3.49,
+      "pct": 0.1
+    },
+    {
+      "name": "深证成指",
+      "value": 10748.88,
+      "change": 64.52,
+      "pct": 0.6
+    },
+    {
+      "name": "创业板指",
+      "value": 2322.64,
+      "change": 5.68,
+      "pct": 0.25
+    }
+  ],
+  "sectors": [
+    {
+      "name": "输变电设备",
+      "change": 4.55
+    },
+    {
+      "name": "综合乘用车",
+      "change": 4.31
+    },
+    {
+      "name": "热力服务",
+      "change": 3.87
+    },
+    {
+      "name": "乘用车",
+      "change": 3.84
+    },
+    {
+      "name": "光伏主材",
+      "change": 3.55
+    },
+    {
+      "name": "公路货运",
+      "change": 2.9
+    },
+    {
+      "name": "电动乘用车",
+      "change": 2.9
+    },
+    {
+      "name": "品牌化妆品",
+      "change": 2.82
+    }
+  ],
   "macro": [],
   "policy": [],
   "watch": []
