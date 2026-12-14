@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-14T03:40:16+08:00",
+  "updated_at": "2026-12-14T12:29:09+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 一起“秒懂”G20 迈阿密峰会谈什么",
-      "summary": "「一起“秒懂”G20 迈阿密峰会谈什么」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "多部门会商：本轮雨雪冰冻天气河南、安徽、湖北、湖",
+      "summary": "多部门会商：本轮雨雪冰冻天气河南、安徽、湖北、湖南等地部分地区雨雪日数较长，重要基础设施承压大",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 习近平抵达美国迈阿密出席G20峰会",
-      "summary": "「习近平抵达美国迈阿密出席G20峰会」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "11 省区国省干线的 54 个路段因降雪封闭管控",
+      "summary": "11 省区国省干线的 54 个路段因降雪封闭管控；三部门向河南、湖北、湖南调拨 1.5 万件中央救灾物资",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 礼兵分列红毯两侧欢迎习主席",
-      "summary": "「礼兵分列红毯两侧欢迎习主席」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "世界羽联巡回赛总决赛：国羽收获女单、女双、混双冠",
+      "summary": "世界羽联巡回赛总决赛：国羽收获女单、女双、混双冠军",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 从APEC到G20 中国方案汇聚发展合力",
-      "summary": "「从APEC到G20 中国方案汇聚发展合力」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "2026 年世界无人机竞速锦标赛收官 ：中国队首",
+      "summary": "2026 年世界无人机竞速锦标赛收官 ：中国队首夺团体冠军，共获 2 金 2 银 2 铜 ，创下该项赛事以来的最好成绩",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "乐元素 UE5 侦探开放世界《白银之城》今日公测，登陆 PC、PS5 与移动平台",
-        "url": "https://www.ithome.com/1/041/263.htm",
-        "summary": "<p data-vmark=\"b5c8\">IT之家 12 月 14 日消息，乐元素旗下基于虚幻引擎 5 打造的二次元大世界动作 RPG《白银之城》今日正式开启全球公测，登陆 PC、PlayStation 5、安卓和 iOS 平台。</p><",
+        "title": "蔚来全新 ET5T 旅行车外观官图公布，12 月 19 日 NIO Day 发布",
+        "url": "https://www.ithome.com/1/041/440.htm",
+        "summary": "<p data-vmark=\"4710\">IT之家 12 月 14 日消息，今日蔚来官方公布了蔚来全新 ET5T 的外观官图，新车将于 12 月 19 日在 NIO Day 2026 迎来首秀。</p><p style=\"text-alig",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
-        "url": "https://www.ithome.com/1/041/262.htm",
-        "summary": "<p data-vmark=\"42e5\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，再次提到了苹果 2027 年 AI 产品阵容。</p><p data-vmark=\"3d92\">他表示",
+        "title": "微信官宣支持“方言语音转文字”，识别覆盖全国 171 个城市或地区",
+        "url": "https://www.ithome.com/1/041/438.htm",
+        "summary": "<p data-vmark=\"1d77\">IT之家 12 月 14 日消息，微信官方今日宣布推出新能力“<strong>可方言转文字</strong>”，长辈用自己最熟悉的方言发语音，你也能在任何场合下一眼看懂，无需反复听。</p><p d",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "古尔曼：苹果将在 iOS 28 系统重塑 iPhone 多任务体验",
-        "url": "https://www.ithome.com/1/041/261.htm",
-        "summary": "<p data-vmark=\"035c\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼在新一期《Power On》通讯中透露，苹果正着力改善 iPhone 的多任务处理功能。</p><p data-vmark=\"326a\" ",
+        "title": "澳门轻轨 12 月 21 日上线首批“多元电子支付闸机”，支持支付宝 / 微信 / 云闪付乘车码乘车",
+        "url": "https://www.ithome.com/1/041/418.htm",
+        "summary": "<p data-vmark=\"ecca\">IT之家 12 月 14 日消息，据中国澳门特区政府官网，为适应澳门本地居民及访澳旅客的日常支付习惯，进一步提升出行便利性，澳门轻轨全线车站首批“多元电子支付闸机”已完成安装，将于 12 月 21 ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品",
-        "url": "https://www.ithome.com/1/041/260.htm",
-        "summary": "<p data-vmark=\"0d53\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，称苹果计划在 iPhone 诞生 20 周年之际掀起有史以来最大规模的产品热潮。</p><p data",
+        "title": "OPPO ColorOS 十二月体验升级发布：相机相册支持调色盘、可导出超清 6 秒长实况等",
+        "url": "https://www.ithome.com/1/041/399.htm",
+        "summary": "<p data-vmark=\"23da\">IT之家 12 月 14 日消息，OPPO（含一加、真我）智能终端设备操作系统官方微博今日发布了 ColorOS 系统的十二月体验升级。</p><p style=\"text-align: cente",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视",
-        "url": "https://www.ithome.com/1/041/259.htm",
-        "summary": "<p data-vmark=\"7272\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果计划在 2027 年推出一系列重磅产品，庆祝 iPhone 问世 20 周年，并考虑为 ",
+        "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机上架：43 小时续航、主打“空气感佩戴”",
+        "url": "https://www.ithome.com/1/041/398.htm",
+        "summary": "<p data-vmark=\"56fd\">IT之家 12 月 14 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东上架，该耳机主打“空气感佩戴”，提供 43 小时续航，不过尚未公布价格信息。</p><p styl",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "《生化奇兵：典藏版》游戏 Steam 新史低，Steam 国区 24.12 元",
-        "url": "https://www.ithome.com/1/041/258.htm",
-        "summary": "<p data-vmark=\"c7f8\">IT之家 12 月 13 日消息，发行商 2K 近日将《生化奇兵：典藏版》Steam 捆绑包升级为《生化奇兵：传承合集》，已拥有原版的玩家可以免费升级。</p><p style=\"text-alig",
+        "title": "“AI 教父”辛顿：大型银行很有可能被 AI 攻陷",
+        "url": "https://www.ithome.com/1/041/397.htm",
+        "summary": "<p data-vmark=\"0337\">IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫痪大型银行的网络攻击。此前，外界对 AI 发现广泛使用",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,102 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "多部门会商：本轮雨雪冰冻天气河南、安徽、湖北、湖",
+        "summary": "多部门会商：本轮雨雪冰冻天气河南、安徽、湖北、湖南等地部分地区雨雪日数较长，重要基础设施承压大",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "11 省区国省干线的 54 个路段因降雪封闭管控",
+        "summary": "11 省区国省干线的 54 个路段因降雪封闭管控；三部门向河南、湖北、湖南调拨 1.5 万件中央救灾物资",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "世界羽联巡回赛总决赛：国羽收获女单、女双、混双冠",
+        "summary": "世界羽联巡回赛总决赛：国羽收获女单、女双、混双冠军",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "2026 年世界无人机竞速锦标赛收官 ：中国队首",
+        "summary": "2026 年世界无人机竞速锦标赛收官 ：中国队首夺团体冠军，共获 2 金 2 银 2 铜 ，创下该项赛事以来的最好成绩",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "第十六届中国航展闭幕：签订总值约 2980 亿元",
+        "summary": "第十六届中国航展闭幕：签订总值约 2980 亿元合作协议，主展区吸引 55.4 万人参观",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "电动飞机来了",
+        "summary": "电动飞机来了，京沪公务机单座价格有望降到 4000 元以内，仅为目前民航商务舱票价的一半",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "杨利伟珠海发声：登月关键技术已突破",
+        "summary": "杨利伟珠海发声：登月关键技术已突破，2030 年前一定会看到中国航天员登上月球",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "上海跨年迎新消费季启动：消费券、国补、区补叠加商",
+        "summary": "上海跨年迎新消费季启动：消费券、国补、区补叠加商场大促",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "中欧班列 “中通道” 年内通行 4507 列",
+        "summary": "中欧班列 “中通道” 年内通行 4507 列，运送货物 451.5 万吨，同比增长 25.4%，创历史同期新高",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "日本相机在中国卖不动了：10 月同比下跌 49%",
+        "summary": "日本相机在中国卖不动了：10 月同比下跌 49%，远超全球 23% 的降幅",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+        "url": "https://sspai.com/post/120610",
+        "summary": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+        "url": "https://sspai.com/post/120643",
+        "summary": "<p>民航局将充电宝 3C 要求扩大到境内始发国际航班</p><p>OpenAI 发布 GPT-6.3 Astra</p><p>TGA 2026 奖项公布</p><p>澳大利亚青少年社交媒体禁令实施半年效果不佳</p><p>闲鱼禁售境外大模",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
         "url": "https://sspai.com/post/118271",
@@ -111,22 +211,6 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
-        "url": "https://sspai.com/post/84834",
-        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "AI 时代，孩子还需要培养阅读能力吗？",
-        "url": "https://sspai.com/post/118462",
-        "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。<a href=&#34;https://sspai.com/post/118462&#34; target=&#34;_blank&#34;",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
@@ -154,115 +238,115 @@
   },
   "hot_topics": [
     {
-      "title": "一起“秒懂”G20 迈阿密峰会谈什么",
+      "title": "习近平抵达迈阿密出席G20峰会",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%80%E8%B5%B7%E2%80%9C%E7%A7%92%E6%87%82%E2%80%9DG20+%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E8%B0%88%E4%BB%80%E4%B9%88&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news"
     },
     {
-      "title": "习近平抵达美国迈阿密出席G20峰会",
+      "title": "习近平对甘肃5.8级地震作重要指示",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news"
     },
     {
-      "title": "礼兵分列红毯两侧欢迎习主席",
+      "title": "特朗普发文欢迎后补充专机抵达画面",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%A4%BC%E5%85%B5%E5%88%86%E5%88%97%E7%BA%A2%E6%AF%AF%E4%B8%A4%E4%BE%A7%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2&sa=fyb_news"
     },
     {
-      "title": "从APEC到G20 中国方案汇聚发展合力",
+      "title": "70秒看懂G20峰会是个什么会",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=70%E7%A7%92%E7%9C%8B%E6%87%82G20%E5%B3%B0%E4%BC%9A%E6%98%AF%E4%B8%AA%E4%BB%80%E4%B9%88%E4%BC%9A&sa=fyb_news"
     },
     {
-      "title": "特朗普：将为G20与会政要举行晚宴",
+      "title": "高市早苗带着“投名状”赴美",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%B8%A6%E7%9D%80%E2%80%9C%E6%8A%95%E5%90%8D%E7%8A%B6%E2%80%9D%E8%B5%B4%E7%BE%8E&sa=fyb_news"
     },
     {
-      "title": "8省区部分地区有大到暴雪",
+      "title": "12年花近40亿美元 贾跃亭放弃造车",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=12%E5%B9%B4%E8%8A%B1%E8%BF%9140%E4%BA%BF%E7%BE%8E%E5%85%83+%E8%B4%BE%E8%B7%83%E4%BA%AD%E6%94%BE%E5%BC%83%E9%80%A0%E8%BD%A6&sa=fyb_news"
     },
     {
-      "title": "医保不再为价高药多付费",
+      "title": "甘肃地震救援最新情况",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E6%95%91%E6%8F%B4%E6%9C%80%E6%96%B0%E6%83%85%E5%86%B5&sa=fyb_news"
     },
     {
-      "title": "孙颖莎4比3王艺迪夺得女单冠军",
+      "title": "班级群接龙驱逐9岁学生",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%8F%AD%E7%BA%A7%E7%BE%A4%E6%8E%A5%E9%BE%99%E9%A9%B1%E9%80%909%E5%B2%81%E5%AD%A6%E7%94%9F&sa=fyb_news"
     },
     {
-      "title": "“我是人民警察 不会害你”",
+      "title": "甘肃会宁地震已致甘肃6380间房屋倒损",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F+%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%836380%E9%97%B4%E6%88%BF%E5%B1%8B%E5%80%92%E6%8D%9F&sa=fyb_news"
     },
     {
-      "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
+      "title": "看见中国经济的确定性力量",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%9C%8B%E8%A7%81%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E7%A1%AE%E5%AE%9A%E6%80%A7%E5%8A%9B%E9%87%8F&sa=fyb_news"
     },
     {
-      "title": "60秒看G20峰会举办地迈阿密",
+      "title": "甘肃宁夏各预拨2000万元抗震救灾",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E5%AE%81%E5%A4%8F%E5%90%84%E9%A2%84%E6%8B%A82000%E4%B8%87%E5%85%83%E6%8A%97%E9%9C%87%E6%95%91%E7%81%BE&sa=fyb_news"
     },
     {
-      "title": "光伏板辐射大、快充伤电池？谣言",
+      "title": "向飞机扔硬币？是祸不是福",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%85%89%E4%BC%8F%E6%9D%BF%E8%BE%90%E5%B0%84%E5%A4%A7%E3%80%81%E5%BF%AB%E5%85%85%E4%BC%A4%E7%94%B5%E6%B1%A0%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%90%91%E9%A3%9E%E6%9C%BA%E6%89%94%E7%A1%AC%E5%B8%81%EF%BC%9F%E6%98%AF%E7%A5%B8%E4%B8%8D%E6%98%AF%E7%A6%8F&sa=fyb_news"
     },
     {
-      "title": "伊朗切断全国最大购物中心天然气",
+      "title": "习近平对甘肃5.8级地震作出重要指示",
       "platform": "百度热搜/头条",
-      "hot": "53586836",
-      "url": "https://www.toutiao.com/trending/7718755968414990858/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718755968414990858%22%2C%22hot_board_impr_id%22%3A%22202612140340142B0590D7E89781BD650F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E5%88%87%E6%96%AD%E5%85%A8%E5%9B%BD%E6%9C%80%E5%A4%A7%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83%E5%A4%A9%E7%84%B6%E6%B0%94%22%7D&rank=&style_id=40132&topic_id=7718755968414990858"
+      "hot": "25978380",
+      "url": "https://www.toutiao.com/article/7718973974054519315"
     },
     {
-      "title": "坐飞机带充电宝要求再升级",
+      "title": "全球经济治理的中国答卷",
       "platform": "百度热搜/头条",
-      "hot": "48487374",
-      "url": "https://www.toutiao.com/trending/7717961969135796260/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717961969135796260%22%2C%22hot_board_impr_id%22%3A%22202612140340142B0590D7E89781BD650F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%22%7D&rank=&style_id=40132&topic_id=7717961969135796260"
+      "hot": "21269299",
+      "url": "https://www.toutiao.com/article/7718939132197683755"
     },
     {
-      "title": "从APEC到G20，中国方案汇聚发展合力",
+      "title": "杭州下雪了",
       "platform": "百度热搜/头条",
-      "hot": "43873190",
-      "url": "https://www.toutiao.com/article/7718705359749218843"
+      "hot": "19245257",
+      "url": "https://www.toutiao.com/trending/7718970588933456422/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718970588933456422%22%2C%22hot_board_impr_id%22%3A%22202612141229048E8731A2396EF207551D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%AD%E5%B7%9E%E4%B8%8B%E9%9B%AA%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7718970588933456422"
     }
   ],
   "suggested_topics": [
     {
-      "title": "一起“秒懂”G20 迈阿密峰会谈什么",
+      "title": "习近平抵达迈阿密出席G20峰会",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "习近平抵达美国迈阿密出席G20峰会",
+      "title": "习近平对甘肃5.8级地震作重要指示",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "礼兵分列红毯两侧欢迎习主席",
+      "title": "特朗普发文欢迎后补充专机抵达画面",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "从APEC到G20 中国方案汇聚发展合力",
+      "title": "70秒看懂G20峰会是个什么会",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "特朗普：将为G20与会政要举行晚宴",
+      "title": "高市早苗带着“投名状”赴美",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]

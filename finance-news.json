@@ -1,57 +1,38 @@
 {
-  "updated_at": "2026-12-14T03:40:16+08:00",
-  "indices": [
-    {
-      "name": "上证指数",
-      "value": 3629.1,
-      "change": -23.61,
-      "pct": -0.65
-    },
-    {
-      "name": "深证成指",
-      "value": 10684.36,
-      "change": -110.74,
-      "pct": -1.03
-    },
-    {
-      "name": "创业板指",
-      "value": 2316.96,
-      "change": -22.35,
-      "pct": -0.96
-    }
-  ],
+  "updated_at": "2026-12-14T12:29:09+08:00",
+  "indices": [],
   "sectors": [
     {
-      "name": "其他养殖",
-      "change": 8.46
+      "name": "输变电设备",
+      "change": 4.47
     },
     {
-      "name": "院线",
-      "change": 5.14
+      "name": "光伏主材",
+      "change": 3.82
     },
     {
-      "name": "人工景区",
-      "change": 4.76
+      "name": "综合乘用车",
+      "change": 3.81
     },
     {
-      "name": "清洁小家电",
-      "change": 4.73
+      "name": "热力服务",
+      "change": 3.66
     },
     {
-      "name": "蓄电池及其他电池",
-      "change": 4.64
+      "name": "乘用车",
+      "change": 3.61
     },
     {
-      "name": "鞋帽及其他",
-      "change": 4.35
+      "name": "电动乘用车",
+      "change": 3.21
     },
     {
-      "name": "培训教育",
-      "change": 4.34
+      "name": "宠物食品",
+      "change": 2.95
     },
     {
-      "name": "餐饮",
-      "change": 4.19
+      "name": "公路货运",
+      "change": 2.95
     }
   ],
   "macro": [],
