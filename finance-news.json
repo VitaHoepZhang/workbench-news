@@ -1,40 +1,7 @@
 {
-  "updated_at": "2026-12-14T12:29:09+08:00",
+  "updated_at": "2026-12-14T18:18:37+08:00",
   "indices": [],
-  "sectors": [
-    {
-      "name": "输变电设备",
-      "change": 4.47
-    },
-    {
-      "name": "光伏主材",
-      "change": 3.82
-    },
-    {
-      "name": "综合乘用车",
-      "change": 3.81
-    },
-    {
-      "name": "热力服务",
-      "change": 3.66
-    },
-    {
-      "name": "乘用车",
-      "change": 3.61
-    },
-    {
-      "name": "电动乘用车",
-      "change": 3.21
-    },
-    {
-      "name": "宠物食品",
-      "change": 2.95
-    },
-    {
-      "name": "公路货运",
-      "change": 2.95
-    }
-  ],
+  "sectors": [],
   "macro": [],
   "policy": [],
   "watch": []
