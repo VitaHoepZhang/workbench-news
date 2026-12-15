@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-15T05:54:42+08:00",
+  "updated_at": "2026-12-15T18:55:07+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 习近平对甘肃会宁地震作出重要指示",
-      "summary": "「习近平对甘肃会宁地震作出重要指示」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "消费税改革落地：2027 年 1 月 1 日起",
+      "summary": "消费税改革落地：2027 年 1 月 1 日起，小汽车等 5 品目征收环节后移至零售，官方明确税负总体不变",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 习近平出席G20峰会并发表重要讲话",
-      "summary": "「习近平出席G20峰会并发表重要讲话」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "央行：今年前 11 个月我国人民币贷款增加 11",
+      "summary": "央行：今年前 11 个月我国人民币贷款增加 11.64 万亿元，人民币存款增加 23.03 万亿元",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 习近平同二十国集团领导人集体合影",
-      "summary": "「习近平同二十国集团领导人集体合影」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "我国主权财富基金发布 2025 年年报：过去十年",
+      "summary": "我国主权财富基金发布 2025 年年报：过去十年累计年化净收益率 8.6%",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 迈阿密迎来G20峰会时刻",
-      "summary": "「迈阿密迎来G20峰会时刻」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "中央财办：明年要适当提高城乡居民基础养老金和退休",
+      "summary": "中央财办：明年要适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低群体倾斜",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "苹果 iOS/iPadOS 27.3 正式版发布",
-        "url": "https://www.ithome.com/1/041/820.htm",
-        "summary": "<p data-vmark=\"0000\"> IT之家 12 月 15 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3 更新（内部版本号：24C69），本次更新距离上次发布正式版间隔 35 天。</",
+        "title": "全球首架空地互联版 C919 大飞机入列东航，万米高空免费上网",
+        "url": "https://www.ithome.com/1/042/385.htm",
+        "summary": "<p data-vmark=\"de12\">IT之家 12 月 15 日消息，中国东方航空今日宣布，全球首架具备空地互联功能的 C919 客机已于 12 月 11 日接收。该机注册号为 B-65CS，入列东航机队后将执行商业航班，届时旅客可在",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "苹果 watchOS 27.3 正式版发布",
-        "url": "https://www.ithome.com/1/041/819.htm",
-        "summary": "<p data-vmark=\"0000\"> IT之家 12 月 15 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 更新（内部版本号：24S310），本次更新距离上次发布正式版间隔 35 天。</p> <",
+        "title": "GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字",
+        "url": "https://www.ithome.com/1/042/380.htm",
+        "summary": "<p data-vmark=\"e4ad\">IT之家 12 月 15 日消息，本月 12 日，<a target=\"_blank\" href=\"https://www.ithome.com/1/040/785.htm\">OpenAI 最强 A",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "苹果 visionOS 27.3 正式版发布",
-        "url": "https://www.ithome.com/1/041/818.htm",
-        "summary": "<p data-vmark=\"0000\"> IT之家 12 月 15 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3 更新（内部版本号：24N311），本次更新距离上次发布正式版间隔 35 天。</p> <",
+        "title": "HTC AI 吊坠现身美国 FCC 数据库，外观曝光",
+        "url": "https://www.ithome.com/1/042/375.htm",
+        "summary": "<p data-vmark=\"4898\">IT之家 12 月 15 日消息，HTC 一款名为 Wearable AI Device 004 的 AI 设备近日现身美国 FCC 数据库，外观照片、说明书等细节悉数曝光。</p><p data-",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "苹果 macOS 27.3 正式版发布",
-        "url": "https://www.ithome.com/1/041/817.htm",
-        "summary": "<p data-vmark=\"0000\"> IT之家 12 月 15 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 更新（内部版本号：26C62），本次更新距离上次发布正式版间隔 35 天。</p> <p style=\"",
+        "title": "商汤发布 SenseNova 6.9 Flash：主打三维空间构建与代码生成视频，目标 2027 年国产芯片承载八成推理",
+        "url": "https://www.ithome.com/1/042/374.htm",
+        "summary": "<p data-vmark=\"4293\">IT之家 12 月 15 日消息，商汤科技昨日发布了商汤日日新 SenseNova 6.9 Flash。官方将其定位为以理解与生成统一架构重塑三维与动态视觉创作的 Flash 级模型，主打在较小体量",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "苹果 iPadOS 27.3 正式版发布",
-        "url": "https://www.ithome.com/1/041/816.htm",
-        "summary": "<p data-vmark=\"0000\"> IT之家 12 月 15 日消息，苹果今日向 iPad 用户推送了 iPadOS 27.3 更新，本次更新距离上次发布正式版间隔 35 天。</p> <p style=\"text-align: c",
+        "title": "《流放之路 2》转免后人气飙升：首周末全平台在线 95.8 万人，Steam 峰值 68.2 万",
+        "url": "https://www.ithome.com/1/042/364.htm",
+        "summary": "<p data-vmark=\"bf5e\">IT之家 12 月 15 日消息，《流放之路 2》（Path of Exile 2）于当地时间 12 月 11 日正式推出 1.0 版本并转为免费游玩，后续迎来玩家数量大幅增长。</p><p dat",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区",
-        "url": "https://www.ithome.com/1/041/811.htm",
-        "summary": "<p data-vmark=\"e69a\">IT之家 12 月 14 日消息，程序员问答平台 Stack Overflow CEO Prashanth Chandrasekar 今日接受 The Verge 采访，<strong>他认为有关 ",
+        "title": "英特尔遭勒索组织点名：限期 12 月 21 日前支付赎金，目前尚无入侵证据",
+        "url": "https://www.ithome.com/1/042/343.htm",
+        "summary": "<p data-vmark=\"3f7f\">IT之家 12 月 15 日消息，勒索软件组织 The Gentlemen 已将英特尔列入其数据泄露网站的受害者名单，并设置了 2026 年 12 月 21 日的最后期限，要求英特尔支付赎金，否则将",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -81,49 +85,129 @@
   "mzu_briefing": {
     "items": [
       {
+        "title": "消费税改革落地：2027 年 1 月 1 日起",
+        "summary": "消费税改革落地：2027 年 1 月 1 日起，小汽车等 5 品目征收环节后移至零售，官方明确税负总体不变",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "央行：今年前 11 个月我国人民币贷款增加 11",
+        "summary": "央行：今年前 11 个月我国人民币贷款增加 11.64 万亿元，人民币存款增加 23.03 万亿元",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "我国主权财富基金发布 2025 年年报：过去十年",
+        "summary": "我国主权财富基金发布 2025 年年报：过去十年累计年化净收益率 8.6%",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "中央财办：明年要适当提高城乡居民基础养老金和退休",
+        "summary": "中央财办：明年要适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低群体倾斜",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "宁波年内外贸出口首次突破万亿元",
+        "summary": "宁波年内外贸出口首次突破万亿元，继深圳、上海、苏州之后全国第 4 个 “出口破万亿” 城市",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "恒大汽车正式从港股退市：市值曾超 6700 亿",
+        "summary": "恒大汽车正式从港股退市：市值曾超 6700 亿，如今账上只剩 20 万",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "2027 北京亦庄人形机器人半马 4 月 18 ",
+        "summary": "2027 北京亦庄人形机器人半马 4 月 18 日举办，竞速组全面取消遥控操作，取消备用机器人",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "DeepSeek 更新 V4.1-Flash 模",
+        "summary": "DeepSeek 更新 V4.1-Flash 模型：通过英伟达和昇腾 950DT 联合训练，API 价格不变",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "微信推出新能力：可方言转文字",
+        "summary": "微信推出新能力：可方言转文字，已支持包括西南官话、闽方言、湘方言、粤方言、客家官话等 14 类方言",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "《2026 亚太知识竞争力指数》发布：新加坡继续",
+        "summary": "《2026 亚太知识竞争力指数》发布：新加坡继续蝉联第一，上海重返第二，中国香港从第六升至第三",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+        "url": "https://sspai.com/post/120727",
+        "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+        "url": "https://sspai.com/post/120587",
+        "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "这个跨年夜，来贵阳和科技一起过节",
+        "url": "https://sspai.com/post/120730",
+        "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+        "url": "https://sspai.com/post/118404",
+        "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。<a href=&#34;https://sspai.com/post/118404&#34; target=&#34;_blank&#34;>查看全",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "派早报：vivo 发布 vivo S70 系列新机等",
+        "url": "https://sspai.com/post/120722",
+        "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
         "title": "派评 | 近期值得关注的 App",
         "url": "https://sspai.com/post/120675",
         "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=&#34;https://sspai.com/post/120675&#34; target=&#34;_blank&#34",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-        "url": "https://sspai.com/post/120661",
-        "summary": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-        "url": "https://sspai.com/post/120610",
-        "summary": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
-        "url": "https://sspai.com/post/120643",
-        "summary": "<p>民航局将充电宝 3C 要求扩大到境内始发国际航班</p><p>OpenAI 发布 GPT-6.3 Astra</p><p>TGA 2026 奖项公布</p><p>澳大利亚青少年社交媒体禁令实施半年效果不佳</p><p>闲鱼禁售境外大模",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
-        "url": "https://sspai.com/post/118271",
-        "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？<a href=&#34;https://sspai.com/post/118271&#34; target=&#34;_blank&#",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "如何看待可穿戴设备给出的健康建议？",
-        "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
-        "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...<a href=&#34;htt",
         "source": "少数派",
         "category": "科技",
         "heat": "高"
@@ -154,115 +238,115 @@
   },
   "hot_topics": [
     {
-      "title": "习近平对甘肃会宁地震作出重要指示",
+      "title": "习近平会见英国首相伯纳姆",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%BC%AF%E7%BA%B3%E5%A7%86&sa=fyb_news"
     },
     {
-      "title": "习近平出席G20峰会并发表重要讲话",
+      "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E5%B9%B6%E5%8F%91%E8%A1%A8%E9%87%8D%E8%A6%81%E8%AE%B2%E8%AF%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5&sa=fyb_news"
     },
     {
-      "title": "习近平同二十国集团领导人集体合影",
+      "title": "六大行集体发声",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E9%A2%86%E5%AF%BC%E4%BA%BA%E9%9B%86%E4%BD%93%E5%90%88%E5%BD%B1&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_news"
     },
     {
-      "title": "迈阿密迎来G20峰会时刻",
+      "title": "11月份经济运行总体平稳",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=11%E6%9C%88%E4%BB%BD%E7%BB%8F%E6%B5%8E%E8%BF%90%E8%A1%8C%E6%80%BB%E4%BD%93%E5%B9%B3%E7%A8%B3&sa=fyb_news"
     },
     {
-      "title": "特朗普系红色领带亮相",
+      "title": "雪后武汉东湖美成一幅水墨画",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%B3%BB%E7%BA%A2%E8%89%B2%E9%A2%86%E5%B8%A6%E4%BA%AE%E7%9B%B8&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%9B%AA%E5%90%8E%E6%AD%A6%E6%B1%89%E4%B8%9C%E6%B9%96%E7%BE%8E%E6%88%90%E4%B8%80%E5%B9%85%E6%B0%B4%E5%A2%A8%E7%94%BB&sa=fyb_news"
     },
     {
-      "title": "“DeepSeek想要变成人了”",
+      "title": "A股再度上演大奇迹日",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9CDeepSeek%E6%83%B3%E8%A6%81%E5%8F%98%E6%88%90%E4%BA%BA%E4%BA%86%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=A%E8%82%A1%E5%86%8D%E5%BA%A6%E4%B8%8A%E6%BC%94%E5%A4%A7%E5%A5%87%E8%BF%B9%E6%97%A5&sa=fyb_news"
     },
     {
-      "title": "提高养老金 向待遇较低群体倾斜",
+      "title": "暴雪大暴雪冻雨！进入最强时段",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91+%E5%90%91%E5%BE%85%E9%81%87%E8%BE%83%E4%BD%8E%E7%BE%A4%E4%BD%93%E5%80%BE%E6%96%9C&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%9A%B4%E9%9B%AA%E5%A4%A7%E6%9A%B4%E9%9B%AA%E5%86%BB%E9%9B%A8%EF%BC%81%E8%BF%9B%E5%85%A5%E6%9C%80%E5%BC%BA%E6%97%B6%E6%AE%B5&sa=fyb_news"
     },
     {
-      "title": "东北第一城 又迎“榜一大哥”",
+      "title": "浙大博士称彻底解决JEPA引爆AI圈",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E7%AC%AC%E4%B8%80%E5%9F%8E+%E5%8F%88%E8%BF%8E%E2%80%9C%E6%A6%9C%E4%B8%80%E5%A4%A7%E5%93%A5%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B5%99%E5%A4%A7%E5%8D%9A%E5%A3%AB%E7%A7%B0%E5%BD%BB%E5%BA%95%E8%A7%A3%E5%86%B3JEPA%E5%BC%95%E7%88%86AI%E5%9C%88&sa=fyb_news"
     },
     {
-      "title": "三方面原因加重甘肃地震人员伤亡",
+      "title": "疯狂补维D的年轻人吃错药了吗",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%89%E6%96%B9%E9%9D%A2%E5%8E%9F%E5%9B%A0%E5%8A%A0%E9%87%8D%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E4%BA%BA%E5%91%98%E4%BC%A4%E4%BA%A1&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%96%AF%E7%8B%82%E8%A1%A5%E7%BB%B4D%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%90%83%E9%94%99%E8%8D%AF%E4%BA%86%E5%90%97&sa=fyb_news"
     },
     {
-      "title": "八个维度读懂明年经济工作“施工图”",
+      "title": "会宁地震震区全面恢复供电",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%85%AB%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E2%80%9C%E6%96%BD%E5%B7%A5%E5%9B%BE%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E9%9C%87%E5%8C%BA%E5%85%A8%E9%9D%A2%E6%81%A2%E5%A4%8D%E4%BE%9B%E7%94%B5&sa=fyb_news"
     },
     {
-      "title": "深圳人排队入“托”",
+      "title": "充电宝成了“年抛”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E4%BA%BA%E6%8E%92%E9%98%9F%E5%85%A5%E2%80%9C%E6%89%98%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%90%E4%BA%86%E2%80%9C%E5%B9%B4%E6%8A%9B%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "“铁路畅行积分12月31日清零”不实",
+      "title": "这些降雪天气相关信息都是假的",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%93%81%E8%B7%AF%E7%95%85%E8%A1%8C%E7%A7%AF%E5%88%8612%E6%9C%8831%E6%97%A5%E6%B8%85%E9%9B%B6%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news"
     },
     {
-      "title": "金价大跌 有人3万多买金饰",
+      "title": "外围大跌国产链集体狂飙",
       "platform": "百度热搜/头条",
-      "hot": "73383943",
-      "url": "https://www.toutiao.com/trending/7719129340735210022/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719129340735210022%22%2C%22hot_board_impr_id%22%3A%22202612150554383157DE4593DDC203099D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E4%BB%B7%E5%A4%A7%E8%B7%8C+%E6%9C%89%E4%BA%BA3%E4%B8%87%E5%A4%9A%E4%B9%B0%E9%87%91%E9%A5%B0%22%7D&rank=&style_id=40132&topic_id=7719129340735210022"
+      "hot": "25575834",
+      "url": "https://www.toutiao.com/trending/7719352003893953062/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719352003893953062%22%2C%22hot_board_impr_id%22%3A%22202612151855041614516DC869250681C8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%96%E5%9B%B4%E5%A4%A7%E8%B7%8C%E5%9B%BD%E4%BA%A7%E9%93%BE%E9%9B%86%E4%BD%93%E7%8B%82%E9%A3%99%22%7D&rank=&style_id=40132&topic_id=7719352003893953062"
     },
     {
-      "title": "美方称特朗普没时间与高市早苗会谈",
+      "title": "G20晚宴为何选在这里",
       "platform": "百度热搜/头条",
-      "hot": "66400538",
-      "url": "https://www.toutiao.com/trending/7718616244030590527/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718616244030590527%22%2C%22hot_board_impr_id%22%3A%22202612150554383157DE4593DDC203099D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E6%96%B9%E7%A7%B0%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%BC%9A%E8%B0%88%22%7D&rank=&style_id=40132&topic_id=7718616244030590527"
+      "hot": "23141971",
+      "url": "https://www.toutiao.com/trending/7719359182847115302/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719359182847115302%22%2C%22hot_board_impr_id%22%3A%22202612151855041614516DC869250681C8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22G20%E6%99%9A%E5%AE%B4%E4%B8%BA%E4%BD%95%E9%80%89%E5%9C%A8%E8%BF%99%E9%87%8C%22%7D&rank=&style_id=40132&topic_id=7719359182847115302"
     },
     {
-      "title": "财政部：明年适当提高养老金",
+      "title": "商务部解读中方与贸发会议联合报告",
       "platform": "百度热搜/头条",
-      "hot": "54364162",
-      "url": "https://www.toutiao.com/trending/7718958148417896970/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718958148417896970%22%2C%22hot_board_impr_id%22%3A%22202612150554383157DE4593DDC203099D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E6%98%8E%E5%B9%B4%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91%22%7D&rank=&style_id=40132&topic_id=7718958148417896970"
+      "hot": "20939722",
+      "url": "https://www.toutiao.com/trending/7719364686739177535/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719364686739177535%22%2C%22hot_board_impr_id%22%3A%22202612151855041614516DC869250681C8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%95%86%E5%8A%A1%E9%83%A8%E8%A7%A3%E8%AF%BB%E4%B8%AD%E6%96%B9%E4%B8%8E%E8%B4%B8%E5%8F%91%E4%BC%9A%E8%AE%AE%E8%81%94%E5%90%88%E6%8A%A5%E5%91%8A%22%7D&rank=&style_id=40132&topic_id=7719364686739177535"
     }
   ],
   "suggested_topics": [
     {
-      "title": "习近平对甘肃会宁地震作出重要指示",
+      "title": "习近平会见英国首相伯纳姆",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "习近平出席G20峰会并发表重要讲话",
+      "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "习近平同二十国集团领导人集体合影",
+      "title": "六大行集体发声",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "迈阿密迎来G20峰会时刻",
+      "title": "11月份经济运行总体平稳",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "特朗普系红色领带亮相",
+      "title": "雪后武汉东湖美成一幅水墨画",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
