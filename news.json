@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-16T00:17:21+08:00",
+  "updated_at": "2026-12-16T08:52:43+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 从深圳到迈阿密",
-      "summary": "「从深圳到迈阿密」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "消费税改革落地：2027 年 1 月 1 日起",
+      "summary": "消费税改革落地：2027 年 1 月 1 日起，小汽车等 5 品目征收环节后移至零售，官方明确税负总体不变",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 习近平出席G20峰会第二阶段会议",
-      "summary": "「习近平出席G20峰会第二阶段会议」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "央行：今年前 11 个月我国人民币贷款增加 11",
+      "summary": "央行：今年前 11 个月我国人民币贷款增加 11.64 万亿元，人民币存款增加 23.03 万亿元",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 宇树科技：拟用35亿闲置资金理财",
-      "summary": "「宇树科技：拟用35亿闲置资金理财」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "我国主权财富基金发布 2025 年年报：过去十年",
+      "summary": "我国主权财富基金发布 2025 年年报：过去十年累计年化净收益率 8.6%",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 消费税新政落地带来哪些变化",
-      "summary": "「消费税新政落地带来哪些变化」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "中央财办：明年要适当提高城乡居民基础养老金和退休",
+      "summary": "中央财办：明年要适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低群体倾斜",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
-        "url": "https://www.ithome.com/1/042/514.htm",
-        "summary": "<p data-vmark=\"a1c8\">IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。</p><p data-vmark=\"faae\">据灯塔专业版实时数据，截至 12 月 ",
+        "title": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
+        "url": "https://www.ithome.com/1/042/549.htm",
+        "summary": "<p data-vmark=\"a0fe\">IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
-        "url": "https://www.ithome.com/1/042/513.htm",
-        "summary": "<p data-vmark=\"8c97\">IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告，<strong>分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000",
+        "title": "苹果推出 Apple Watch 新年挑战赛，连续 7 天合上三环就能赢走奖章",
+        "url": "https://www.ithome.com/1/042/547.htm",
+        "summary": "<p data-vmark=\"f500\">IT之家 12 月 16 日消息，科技媒体 MacRumors 昨日（12 月 15 日）发布博文，<strong>报道称苹果将于 2027 年 1 月 1 日（星期五）启动“迎新年”Apple W",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
-        "url": "https://www.ithome.com/1/042/512.htm",
-        "summary": "<p data-vmark=\"bcf4\">IT之家 12 月 15 日消息，路透社报道称，市场研究公司 Omdia 高级首席分析师 MS Song 在当地时间今日于韩国首尔举行的一场论坛上表示，<strong>预计</strong><str",
+        "title": "前微软 Windows Phone 负责人乔北峰携子做“科学实验”：用 AI 整合跨平台聊天记录",
+        "url": "https://www.ithome.com/1/042/546.htm",
+        "summary": "<p style=\"text-align: start;\" data-vmark=\"a14a\">IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，微软前高管乔北峰与儿子亚历山大共同开发了一款应用 ——G",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
-        "url": "https://www.ithome.com/1/042/511.htm",
-        "summary": "<p data-vmark=\"3436\">IT之家 12 月 15 日消息，塔防游戏《植物大战僵尸 2》官方今日宣布，<strong>本作的鸿蒙版本将于 12 月 16 日上线</strong>，号称“还是原来的味道”。</p><p sty",
+        "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+        "url": "https://www.ithome.com/1/042/545.htm",
+        "summary": "<p data-vmark=\"a455\">IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 dotmail 功能，<strong>让 Chat",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "OpenAI：2027 年将成为智能体企业元年",
-        "url": "https://www.ithome.com/1/042/501.htm",
-        "summary": "<p data-vmark=\"ee62\">IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。</p><p data-vmark=\"f",
+        "title": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为",
+        "url": "https://www.ithome.com/1/042/544.htm",
+        "summary": "<p data-vmark=\"f669\">IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，AI 安全研究机构 METR 发布的最新报告显示，AI 技术不断进步，智能体不仅变得更聪明，也更善于<stro",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "Steam 新一周游戏销量榜：《酒鬼女神的酒诡》登顶，《GTA 5 增强版》依然在榜",
-        "url": "https://www.ithome.com/1/042/496.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 15 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 8 日 - 2026 年 12 月 15 日，剔除免费游戏），新作《酒鬼女神的酒诡》空降全",
+        "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+        "url": "https://www.ithome.com/1/042/543.htm",
+        "summary": "<p data-vmark=\"1d8d\">IT之家 12 月 16 日消息，据彭博社报道，Anthropic 联合创始人杰克 · 克拉克（Jack Clark）透露，Anthropic PBC 首席执行官达里奥 · 阿莫迪（Dario Am",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,86 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "消费税改革落地：2027 年 1 月 1 日起",
+        "summary": "消费税改革落地：2027 年 1 月 1 日起，小汽车等 5 品目征收环节后移至零售，官方明确税负总体不变",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "央行：今年前 11 个月我国人民币贷款增加 11",
+        "summary": "央行：今年前 11 个月我国人民币贷款增加 11.64 万亿元，人民币存款增加 23.03 万亿元",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "我国主权财富基金发布 2025 年年报：过去十年",
+        "summary": "我国主权财富基金发布 2025 年年报：过去十年累计年化净收益率 8.6%",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "中央财办：明年要适当提高城乡居民基础养老金和退休",
+        "summary": "中央财办：明年要适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低群体倾斜",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "宁波年内外贸出口首次突破万亿元",
+        "summary": "宁波年内外贸出口首次突破万亿元，继深圳、上海、苏州之后全国第 4 个 “出口破万亿” 城市",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "恒大汽车正式从港股退市：市值曾超 6700 亿",
+        "summary": "恒大汽车正式从港股退市：市值曾超 6700 亿，如今账上只剩 20 万",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "2027 北京亦庄人形机器人半马 4 月 18 ",
+        "summary": "2027 北京亦庄人形机器人半马 4 月 18 日举办，竞速组全面取消遥控操作，取消备用机器人",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "DeepSeek 更新 V4.1-Flash 模",
+        "summary": "DeepSeek 更新 V4.1-Flash 模型：通过英伟达和昇腾 950DT 联合训练，API 价格不变",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "微信推出新能力：可方言转文字",
+        "summary": "微信推出新能力：可方言转文字，已支持包括西南官话、闽方言、湘方言、粤方言、客家官话等 14 类方言",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "《2026 亚太知识竞争力指数》发布：新加坡继续",
+        "summary": "《2026 亚太知识竞争力指数》发布：新加坡继续蝉联第一，上海重返第二，中国香港从第六升至第三",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
       {
         "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
         "url": "https://sspai.com/post/120727",
@@ -160,16 +244,16 @@
       "url": "https://m.baidu.com/s?word=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
     },
     {
-      "title": "习近平出席G20峰会第二阶段会议",
+      "title": "习近平同特朗普举行会晤",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4&sa=fyb_news"
     },
     {
-      "title": "宇树科技：拟用35亿闲置资金理财",
+      "title": "特朗普迎候习近平主席",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%8E%E5%80%99%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD&sa=fyb_news"
     },
     {
       "title": "消费税新政落地带来哪些变化",
@@ -178,34 +262,34 @@
       "url": "https://m.baidu.com/s?word=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news"
     },
     {
-      "title": "新疆塔克拉玛干沙漠下雪了",
+      "title": "新国标充电宝卖到400元",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83&sa=fyb_news"
     },
     {
-      "title": "普京：俄罗斯已准备好实现和平",
+      "title": "在南方小区用上24小时暖气是什么体验",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%99%AE%E4%BA%AC%EF%BC%9A%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%9C%A8%E5%8D%97%E6%96%B9%E5%B0%8F%E5%8C%BA%E7%94%A8%E4%B8%8A24%E5%B0%8F%E6%97%B6%E6%9A%96%E6%B0%94%E6%98%AF%E4%BB%80%E4%B9%88%E4%BD%93%E9%AA%8C&sa=fyb_news"
     },
     {
-      "title": "六大行集体发声",
+      "title": "马斯克不到24小时两次为中国发声",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%8D%E5%88%B024%E5%B0%8F%E6%97%B6%E4%B8%A4%E6%AC%A1%E4%B8%BA%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%A3%B0&sa=fyb_news"
     },
     {
-      "title": "G20会场上的这个细节 寓意十分深远",
+      "title": "浙江“贵妇羊驼”坐房车赴河北看病",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=G20%E4%BC%9A%E5%9C%BA%E4%B8%8A%E7%9A%84%E8%BF%99%E4%B8%AA%E7%BB%86%E8%8A%82+%E5%AF%93%E6%84%8F%E5%8D%81%E5%88%86%E6%B7%B1%E8%BF%9C&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B5%99%E6%B1%9F%E2%80%9C%E8%B4%B5%E5%A6%87%E7%BE%8A%E9%A9%BC%E2%80%9D%E5%9D%90%E6%88%BF%E8%BD%A6%E8%B5%B4%E6%B2%B3%E5%8C%97%E7%9C%8B%E7%97%85&sa=fyb_news"
     },
     {
-      "title": "“中国最神秘的高铁”",
+      "title": "-30℃露天市场 商户一站就是一天",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9C%80%E7%A5%9E%E7%A7%98%E7%9A%84%E9%AB%98%E9%93%81%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=-30%E2%84%83%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%9C%BA+%E5%95%86%E6%88%B7%E4%B8%80%E7%AB%99%E5%B0%B1%E6%98%AF%E4%B8%80%E5%A4%A9&sa=fyb_news"
     },
     {
       "title": "各方物资持续运抵会宁地震灾区",
@@ -214,10 +298,10 @@
       "url": "https://m.baidu.com/s?word=%E5%90%84%E6%96%B9%E7%89%A9%E8%B5%84%E6%8C%81%E7%BB%AD%E8%BF%90%E6%8A%B5%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA&sa=fyb_news"
     },
     {
-      "title": "2026年贺岁档票房破8亿元",
+      "title": "新规落地半月 为什么电视机还有广告",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=2026%E5%B9%B4%E8%B4%BA%E5%B2%81%E6%A1%A3%E7%A5%A8%E6%88%BF%E7%A0%B48%E4%BA%BF%E5%85%83&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E8%A7%84%E8%90%BD%E5%9C%B0%E5%8D%8A%E6%9C%88+%E4%B8%BA%E4%BB%80%E4%B9%88%E7%94%B5%E8%A7%86%E6%9C%BA%E8%BF%98%E6%9C%89%E5%B9%BF%E5%91%8A&sa=fyb_news"
     },
     {
       "title": "这些降雪天气相关信息都是假的",
@@ -228,20 +312,20 @@
     {
       "title": "G20“合照热”",
       "platform": "百度热搜/头条",
-      "hot": "40195399",
-      "url": "https://www.toutiao.com/trending/7719348065236418602/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719348065236418602%22%2C%22hot_board_impr_id%22%3A%222026121600171917EF6443FC93EC813630%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22G20%E2%80%9C%E5%90%88%E7%85%A7%E7%83%AD%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7719348065236418602"
-    },
-    {
-      "title": "现金为王时代又回来了吗",
-      "platform": "百度热搜/头条",
-      "hot": "36370301",
-      "url": "https://www.toutiao.com/trending/7719523619813985828/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719523619813985828%22%2C%22hot_board_impr_id%22%3A%222026121600171917EF6443FC93EC813630%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%B0%E9%87%91%E4%B8%BA%E7%8E%8B%E6%97%B6%E4%BB%A3%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7719523619813985828"
+      "hot": "43517221",
+      "url": "https://www.toutiao.com/trending/7719348065236418602/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719348065236418602%22%2C%22hot_board_impr_id%22%3A%222026121608524113A6C4F807884E5125B6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22G20%E2%80%9C%E5%90%88%E7%85%A7%E7%83%AD%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7719348065236418602"
     },
     {
       "title": "回顾展望G20贸易投资",
       "platform": "百度热搜/头条",
-      "hot": "32909209",
-      "url": "https://www.toutiao.com/trending/7719364686739177535/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719364686739177535%22%2C%22hot_board_impr_id%22%3A%222026121600171917EF6443FC93EC813630%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%9E%E9%A1%BE%E5%B1%95%E6%9C%9BG20%E8%B4%B8%E6%98%93%E6%8A%95%E8%B5%84%22%7D&rank=&style_id=40132&topic_id=7719364686739177535"
+      "hot": "39376010",
+      "url": "https://www.toutiao.com/trending/7719364686739177535/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719364686739177535%22%2C%22hot_board_impr_id%22%3A%222026121608524113A6C4F807884E5125B6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%9E%E9%A1%BE%E5%B1%95%E6%9C%9BG20%E8%B4%B8%E6%98%93%E6%8A%95%E8%B5%84%22%7D&rank=&style_id=40132&topic_id=7719364686739177535"
+    },
+    {
+      "title": "特朗普念多国领导人名字念到力竭",
+      "platform": "百度热搜/头条",
+      "hot": "35628887",
+      "url": "https://www.toutiao.com/trending/7719354925771276331/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719354925771276331%22%2C%22hot_board_impr_id%22%3A%222026121608524113A6C4F807884E5125B6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E5%BF%B5%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%90%8D%E5%AD%97%E5%BF%B5%E5%88%B0%E5%8A%9B%E7%AB%AD%22%7D&rank=&style_id=40132&topic_id=7719354925771276331"
     }
   ],
   "suggested_topics": [
@@ -250,11 +334,11 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "习近平出席G20峰会第二阶段会议",
+      "title": "习近平同特朗普举行会晤",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "宇树科技：拟用35亿闲置资金理财",
+      "title": "特朗普迎候习近平主席",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
@@ -262,7 +346,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "新疆塔克拉玛干沙漠下雪了",
+      "title": "新国标充电宝卖到400元",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]

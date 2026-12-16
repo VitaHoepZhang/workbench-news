@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-16T00:17:21+08:00",
+  "updated_at": "2026-12-16T08:52:43+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3627.56,
-      "change": -5.03,
-      "pct": -0.14
+      "value": 3627.36,
+      "change": -0.2,
+      "pct": -0.01
     },
     {
       "name": "深证成指",
       "value": 10771.87,
-      "change": 22.99,
-      "pct": 0.21
+      "change": 0,
+      "pct": 0
     },
     {
       "name": "创业板指",
       "value": 2329.16,
-      "change": 6.52,
-      "pct": 0.28
+      "change": 0,
+      "pct": 0
     }
   ],
   "sectors": [
     {
-      "name": "半导体设备",
-      "change": 3.87
+      "name": "个护小家电",
+      "change": 0
     },
     {
-      "name": "锂电专用设备",
-      "change": 3.62
+      "name": "风电整机",
+      "change": 0
     },
     {
-      "name": "空调",
-      "change": 3.53
+      "name": "化妆品制造及其他",
+      "change": 0
     },
     {
-      "name": "电机Ⅲ",
-      "change": 3.42
+      "name": "基建市政工程",
+      "change": 0
     },
     {
-      "name": "电机Ⅱ",
-      "change": 3.42
+      "name": "人力资源服务",
+      "change": 0
     },
     {
-      "name": "纺织鞋类制造",
-      "change": 3
+      "name": "非白酒",
+      "change": 0
     },
     {
-      "name": "电动乘用车",
-      "change": 2.96
+      "name": "半导体",
+      "change": 0
     },
     {
-      "name": "辅料",
-      "change": 2.51
+      "name": "种植业",
+      "change": 0
     }
   ],
   "macro": [],
