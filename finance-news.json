@@ -1,59 +1,26 @@
 {
-  "updated_at": "2026-12-16T08:52:43+08:00",
+  "updated_at": "2026-12-16T14:42:57+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3627.36,
-      "change": -0.2,
-      "pct": -0.01
+      "value": 3625.67,
+      "change": -1.89,
+      "pct": -0.05
     },
     {
       "name": "深证成指",
-      "value": 10771.87,
-      "change": 0,
-      "pct": 0
+      "value": 10825.48,
+      "change": 53.61,
+      "pct": 0.5
     },
     {
       "name": "创业板指",
-      "value": 2329.16,
-      "change": 0,
-      "pct": 0
+      "value": 2365.45,
+      "change": 36.29,
+      "pct": 1.56
     }
   ],
-  "sectors": [
-    {
-      "name": "个护小家电",
-      "change": 0
-    },
-    {
-      "name": "风电整机",
-      "change": 0
-    },
-    {
-      "name": "化妆品制造及其他",
-      "change": 0
-    },
-    {
-      "name": "基建市政工程",
-      "change": 0
-    },
-    {
-      "name": "人力资源服务",
-      "change": 0
-    },
-    {
-      "name": "非白酒",
-      "change": 0
-    },
-    {
-      "name": "半导体",
-      "change": 0
-    },
-    {
-      "name": "种植业",
-      "change": 0
-    }
-  ],
+  "sectors": [],
   "macro": [],
   "policy": [],
   "watch": []

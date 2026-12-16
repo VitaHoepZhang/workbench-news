@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:52:43+08:00",
+  "updated_at": "2026-12-16T14:42:57+08:00",
   "science": [
     {
       "title": "消费税改革落地：2027 年 1 月 1 日起",
@@ -33,49 +33,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
-        "url": "https://www.ithome.com/1/042/549.htm",
-        "summary": "<p data-vmark=\"a0fe\">IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流",
+        "title": "Mozilla 放出通用 Linux 安装脚本，一条命令装好火狐 Firefox 浏览器",
+        "url": "https://www.ithome.com/1/042/728.htm",
+        "summary": "<p data-vmark=\"329c\">IT之家 12 月 16 日消息，科技媒体 NeoWin 昨日（12 月 15 日）发布博文，<strong>报道称 Mozilla 发布通用安装脚本，无论用户使用那款 Linux 发行版，只需要敲",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "苹果推出 Apple Watch 新年挑战赛，连续 7 天合上三环就能赢走奖章",
-        "url": "https://www.ithome.com/1/042/547.htm",
-        "summary": "<p data-vmark=\"f500\">IT之家 12 月 16 日消息，科技媒体 MacRumors 昨日（12 月 15 日）发布博文，<strong>报道称苹果将于 2027 年 1 月 1 日（星期五）启动“迎新年”Apple W",
+        "title": "CDPR：现在谈《巫师 4》是否会登陆任天堂 Switch 2 “为时尚早”",
+        "url": "https://www.ithome.com/1/042/723.htm",
+        "summary": "<p data-vmark=\"e5ae\">IT之家 12 月 16 日消息，据外媒 GamesRadar+ 今天（16 日）上午报道，在 CD Projekt Red（CDPR）最新一场财报电话会议中，公司 CFO 皮奥特尔 · 涅卢博维奇",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "前微软 Windows Phone 负责人乔北峰携子做“科学实验”：用 AI 整合跨平台聊天记录",
-        "url": "https://www.ithome.com/1/042/546.htm",
-        "summary": "<p style=\"text-align: start;\" data-vmark=\"a14a\">IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，微软前高管乔北峰与儿子亚历山大共同开发了一款应用 ——G",
+        "title": "字节：大模型业务 ARR 突破 500 亿元，豆包大模型日均 Token 调用量超 400 万亿同比增长 6 倍",
+        "url": "https://www.ithome.com/1/042/722.htm",
+        "summary": "<p data-vmark=\"5d0d\">IT之家 12 月 16 日消息，字节跳动今日在 FORCE 原动力大会上宣布，截至今年 12 月，<strong>豆包大模型日均 Token 调用量超过 400 万亿</strong>，同比去年增",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
-        "url": "https://www.ithome.com/1/042/545.htm",
-        "summary": "<p data-vmark=\"a455\">IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 dotmail 功能，<strong>让 Chat",
+        "title": "卡普空新 IP 火了：《识质存在》全球销量突破 300 万份",
+        "url": "https://www.ithome.com/1/042/713.htm",
+        "summary": "<p data-vmark=\"ecd1\">IT之家 12 月 16 日消息，卡普空株式会社（Capcom）当地时间 12 月 16 日宣布，公司于 2026 年 4 月 17 日发售的全新 IP《PRAGMATA》（识质存在）全球累计销量已",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为",
-        "url": "https://www.ithome.com/1/042/544.htm",
-        "summary": "<p data-vmark=\"f669\">IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，AI 安全研究机构 METR 发布的最新报告显示，AI 技术不断进步，智能体不仅变得更聪明，也更善于<stro",
+        "title": "微软视频编辑工具 Clipchamp 新功能曝光，边看画面边录旁白",
+        "url": "https://www.ithome.com/1/042/706.htm",
+        "summary": "<p data-vmark=\"1b23\">IT之家 12 月 16 日消息，科技媒体 NeoWin 昨日（12 月 15 日）发布博文，报道称微软计划升级 Clipchamp，<strong>让用户可以在播放时间轴内容的同时录制旁白。</s",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
-        "url": "https://www.ithome.com/1/042/543.htm",
-        "summary": "<p data-vmark=\"1d8d\">IT之家 12 月 16 日消息，据彭博社报道，Anthropic 联合创始人杰克 · 克拉克（Jack Clark）透露，Anthropic PBC 首席执行官达里奥 · 阿莫迪（Dario Am",
+        "title": "时隔 23 年：Valve《半衰期 2》设定集修订版明年 6 月 15 日发售，包含补充内容",
+        "url": "https://www.ithome.com/1/042/705.htm",
+        "summary": "<p data-vmark=\"1f9d\">IT之家 12 月 16 日消息，Valve 当地时间 14 日宣布，《半衰期 2》设定集《Half-Life 2: Raising the Bar》修订版将于 2027 年 6 月 15 日发售。",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -165,6 +165,22 @@
         "heat": "中"
       },
       {
+        "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+        "url": "https://sspai.com/post/118379",
+        "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=&#34;https://sspai.com/post/118379&#34; target=&#34;_blank&#34;>查看",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+        "url": "https://sspai.com/post/120800",
+        "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。<a href=&#34;https://sspai.com/post/120800&#34; target=&#34;_blank&#34;>查看全文</",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
         "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
         "url": "https://sspai.com/post/120727",
         "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=&#34;htt",
@@ -195,22 +211,6 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "派早报：vivo 发布 vivo S70 系列新机等",
-        "url": "https://sspai.com/post/120722",
-        "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "派评 | 近期值得关注的 App",
-        "url": "https://sspai.com/post/120675",
-        "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=&#34;https://sspai.com/post/120675&#34; target=&#34;_blank&#34",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
@@ -238,115 +238,115 @@
   },
   "hot_topics": [
     {
-      "title": "从深圳到迈阿密",
+      "title": "习近平出席美国总统特朗普举行的晚宴",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E7%9A%84%E6%99%9A%E5%AE%B4&sa=fyb_news"
     },
     {
-      "title": "习近平同特朗普举行会晤",
+      "title": "特朗普：美国愿向中国出口更多芯片",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87&sa=fyb_news"
     },
     {
-      "title": "特朗普迎候习近平主席",
+      "title": "特朗普突然结束发言：要和习主席晚宴",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%8E%E5%80%99%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%AA%81%E7%84%B6%E7%BB%93%E6%9D%9F%E5%8F%91%E8%A8%80%EF%BC%9A%E8%A6%81%E5%92%8C%E4%B9%A0%E4%B8%BB%E5%B8%AD%E6%99%9A%E5%AE%B4&sa=fyb_news"
     },
     {
-      "title": "消费税新政落地带来哪些变化",
+      "title": "11月国民经济成绩单公布",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=11%E6%9C%88%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E6%88%90%E7%BB%A9%E5%8D%95%E5%85%AC%E5%B8%83&sa=fyb_news"
     },
     {
-      "title": "新国标充电宝卖到400元",
+      "title": "雪天有人点外卖存负罪感 外卖员回应",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94&sa=fyb_news"
     },
     {
-      "title": "在南方小区用上24小时暖气是什么体验",
+      "title": "奶龙告了奶蛙",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%9C%A8%E5%8D%97%E6%96%B9%E5%B0%8F%E5%8C%BA%E7%94%A8%E4%B8%8A24%E5%B0%8F%E6%97%B6%E6%9A%96%E6%B0%94%E6%98%AF%E4%BB%80%E4%B9%88%E4%BD%93%E9%AA%8C&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%B6%E9%BE%99%E5%91%8A%E4%BA%86%E5%A5%B6%E8%9B%99&sa=fyb_news"
     },
     {
-      "title": "马斯克不到24小时两次为中国发声",
+      "title": "第四套人民币贰角纸币上的姑娘是谁",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%8D%E5%88%B024%E5%B0%8F%E6%97%B6%E4%B8%A4%E6%AC%A1%E4%B8%BA%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%A3%B0&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%AC%AC%E5%9B%9B%E5%A5%97%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%B0%E8%A7%92%E7%BA%B8%E5%B8%81%E4%B8%8A%E7%9A%84%E5%A7%91%E5%A8%98%E6%98%AF%E8%B0%81&sa=fyb_news"
     },
     {
-      "title": "浙江“贵妇羊驼”坐房车赴河北看病",
+      "title": "中美元首达成重要共识",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B5%99%E6%B1%9F%E2%80%9C%E8%B4%B5%E5%A6%87%E7%BE%8A%E9%A9%BC%E2%80%9D%E5%9D%90%E6%88%BF%E8%BD%A6%E8%B5%B4%E6%B2%B3%E5%8C%97%E7%9C%8B%E7%97%85&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86&sa=fyb_news"
     },
     {
-      "title": "-30℃露天市场 商户一站就是一天",
+      "title": "特朗普：不支持台湾地区领导人的举动",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=-30%E2%84%83%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%9C%BA+%E5%95%86%E6%88%B7%E4%B8%80%E7%AB%99%E5%B0%B1%E6%98%AF%E4%B8%80%E5%A4%A9&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8&sa=fyb_news"
     },
     {
-      "title": "各方物资持续运抵会宁地震灾区",
+      "title": "经济发展不断上“新”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%90%84%E6%96%B9%E7%89%A9%E8%B5%84%E6%8C%81%E7%BB%AD%E8%BF%90%E6%8A%B5%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E4%B8%8D%E6%96%AD%E4%B8%8A%E2%80%9C%E6%96%B0%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "新规落地半月 为什么电视机还有广告",
+      "title": "丈夫去世 153万被每笔49900分次取空",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%96%B0%E8%A7%84%E8%90%BD%E5%9C%B0%E5%8D%8A%E6%9C%88+%E4%B8%BA%E4%BB%80%E4%B9%88%E7%94%B5%E8%A7%86%E6%9C%BA%E8%BF%98%E6%9C%89%E5%B9%BF%E5%91%8A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%88%E5%A4%AB%E5%8E%BB%E4%B8%96+153%E4%B8%87%E8%A2%AB%E6%AF%8F%E7%AC%9449900%E5%88%86%E6%AC%A1%E5%8F%96%E7%A9%BA&sa=fyb_news"
     },
     {
-      "title": "这些降雪天气相关信息都是假的",
+      "title": "“未央宫是后来堆的假遗址”系谣言",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%9C%AA%E5%A4%AE%E5%AE%AB%E6%98%AF%E5%90%8E%E6%9D%A5%E5%A0%86%E7%9A%84%E5%81%87%E9%81%97%E5%9D%80%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news"
     },
     {
-      "title": "G20“合照热”",
+      "title": "中国经济稳中有进向新向优",
       "platform": "百度热搜/头条",
-      "hot": "43517221",
-      "url": "https://www.toutiao.com/trending/7719348065236418602/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719348065236418602%22%2C%22hot_board_impr_id%22%3A%222026121608524113A6C4F807884E5125B6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22G20%E2%80%9C%E5%90%88%E7%85%A7%E7%83%AD%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7719348065236418602"
+      "hot": "20760556",
+      "url": "https://www.toutiao.com/article/7719515529194537499"
     },
     {
-      "title": "回顾展望G20贸易投资",
+      "title": "DeepSeek跑通国产算力有何意义",
       "platform": "百度热搜/头条",
-      "hot": "39376010",
-      "url": "https://www.toutiao.com/trending/7719364686739177535/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719364686739177535%22%2C%22hot_board_impr_id%22%3A%222026121608524113A6C4F807884E5125B6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%9E%E9%A1%BE%E5%B1%95%E6%9C%9BG20%E8%B4%B8%E6%98%93%E6%8A%95%E8%B5%84%22%7D&rank=&style_id=40132&topic_id=7719364686739177535"
+      "hot": "18784928",
+      "url": "https://www.toutiao.com/trending/7719320062334927370/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719320062334927370%22%2C%22hot_board_impr_id%22%3A%222026121614425349BD5AA6DDF1C33FFDE6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22DeepSeek%E8%B7%91%E9%80%9A%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E6%9C%89%E4%BD%95%E6%84%8F%E4%B9%89%22%7D&rank=&style_id=40132&topic_id=7719320062334927370"
     },
     {
-      "title": "特朗普念多国领导人名字念到力竭",
+      "title": "多国政要现场边吃边互动交谈",
       "platform": "百度热搜/头条",
-      "hot": "35628887",
-      "url": "https://www.toutiao.com/trending/7719354925771276331/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719354925771276331%22%2C%22hot_board_impr_id%22%3A%222026121608524113A6C4F807884E5125B6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E5%BF%B5%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%90%8D%E5%AD%97%E5%BF%B5%E5%88%B0%E5%8A%9B%E7%AB%AD%22%7D&rank=&style_id=40132&topic_id=7719354925771276331"
+      "hot": "16997306",
+      "url": "https://www.toutiao.com/trending/7719671214008074303/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719671214008074303%22%2C%22hot_board_impr_id%22%3A%222026121614425349BD5AA6DDF1C33FFDE6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E5%9B%BD%E6%94%BF%E8%A6%81%E7%8E%B0%E5%9C%BA%E8%BE%B9%E5%90%83%E8%BE%B9%E4%BA%92%E5%8A%A8%E4%BA%A4%E8%B0%88%22%7D&rank=&style_id=40132&topic_id=7719671214008074303"
     }
   ],
   "suggested_topics": [
     {
-      "title": "从深圳到迈阿密",
+      "title": "习近平出席美国总统特朗普举行的晚宴",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "习近平同特朗普举行会晤",
+      "title": "特朗普：美国愿向中国出口更多芯片",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "特朗普迎候习近平主席",
+      "title": "特朗普突然结束发言：要和习主席晚宴",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "消费税新政落地带来哪些变化",
+      "title": "11月国民经济成绩单公布",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "新国标充电宝卖到400元",
+      "title": "雪天有人点外卖存负罪感 外卖员回应",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
