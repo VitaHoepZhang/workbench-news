@@ -1,26 +1,59 @@
 {
-  "updated_at": "2026-12-16T14:42:57+08:00",
+  "updated_at": "2026-12-16T17:59:40+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3625.67,
-      "change": -1.89,
-      "pct": -0.05
+      "value": 3622.14,
+      "change": -5.42,
+      "pct": -0.15
     },
     {
       "name": "深证成指",
-      "value": 10825.48,
-      "change": 53.61,
-      "pct": 0.5
+      "value": 10806.19,
+      "change": 34.32,
+      "pct": 0.32
     },
     {
       "name": "创业板指",
-      "value": 2365.45,
-      "change": 36.29,
-      "pct": 1.56
+      "value": 2359.21,
+      "change": 30.05,
+      "pct": 1.29
     }
   ],
-  "sectors": [],
+  "sectors": [
+    {
+      "name": "教育运营及其他",
+      "change": 5.25
+    },
+    {
+      "name": "果蔬加工",
+      "change": 3.65
+    },
+    {
+      "name": "通信线缆及配套",
+      "change": 2.41
+    },
+    {
+      "name": "锂",
+      "change": 2.38
+    },
+    {
+      "name": "机器人",
+      "change": 2.01
+    },
+    {
+      "name": "管材",
+      "change": 1.89
+    },
+    {
+      "name": "能源金属",
+      "change": 1.88
+    },
+    {
+      "name": "横向通用软件",
+      "change": 1.63
+    }
+  ],
   "macro": [],
   "policy": [],
   "watch": []
