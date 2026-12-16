@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:44:46+08:00",
+  "updated_at": "2026-12-17T05:51:40+08:00",
   "science": [
     {
       "title": "今日热点速览 · 习近平主席为全球增长提供重要指引",
@@ -8,8 +8,8 @@
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 特朗普：与习主席关系比好还好",
-      "summary": "「特朗普：与习主席关系比好还好」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 特朗普罕见点名台湾地区领导人",
+      "summary": "「特朗普罕见点名台湾地区领导人」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
@@ -28,6 +28,22 @@
   ],
   "tech_briefing": {
     "items": [
+      {
+        "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+        "url": "https://www.ithome.com/1/043/183.htm",
+        "summary": "<p data-vmark=\"0000\">IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 <strong>Gemini Titanium</strong>，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 ",
+        "source": "IT之家",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布",
+        "url": "https://www.ithome.com/1/043/181.htm",
+        "summary": "<p data-vmark=\"2071\">IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站。</p><p s",
+        "source": "IT之家",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
         "url": "https://www.ithome.com/1/043/180.htm",
@@ -56,22 +72,6 @@
         "title": "开源辅助驾驶系统 openpilot 发布十年后正式推出 1.0 版本，支持来自 26 个品牌的 335 款汽车",
         "url": "https://www.ithome.com/1/043/165.htm",
         "summary": "<p data-vmark=\"c6b7\">IT之家 12 月 16 日消息，<span class=\"link-text-start-with-http\">Comma.ai</span> 是由美国知名黑客 George Hotz 在 201",
-        "source": "IT之家",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "Superheat 推出月租 799 美元的“热水器”：内置两块 RTX 4090",
-        "url": "https://www.ithome.com/1/043/164.htm",
-        "summary": "<p data-vmark=\"5bc2\">IT之家 12 月 16 日消息，据科技媒体 TechSpot 今天报道，之前做比特币矿机的 Superheat 公司，现在拿出了最新产品 Superheat I2C，宣传标语为“和你的数据中心一起",
-        "source": "IT之家",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "国内首例：海底超大直径盾构机“海天号”在青岛完成原位拆解，核心部件无损回收",
-        "url": "https://www.ithome.com/1/043/163.htm",
-        "summary": "<p data-vmark=\"d623\">IT之家 12 月 16 日消息，据科技日报，12 月 16 日，青岛胶州湾第二隧道南线主线隧道内，随着“动力心脏”主驱动系统安全运出，<strong>总重超 5000 吨的超大直径盾构机“海天号”",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -160,10 +160,10 @@
       "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95&sa=fyb_news"
     },
     {
-      "title": "特朗普：与习主席关系比好还好",
+      "title": "特朗普罕见点名台湾地区领导人",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%85%B3%E7%B3%BB%E6%AF%94%E5%A5%BD%E8%BF%98%E5%A5%BD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news"
     },
     {
       "title": "高市离开后墨西哥女总统表情亮了",
@@ -178,34 +178,34 @@
       "url": "https://m.baidu.com/s?word=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91&sa=fyb_news"
     },
     {
-      "title": "武汉这场雪为何这么大",
+      "title": "武汉暴雪后又有暴雪",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E8%BF%99%E5%9C%BA%E9%9B%AA%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%A4%A7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA%E5%90%8E%E5%8F%88%E6%9C%89%E6%9A%B4%E9%9B%AA&sa=fyb_news"
     },
     {
-      "title": "广东加入下雪群聊",
+      "title": "莫言宣布将《檀香刑》改名《甲乙丙丁》",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%8E%AB%E8%A8%80%E5%AE%A3%E5%B8%83%E5%B0%86%E3%80%8A%E6%AA%80%E9%A6%99%E5%88%91%E3%80%8B%E6%94%B9%E5%90%8D%E3%80%8A%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81%E3%80%8B&sa=fyb_news"
     },
     {
-      "title": "“不要可怜孩子冷 可怜的是家长”",
+      "title": "大雪停课日一年级萌娃包场上学",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%8D%E8%A6%81%E5%8F%AF%E6%80%9C%E5%AD%A9%E5%AD%90%E5%86%B7+%E5%8F%AF%E6%80%9C%E7%9A%84%E6%98%AF%E5%AE%B6%E9%95%BF%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E9%9B%AA%E5%81%9C%E8%AF%BE%E6%97%A5%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%90%8C%E5%A8%83%E5%8C%85%E5%9C%BA%E4%B8%8A%E5%AD%A6&sa=fyb_news"
     },
     {
-      "title": "圆明园内出现罕见“冰蝴蝶”景观",
+      "title": "特朗普特意设晚宴 传递什么信号",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%B9%E6%84%8F%E8%AE%BE%E6%99%9A%E5%AE%B4+%E4%BC%A0%E9%80%92%E4%BB%80%E4%B9%88%E4%BF%A1%E5%8F%B7&sa=fyb_news"
     },
     {
-      "title": "特朗普罕见点名台湾地区领导人",
+      "title": "哈尔滨冰雪奇缘来了海量艾莎公主",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A5%87%E7%BC%98%E6%9D%A5%E4%BA%86%E6%B5%B7%E9%87%8F%E8%89%BE%E8%8E%8E%E5%85%AC%E4%B8%BB&sa=fyb_news"
     },
     {
       "title": "看不见的六张网 托起热气腾腾的日子",
@@ -214,10 +214,10 @@
       "url": "https://m.baidu.com/s?word=%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E5%85%AD%E5%BC%A0%E7%BD%91+%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90&sa=fyb_news"
     },
     {
-      "title": "男子免费洗眼镜后反手给店家8条差评",
+      "title": "“不要可怜孩子冷 可怜的是家长”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%85%8D%E8%B4%B9%E6%B4%97%E7%9C%BC%E9%95%9C%E5%90%8E%E5%8F%8D%E6%89%8B%E7%BB%99%E5%BA%97%E5%AE%B68%E6%9D%A1%E5%B7%AE%E8%AF%84&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%8D%E8%A6%81%E5%8F%AF%E6%80%9C%E5%AD%A9%E5%AD%90%E5%86%B7+%E5%8F%AF%E6%80%9C%E7%9A%84%E6%98%AF%E5%AE%B6%E9%95%BF%E2%80%9D&sa=fyb_news"
     },
     {
       "title": "网传“河南濮阳地震”不实",
@@ -226,21 +226,21 @@
       "url": "https://m.baidu.com/s?word=%E7%BD%91%E4%BC%A0%E2%80%9C%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
     },
     {
-      "title": "中美元首迈阿密会晤为何规格特殊",
+      "title": "特朗普：不支持台湾地区领导人的举动",
       "platform": "百度热搜/头条",
-      "hot": "22624990",
-      "url": "https://www.toutiao.com/trending/7719880461459131913/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719880461459131913%22%2C%22hot_board_impr_id%22%3A%2220261216234444509142613664F707C073%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BF%88%E9%98%BF%E5%AF%86%E4%BC%9A%E6%99%A4%E4%B8%BA%E4%BD%95%E8%A7%84%E6%A0%BC%E7%89%B9%E6%AE%8A%22%7D&rank=&style_id=40132&topic_id=7719880461459131913"
+      "hot": "25132601",
+      "url": "https://www.toutiao.com/trending/7719751470836518410/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719751470836518410%22%2C%22hot_board_impr_id%22%3A%22202612170551382993357DF01E9F086AD2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7719751470836518410"
     },
     {
-      "title": "华春莹再度担任外交部新闻发言人",
+      "title": "雪天有人点外卖存负罪感 外卖员回应",
       "platform": "百度热搜/头条",
-      "hot": "20471938",
-      "url": "https://www.toutiao.com/trending/7719896120951836169/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719896120951836169%22%2C%22hot_board_impr_id%22%3A%2220261216234444509142613664F707C073%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%BA%A6%E6%8B%85%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA%22%7D&rank=&style_id=40132&topic_id=7719896120951836169"
+      "hot": "22740918",
+      "url": "https://www.toutiao.com/trending/7719414363408891945/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719414363408891945%22%2C%22hot_board_impr_id%22%3A%22202612170551382993357DF01E9F086AD2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%22%7D&rank=&style_id=40132&topic_id=7719414363408891945"
     },
     {
       "title": "“六张网”托起热气腾腾的日子",
       "platform": "百度热搜/头条",
-      "hot": "18523775",
+      "hot": "20576834",
       "url": "https://www.toutiao.com/article/7719794223658140210"
     }
   ],
@@ -250,7 +250,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "特朗普：与习主席关系比好还好",
+      "title": "特朗普罕见点名台湾地区领导人",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
@@ -262,7 +262,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "武汉这场雪为何这么大",
+      "title": "武汉暴雪后又有暴雪",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
