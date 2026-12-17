@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-17T05:51:40+08:00",
+  "updated_at": "2026-12-17T10:55:01+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 习近平主席为全球增长提供重要指引",
-      "summary": "「习近平主席为全球增长提供重要指引」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "元旦不调休",
+      "summary": "元旦不调休，铁路官方购票日历公布：12 月 18 日可以购买元旦假期首日的火车票",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 特朗普罕见点名台湾地区领导人",
-      "summary": "「特朗普罕见点名台湾地区领导人」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "哈尔滨冰雪大世界开园首日 “霸榜” 全国热门景区",
+      "summary": "哈尔滨冰雪大世界开园首日 “霸榜” 全国热门景区：元旦及春节门票预订中均位列第一",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 高市离开后墨西哥女总统表情亮了",
-      "summary": "「高市离开后墨西哥女总统表情亮了」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "新一轮大范围雨雪即将来袭",
+      "summary": "新一轮大范围雨雪即将来袭，渝甘鄂等 6 省份 13 条高速公路道路结冰风险高",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 数读消费市场新动向",
-      "summary": "「数读消费市场新动向」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "税务总局：我国职工基本医疗保险缴费收入 2.22",
+      "summary": "税务总局：我国职工基本医疗保险缴费收入 2.22 万亿元，同比增长 6.9%；缴费人数达 2.75 亿人，同比增长 1.6%",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
-        "url": "https://www.ithome.com/1/043/183.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 <strong>Gemini Titanium</strong>，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 ",
+        "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+        "url": "https://www.ithome.com/1/043/240.htm",
+        "summary": "<p data-vmark=\"5eaf\">IT之家 12 月 17 日消息，根据 Awesome Skydive Robotics 开源项目收录信息，在 OpenAI 于 12 月 14 日推出全新电脑交互功能 Skydive 之后，<st",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布",
-        "url": "https://www.ithome.com/1/043/181.htm",
-        "summary": "<p data-vmark=\"2071\">IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站。</p><p s",
+        "title": "宝马 5 系曜影限量版上市：磨砂深灰车漆加持，46.8 万元限量 2000 台",
+        "url": "https://www.ithome.com/1/043/239.htm",
+        "summary": "<p data-vmark=\"fd54\">IT之家 12 月 17 日消息，今天（17 日）上午，宝马中国宣布，BMW 5 系曜影限量版正式上市，<strong>限量 2000 台</strong>，建议零售价 468000 元。据悉，新车",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
-        "url": "https://www.ithome.com/1/043/180.htm",
-        "summary": "<p data-vmark=\"bf4e\">IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持，<strong>但遭到部分银行抵制</strong>。</p><p d",
+        "title": "宝马第六代电动汽车频繁高强度快充会被限制充电功率，歇几天才能恢复",
+        "url": "https://www.ithome.com/1/043/238.htm",
+        "summary": "<p data-vmark=\"e1a7\">IT之家 12 月 17 日消息，宝马（BMW）已证实，其第六代（Gen6）电动汽车在电池频繁经历高强度快充时，会暂时降低直流（DC）充电功率。</p><p style=\"text-align: c",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "飞牛推出 EVO6 PRO 六盘位 NAS：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口",
-        "url": "https://www.ithome.com/1/043/167.htm",
-        "summary": "<p data-vmark=\"0f70\">IT之家 12 月 16 日消息，飞牛宣布推出全新六盘位 NAS 新品 EVO6 PRO，具体价格将于 12 月 18 日 16:00 开售时公布。</p><p data-vmark=\"4577\" ",
+        "title": "铭瑄英特尔 Z990 芯片组主板规划曝光，已有 7 个型号备案注册",
+        "url": "https://www.ithome.com/1/043/237.htm",
+        "summary": "<p data-vmark=\"b279\">IT之家 12 月 17 日消息，主板制造商铭瑄 (Maxsun) 此前已对两款采用英特尔 Z990 芯片组的主板进行了预热，分别是旗舰款式 <a href=\"https://www.ithome.",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能",
-        "url": "https://www.ithome.com/1/043/166.htm",
-        "summary": "<p data-vmark=\"f453\">IT之家 12 月 16 日消息，据科技媒体 Android Authority 报道，谷歌有望在 Android 18 系统中，向第三方 AI 助手开放更多系统级权限，<strong>让 Open",
+        "title": "股神巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘“未达投资门槛”",
+        "url": "https://www.ithome.com/1/043/236.htm",
+        "summary": "<p data-vmark=\"31be\">IT之家 12 月 17 日消息，当地时间 15 日，曾在伯克希尔 · 哈撒韦任职投资经理 15 年、后转投摩根大通并执掌该行战略投资部门的托德 · 康布斯在播客节目《Invest Like the",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "开源辅助驾驶系统 openpilot 发布十年后正式推出 1.0 版本，支持来自 26 个品牌的 335 款汽车",
-        "url": "https://www.ithome.com/1/043/165.htm",
-        "summary": "<p data-vmark=\"c6b7\">IT之家 12 月 16 日消息，<span class=\"link-text-start-with-http\">Comma.ai</span> 是由美国知名黑客 George Hotz 在 201",
+        "title": "总台羊年春晚官宣，《2027 年春节联欢晚会》发布主题和主标识",
+        "url": "https://www.ithome.com/1/043/235.htm",
+        "summary": "<p data-vmark=\"e021\">IT之家 12 月 17 日消息，中央广播电视总台<strong>《2027 年春节联欢晚会》今日发布主题和主标识</strong>。</p><p data-vmark=\"87ca\">总台羊年春晚以",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,94 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "元旦不调休",
+        "summary": "元旦不调休，铁路官方购票日历公布：12 月 18 日可以购买元旦假期首日的火车票",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "哈尔滨冰雪大世界开园首日 “霸榜” 全国热门景区",
+        "summary": "哈尔滨冰雪大世界开园首日 “霸榜” 全国热门景区：元旦及春节门票预订中均位列第一",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "新一轮大范围雨雪即将来袭",
+        "summary": "新一轮大范围雨雪即将来袭，渝甘鄂等 6 省份 13 条高速公路道路结冰风险高",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "税务总局：我国职工基本医疗保险缴费收入 2.22",
+        "summary": "税务总局：我国职工基本医疗保险缴费收入 2.22 万亿元，同比增长 6.9%；缴费人数达 2.75 亿人，同比增长 1.6%",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "脉脉 2026 年度人才洞察：AI 岗位量增长 ",
+        "summary": "脉脉 2026 年度人才洞察：AI 岗位量增长 173.1%，北京新发 AI 岗位量占比过半，深圳、上海 AI 招聘增幅均超 250%",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "苏州明确：全市中小学课间下课铃响必须立即停止授课",
+        "summary": "苏州明确：全市中小学课间下课铃响必须立即停止授课，不得拖堂",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "微信上线 “声音清晰度增强” 功能：听力受损用户",
+        "summary": "微信上线 “声音清晰度增强” 功能：听力受损用户可更清晰听到微信里的声音",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "新国标充电宝有的卖到 400 元冲上热搜",
+        "summary": "新国标充电宝有的卖到 400 元冲上热搜，商家称目前新国标比旧国标贵 60 到 100 元左右",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "力箭一号遥十六运载火箭发射成功",
+        "summary": "力箭一号遥十六运载火箭发射成功，全球最大多折伞天线随星入轨，卫星一次过境可跟拍数千公里",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "people mountain people s",
+        "summary": "people mountain people sea（人山人海）被收入《牛津英语词典》，中式英语 “转正” 折射汉语独特审美",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+        "url": "https://sspai.com/post/120876",
+        "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。<a href=&#34;https://sspai.com/post/120876&#34; target=&#34;_blank&#34;>查看全文</a>",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "有关后量子加密，你值得了解的这些事",
         "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
@@ -119,14 +211,6 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-        "url": "https://sspai.com/post/120587",
-        "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
@@ -154,70 +238,70 @@
   },
   "hot_topics": [
     {
-      "title": "习近平主席为全球增长提供重要指引",
+      "title": "习近平圆满结束出席G20峰会",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news"
     },
     {
-      "title": "特朗普罕见点名台湾地区领导人",
+      "title": "特朗普点名棒打“台独金孙”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E6%A3%92%E6%89%93%E2%80%9C%E5%8F%B0%E7%8B%AC%E9%87%91%E5%AD%99%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "高市离开后墨西哥女总统表情亮了",
+      "title": "史上最强厄尔尼诺！全国将进入冷冻期",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%EF%BC%81%E5%85%A8%E5%9B%BD%E5%B0%86%E8%BF%9B%E5%85%A5%E5%86%B7%E5%86%BB%E6%9C%9F&sa=fyb_news"
     },
     {
-      "title": "数读消费市场新动向",
+      "title": "共享中国机遇 实现共同繁荣",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E6%9C%BA%E9%81%87+%E5%AE%9E%E7%8E%B0%E5%85%B1%E5%90%8C%E7%B9%81%E8%8D%A3&sa=fyb_news"
     },
     {
-      "title": "武汉暴雪后又有暴雪",
+      "title": "千禧年发型三件套爆火",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA%E5%90%8E%E5%8F%88%E6%9C%89%E6%9A%B4%E9%9B%AA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%8F%91%E5%9E%8B%E4%B8%89%E4%BB%B6%E5%A5%97%E7%88%86%E7%81%AB&sa=fyb_news"
     },
     {
-      "title": "莫言宣布将《檀香刑》改名《甲乙丙丁》",
+      "title": "到2030年全国算力要吃掉8个三峡大坝",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%8E%AB%E8%A8%80%E5%AE%A3%E5%B8%83%E5%B0%86%E3%80%8A%E6%AA%80%E9%A6%99%E5%88%91%E3%80%8B%E6%94%B9%E5%90%8D%E3%80%8A%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81%E3%80%8B&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%88%B02030%E5%B9%B4%E5%85%A8%E5%9B%BD%E7%AE%97%E5%8A%9B%E8%A6%81%E5%90%83%E6%8E%898%E4%B8%AA%E4%B8%89%E5%B3%A1%E5%A4%A7%E5%9D%9D&sa=fyb_news"
     },
     {
-      "title": "大雪停课日一年级萌娃包场上学",
+      "title": "女子带狗吃自助火锅 门店被永久关停",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E9%9B%AA%E5%81%9C%E8%AF%BE%E6%97%A5%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%90%8C%E5%A8%83%E5%8C%85%E5%9C%BA%E4%B8%8A%E5%AD%A6&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85+%E9%97%A8%E5%BA%97%E8%A2%AB%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C&sa=fyb_news"
     },
     {
-      "title": "特朗普特意设晚宴 传递什么信号",
+      "title": "央视春晚主题、主标识发布",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%B9%E6%84%8F%E8%AE%BE%E6%99%9A%E5%AE%B4+%E4%BC%A0%E9%80%92%E4%BB%80%E4%B9%88%E4%BF%A1%E5%8F%B7&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E3%80%81%E4%B8%BB%E6%A0%87%E8%AF%86%E5%8F%91%E5%B8%83&sa=fyb_news"
     },
     {
-      "title": "哈尔滨冰雪奇缘来了海量艾莎公主",
+      "title": "《复联5》 滥用死亡",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A5%87%E7%BC%98%E6%9D%A5%E4%BA%86%E6%B5%B7%E9%87%8F%E8%89%BE%E8%8E%8E%E5%85%AC%E4%B8%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B+%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1&sa=fyb_news"
     },
     {
-      "title": "看不见的六张网 托起热气腾腾的日子",
+      "title": "雨雪冰冻来袭 这些风险需警惕",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E5%85%AD%E5%BC%A0%E7%BD%91+%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E6%9D%A5%E8%A2%AD+%E8%BF%99%E4%BA%9B%E9%A3%8E%E9%99%A9%E9%9C%80%E8%AD%A6%E6%83%95&sa=fyb_news"
     },
     {
-      "title": "“不要可怜孩子冷 可怜的是家长”",
+      "title": "90岁焦晃再演乾隆",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%8D%E8%A6%81%E5%8F%AF%E6%80%9C%E5%AD%A9%E5%AD%90%E5%86%B7+%E5%8F%AF%E6%80%9C%E7%9A%84%E6%98%AF%E5%AE%B6%E9%95%BF%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=90%E5%B2%81%E7%84%A6%E6%99%83%E5%86%8D%E6%BC%94%E4%B9%BE%E9%9A%86&sa=fyb_news"
     },
     {
       "title": "网传“河南濮阳地震”不实",
@@ -226,43 +310,43 @@
       "url": "https://m.baidu.com/s?word=%E7%BD%91%E4%BC%A0%E2%80%9C%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
     },
     {
-      "title": "特朗普：不支持台湾地区领导人的举动",
+      "title": "中央多部门集中增设省部级新闻发言人",
       "platform": "百度热搜/头条",
-      "hot": "25132601",
-      "url": "https://www.toutiao.com/trending/7719751470836518410/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719751470836518410%22%2C%22hot_board_impr_id%22%3A%22202612170551382993357DF01E9F086AD2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7719751470836518410"
+      "hot": "28849050",
+      "url": "https://www.toutiao.com/trending/7720053576671694390/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720053576671694390%22%2C%22hot_board_impr_id%22%3A%2220261217105500A3EB46191485DCA83BC4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E5%A4%9A%E9%83%A8%E9%97%A8%E9%9B%86%E4%B8%AD%E5%A2%9E%E8%AE%BE%E7%9C%81%E9%83%A8%E7%BA%A7%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA%22%7D&rank=&style_id=40132&topic_id=7720053576671694390"
     },
     {
-      "title": "雪天有人点外卖存负罪感 外卖员回应",
+      "title": "特朗普：若美不卖 中国很快能造好芯片",
       "platform": "百度热搜/头条",
-      "hot": "22740918",
-      "url": "https://www.toutiao.com/trending/7719414363408891945/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719414363408891945%22%2C%22hot_board_impr_id%22%3A%22202612170551382993357DF01E9F086AD2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%22%7D&rank=&style_id=40132&topic_id=7719414363408891945"
+      "hot": "26103700",
+      "url": "https://www.toutiao.com/trending/7720094208261901887/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720094208261901887%22%2C%22hot_board_impr_id%22%3A%2220261217105500A3EB46191485DCA83BC4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8B%A5%E7%BE%8E%E4%B8%8D%E5%8D%96+%E4%B8%AD%E5%9B%BD%E5%BE%88%E5%BF%AB%E8%83%BD%E9%80%A0%E5%A5%BD%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7720094208261901887"
     },
     {
-      "title": "“六张网”托起热气腾腾的日子",
+      "title": "11月这些数据增长快",
       "platform": "百度热搜/头条",
-      "hot": "20576834",
-      "url": "https://www.toutiao.com/article/7719794223658140210"
+      "hot": "23619604",
+      "url": "https://www.toutiao.com/article/7719867370860364297"
     }
   ],
   "suggested_topics": [
     {
-      "title": "习近平主席为全球增长提供重要指引",
+      "title": "习近平圆满结束出席G20峰会",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "特朗普罕见点名台湾地区领导人",
+      "title": "特朗普点名棒打“台独金孙”",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "高市离开后墨西哥女总统表情亮了",
+      "title": "史上最强厄尔尼诺！全国将进入冷冻期",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "数读消费市场新动向",
+      "title": "共享中国机遇 实现共同繁荣",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "武汉暴雪后又有暴雪",
+      "title": "千禧年发型三件套爆火",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
