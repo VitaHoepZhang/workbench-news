@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-18T09:50:20+08:00",
+  "updated_at": "2026-12-18T18:54:26+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3636.65,
-      "change": 20.61,
-      "pct": 0.57
+      "value": 3619.74,
+      "change": 3.7,
+      "pct": 0.1
     },
     {
       "name": "深证成指",
-      "value": 10890.15,
-      "change": 76.92,
-      "pct": 0.71
+      "value": 10722.55,
+      "change": -90.68,
+      "pct": -0.84
     },
     {
       "name": "创业板指",
-      "value": 2383.98,
-      "change": 17.51,
-      "pct": 0.74
+      "value": 2338.39,
+      "change": -28.08,
+      "pct": -1.19
     }
   ],
   "sectors": [
     {
       "name": "水产饲料",
-      "change": 5.08
-    },
-    {
-      "name": "水产养殖",
-      "change": 3.8
-    },
-    {
-      "name": "火电设备",
-      "change": 3.73
+      "change": 5.1
     },
     {
       "name": "自然景区",
-      "change": 3.26
+      "change": 2.87
     },
     {
-      "name": "旅游零售Ⅲ",
-      "change": 3.22
+      "name": "电商服务",
+      "change": 2.12
     },
     {
-      "name": "旅游零售Ⅱ",
-      "change": 3.22
+      "name": "其他饰品",
+      "change": 1.99
     },
     {
-      "name": "胶黏剂及胶带",
-      "change": 3.14
+      "name": "旅游及景区",
+      "change": 1.94
     },
     {
-      "name": "印染",
-      "change": 3
+      "name": "公交",
+      "change": 1.86
+    },
+    {
+      "name": "集成电路制造",
+      "change": 1.77
+    },
+    {
+      "name": "水力发电",
+      "change": 1.77
     }
   ],
   "macro": [],

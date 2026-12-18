@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:50:20+08:00",
+  "updated_at": "2026-12-18T18:54:26+08:00",
   "science": [
     {
       "title": "2027 年总台羊年春晚吉祥物发布：“美绵绵”“",
@@ -33,49 +33,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
-        "url": "https://www.ithome.com/1/043/833.htm",
-        "summary": "<p data-vmark=\"e31f\">IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图，<strong>展示了苹果 iPhone 18e 和 iPhon",
+        "title": "“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场",
+        "url": "https://www.ithome.com/1/044/256.htm",
+        "summary": "<p data-vmark=\"d8eb\">IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。</p><p data-vmark=\"9c1f\">IT之家注：香港",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "vivo S70 系列手机开售：天玑 8450 满血版 / 第四代骁龙 8s 处理器，国补价 2899 元起",
-        "url": "https://www.ithome.com/1/043/832.htm",
-        "summary": "<p data-vmark=\"fca3\">IT之家 12 月 18 日消息，<span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/12/15/6c8",
+        "title": "微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中",
+        "url": "https://www.ithome.com/1/044/254.htm",
+        "summary": "<p data-vmark=\"6b8c\">IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "开发者推出 reflex2warp 项目，任何支持 DLSS 的 DX12 单机游戏都有机会用上英伟达 Reflex 2 Frame Warp 功能",
-        "url": "https://www.ithome.com/1/043/831.htm",
-        "summary": "<p data-vmark=\"0da8\">IT之家 12 月 18 日消息，据外媒 TweakTown 报道，开发者 JeanueOW 推出 reflex2warp 项目，旨在借助 ReShade 将英伟达 Reflex 2 的 DLL 文",
+        "title": "铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS",
+        "url": "https://www.ithome.com/1/044/253.htm",
+        "summary": "<p data-vmark=\"bda0\">IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 <strong>GPU 核心频率为 2.68",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "Valve 发布 SteamOS 3.10.3 预览版：内核升级 Linux 7.3，增强多款第三方掌机兼容性",
-        "url": "https://www.ithome.com/1/043/829.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 18 日消息，Valve 面向 Steam Deck 预览（Preview）通道推送了 SteamOS 3.10.3 系统更新，该版本属于 SteamOS 3.10 系列的早期测",
+        "title": "价格显著上涨：美光 2027 年 HBM 内存产能已全部售罄，价格与供货规模均已敲定",
+        "url": "https://www.ithome.com/1/044/252.htm",
+        "summary": "<p data-vmark=\"01c3\">IT之家 12 月 18 日消息，当地时间 12 月 17 日，美光科技在 2027 财年第一财季（2026 年 9 月 4 日～2026 年 12 月 3 日）财报文件及电话会上宣布，<stron",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
-        "url": "https://www.ithome.com/1/043/827.htm",
-        "summary": "<p data-vmark=\"6125\">IT之家 12 月 18 日消息，工业和信息化部等九部门今日宣布印发《国家人形机器人产业标准体系建设指南（2026 版）》。</p><p data-vmark=\"230b\">指南提出，到 2028 ",
+        "title": "TP-LINK 推出 BE6400 Wi-Fi 7 面板/吸顶 AP：PoE/DC 供电带 2.5G 网口，单只 799/899 元起",
+        "url": "https://www.ithome.com/1/044/251.htm",
+        "summary": "<p data-vmark=\"0000\">IT之家 12 月 18 日消息，TP-LINK 本周推出了两款 Wi-Fi 7 企业级无线接入点新品，分别为吸顶式 TL-7AP6420HC-PoE / DC 与面板式 TL-7AP6420HI-",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "铭瑄推出 MS-iCraft Z890 Vertex Pro 主板，集成独立时钟发生器",
-        "url": "https://www.ithome.com/1/043/826.htm",
-        "summary": "<p data-vmark=\"fc43\">IT之家 12 月 18 日消息，铭瑄 (Maxsun) 本月 14 日上线了“电竞之心”MS-iCraft Z890 Vertex Pro“珠峰”主板。</p><p style=\"text-ali",
+        "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
+        "url": "https://www.ithome.com/1/044/249.htm",
+        "summary": "<p data-vmark=\"b1ac\">IT之家 12 月 18 日消息，Counterpoint Research 韩国当地时间今日发布预测：<strong>三星电子有望在 2026 年赢回按收入计的 DRAM 内存市占第一位置</st",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -165,6 +165,38 @@
         "heat": "中"
       },
       {
+        "title": "本周看什么 | 最近值得一看的 9 部作品",
+        "url": "https://sspai.com/post/120995",
+        "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+        "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+        "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+        "url": "https://sspai.com/post/119798",
+        "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。<a href=&#34;https://sspai.com/post/119798&#34; target=",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
+        "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+        "url": "https://sspai.com/post/120946",
+        "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...<a href=&#34;htt",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
+      {
         "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
         "url": "https://sspai.com/post/120954",
         "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。<a href=&#34;https://sspai.com/post/120954&#34; target=&#34;_blank&#34;>查看全",
@@ -179,174 +211,131 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-        "url": "https://sspai.com/post/120090",
-        "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。<a href=&#34;https://sspai.com/post/120090&#34; target=&#34;_blank&#34;>查",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "趁着年底，我们把几款复古周边做成了盲盒",
-        "url": "https://sspai.com/post/120850",
-        "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-        "url": "https://sspai.com/post/120537",
-        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
-      },
-      {
-        "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
-        "url": "https://sspai.com/post/120876",
-        "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。<a href=&#34;https://sspai.com/post/120876&#34; target=&#34;_blank&#34;>查看全文</a>",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
   "legal_briefing": {
     "items": [
       {
-        "title": "被裁员，经济补偿 N / N+1 / 2N 怎么算？",
-        "summary": "经济补偿按工作年限算：每满一年一个月工资（N）；无过失性辞退未提前 30 天通知加一个月（N+1）；违法解除按二倍（2N）。",
+        "title": "「西南交大呼吁保护涉事人员隐私」涉及哪些法律点？",
+        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
         "source": "普法",
-        "heat": "高"
-      },
-      {
-        "title": "买到问题商品，消费者维权的 3 条路",
-        "summary": "先与商家协商；协商不成可向 12315 投诉；数额较大可起诉。网购 7 天无理由退货是法定权利。",
-        "source": "普法",
-        "heat": "高"
-      },
-      {
-        "title": "加班费三档标准：1.5 / 2 / 3 倍",
-        "summary": "工作日延时 150%、休息日不补休 200%、法定节假日 300%。保留加班记录是维权关键证据。",
-        "source": "普法",
-        "heat": "高"
+        "heat": "高",
+        "url": "https://m.baidu.com/s?word=%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A7%E5%91%BC%E5%90%81%E4%BF%9D%E6%8A%A4%E6%B6%89%E4%BA%8B%E4%BA%BA%E5%91%98%E9%9A%90%E7%A7%81&sa=fyb_news"
       }
     ]
   },
   "hot_topics": [
     {
-      "title": "习近平主席的G20峰会时间",
+      "title": "G20迈阿密峰会上的中美互动",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E9%97%B4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=G20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E4%B8%8A%E7%9A%84%E4%B8%AD%E7%BE%8E%E4%BA%92%E5%8A%A8&sa=fyb_news"
     },
     {
-      "title": "人民日报评“声称捐百万实为一毛”",
+      "title": "大暴雪特大暴雪来了 预报图都紫了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E2%80%9C%E5%A3%B0%E7%A7%B0%E6%8D%90%E7%99%BE%E4%B8%87%E5%AE%9E%E4%B8%BA%E4%B8%80%E6%AF%9B%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E6%9A%B4%E9%9B%AA%E7%89%B9%E5%A4%A7%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86+%E9%A2%84%E6%8A%A5%E5%9B%BE%E9%83%BD%E7%B4%AB%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "日本最害怕的事还是来了",
+      "title": "石破茂嘲高市早苗：又站最后一排",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E6%9C%80%E5%AE%B3%E6%80%95%E7%9A%84%E4%BA%8B%E8%BF%98%E6%98%AF%E6%9D%A5%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%9F%B3%E7%A0%B4%E8%8C%82%E5%98%B2%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%EF%BC%9A%E5%8F%88%E7%AB%99%E6%9C%80%E5%90%8E%E4%B8%80%E6%8E%92&sa=fyb_news"
     },
     {
-      "title": "为世界经济开辟更广阔的发展空间",
+      "title": "“三农”发展新成效",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%89%E5%86%9C%E2%80%9D%E5%8F%91%E5%B1%95%E6%96%B0%E6%88%90%E6%95%88&sa=fyb_news"
     },
     {
-      "title": "男子多次开房 每次拆一根内存条",
+      "title": "外交部连用4个“不”回应日本",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%A4%9A%E6%AC%A1%E5%BC%80%E6%88%BF+%E6%AF%8F%E6%AC%A1%E6%8B%86%E4%B8%80%E6%A0%B9%E5%86%85%E5%AD%98%E6%9D%A1&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E7%94%A84%E4%B8%AA%E2%80%9C%E4%B8%8D%E2%80%9D%E5%9B%9E%E5%BA%94%E6%97%A5%E6%9C%AC&sa=fyb_news"
     },
     {
-      "title": "手机出现这行字 马上拔卡",
+      "title": "春晚官宣吉祥物 星星人被炒到388元",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97+%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3%E5%90%89%E7%A5%A5%E7%89%A9+%E6%98%9F%E6%98%9F%E4%BA%BA%E8%A2%AB%E7%82%92%E5%88%B0388%E5%85%83&sa=fyb_news"
     },
     {
-      "title": "特朗普的否决被否决",
+      "title": "消防员朱铭骏高位截瘫13年后去世",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%90%A6%E5%86%B3&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B6%88%E9%98%B2%E5%91%98%E6%9C%B1%E9%93%AD%E9%AA%8F%E9%AB%98%E4%BD%8D%E6%88%AA%E7%98%AB13%E5%B9%B4%E5%90%8E%E5%8E%BB%E4%B8%96&sa=fyb_news"
     },
     {
-      "title": "孩子养到3岁半发现非亲生",
+      "title": "西南交大呼吁保护涉事人员隐私",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%AD%A9%E5%AD%90%E5%85%BB%E5%88%B03%E5%B2%81%E5%8D%8A%E5%8F%91%E7%8E%B0%E9%9D%9E%E4%BA%B2%E7%94%9F&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%A5%BF%E5%8D%97%E4%BA%A4%E5%A4%A7%E5%91%BC%E5%90%81%E4%BF%9D%E6%8A%A4%E6%B6%89%E4%BA%8B%E4%BA%BA%E5%91%98%E9%9A%90%E7%A7%81&sa=fyb_news"
     },
     {
-      "title": "几十元手搓“保暖房”火了 太危险",
+      "title": "洛阳大笑操火了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B4%9B%E9%98%B3%E5%A4%A7%E7%AC%91%E6%93%8D%E7%81%AB%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "今天夜间将迎降雪最强时段",
+      "title": "穿羽绒服两层比多层更暖",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BB%8A%E5%A4%A9%E5%A4%9C%E9%97%B4%E5%B0%86%E8%BF%8E%E9%99%8D%E9%9B%AA%E6%9C%80%E5%BC%BA%E6%97%B6%E6%AE%B5&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96&sa=fyb_news"
     },
     {
-      "title": "《复联5》难看到把全球观众都气哭了",
+      "title": "腾格里沙漠现“大地之树”景观",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E9%9A%BE%E7%9C%8B%E5%88%B0%E6%8A%8A%E5%85%A8%E7%90%83%E8%A7%82%E4%BC%97%E9%83%BD%E6%B0%94%E5%93%AD%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%85%BE%E6%A0%BC%E9%87%8C%E6%B2%99%E6%BC%A0%E7%8E%B0%E2%80%9C%E5%A4%A7%E5%9C%B0%E4%B9%8B%E6%A0%91%E2%80%9D%E6%99%AF%E8%A7%82&sa=fyb_news"
     },
     {
-      "title": "“甘肃定西发生5.8级地震”不实",
+      "title": "涉喀什马鞍山两条文旅信息不实",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%94%98%E8%82%83%E5%AE%9A%E8%A5%BF%E5%8F%91%E7%94%9F5.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B6%89%E5%96%80%E4%BB%80%E9%A9%AC%E9%9E%8D%E5%B1%B1%E4%B8%A4%E6%9D%A1%E6%96%87%E6%97%85%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AE%9E&sa=fyb_news"
     },
     {
-      "title": "英伟达市值暴涨2.4万亿元",
+      "title": "福建宁德中出80注双色球一等奖",
       "platform": "百度热搜/头条",
-      "hot": "24745554",
-      "url": "https://www.toutiao.com/trending/7720408222871326227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720408222871326227%22%2C%22hot_board_impr_id%22%3A%22202612180950181614516DC86925A81395%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B8%82%E5%80%BC%E6%9A%B4%E6%B6%A82.4%E4%B8%87%E4%BA%BF%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7720408222871326227"
+      "hot": "16665663",
+      "url": "https://www.toutiao.com/trending/7720292101296144934/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2216%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720292101296144934%22%2C%22hot_board_impr_id%22%3A%22202612181854233BD1A6BAE232CA027DAD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%A6%8F%E5%BB%BA%E5%AE%81%E5%BE%B7%E4%B8%AD%E5%87%BA80%E6%B3%A8%E5%8F%8C%E8%89%B2%E7%90%83%E4%B8%80%E7%AD%89%E5%A5%96%22%7D&rank=&style_id=40132&topic_id=7720292101296144934"
     },
     {
-      "title": "广东女孩考上东北气象员爆火",
+      "title": "杜特尔特狱中哀叹：那可是我的女儿",
       "platform": "百度热搜/头条",
-      "hot": "22390703",
-      "url": "https://www.toutiao.com/trending/7719431767409672754/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719431767409672754%22%2C%22hot_board_impr_id%22%3A%22202612180950181614516DC86925A81395%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B9%BF%E4%B8%9C%E5%A5%B3%E5%AD%A9%E8%80%83%E4%B8%8A%E4%B8%9C%E5%8C%97%E6%B0%94%E8%B1%A1%E5%91%98%E7%88%86%E7%81%AB%22%7D&rank=&style_id=40132&topic_id=7719431767409672754"
+      "hot": "15079716",
+      "url": "https://www.toutiao.com/trending/7720571529016364571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720571529016364571%22%2C%22hot_board_impr_id%22%3A%22202612181854233BD1A6BAE232CA027DAD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%9C%E7%89%B9%E5%B0%94%E7%89%B9%E7%8B%B1%E4%B8%AD%E5%93%80%E5%8F%B9%EF%BC%9A%E9%82%A3%E5%8F%AF%E6%98%AF%E6%88%91%E7%9A%84%E5%A5%B3%E5%84%BF%22%7D&rank=&style_id=40132&topic_id=7720571529016364571"
     },
     {
       "title": "沃野“耕”新好“丰”景",
       "platform": "百度热搜/头条",
-      "hot": "20259946",
+      "hot": "13644691",
       "url": "https://www.toutiao.com/article/7720136530777440809"
     }
   ],
   "suggested_topics": [
     {
-      "title": "习近平主席的G20峰会时间",
+      "title": "G20迈阿密峰会上的中美互动",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "人民日报评“声称捐百万实为一毛”",
+      "title": "大暴雪特大暴雪来了 预报图都紫了",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "日本最害怕的事还是来了",
+      "title": "石破茂嘲高市早苗：又站最后一排",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "为世界经济开辟更广阔的发展空间",
+      "title": "“三农”发展新成效",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "男子多次开房 每次拆一根内存条",
+      "title": "外交部连用4个“不”回应日本",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
