@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-18T02:32:44+08:00",
+  "updated_at": "2026-12-18T09:50:20+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3616.04,
-      "change": -6.1,
-      "pct": -0.17
+      "value": 3636.65,
+      "change": 20.61,
+      "pct": 0.57
     },
     {
       "name": "深证成指",
-      "value": 10813.23,
-      "change": 7.04,
-      "pct": 0.07
+      "value": 10890.15,
+      "change": 76.92,
+      "pct": 0.71
     },
     {
       "name": "创业板指",
-      "value": 2366.47,
-      "change": 7.26,
-      "pct": 0.31
+      "value": 2383.98,
+      "change": 17.51,
+      "pct": 0.74
     }
   ],
   "sectors": [
     {
-      "name": "其他医疗服务",
-      "change": 3.89
+      "name": "水产饲料",
+      "change": 5.08
     },
     {
-      "name": "诊断服务",
+      "name": "水产养殖",
+      "change": 3.8
+    },
+    {
+      "name": "火电设备",
+      "change": 3.73
+    },
+    {
+      "name": "自然景区",
+      "change": 3.26
+    },
+    {
+      "name": "旅游零售Ⅲ",
       "change": 3.22
     },
     {
-      "name": "横向通用软件",
-      "change": 3.06
+      "name": "旅游零售Ⅱ",
+      "change": 3.22
     },
     {
-      "name": "品牌消费电子",
-      "change": 2.86
+      "name": "胶黏剂及胶带",
+      "change": 3.14
     },
     {
-      "name": "其他专业服务",
-      "change": 2.81
-    },
-    {
-      "name": "其他通信设备",
-      "change": 2.61
-    },
-    {
-      "name": "消费电子",
-      "change": 2.45
-    },
-    {
-      "name": "消费电子零部件及组装",
-      "change": 2.4
+      "name": "印染",
+      "change": 3
     }
   ],
   "macro": [],
