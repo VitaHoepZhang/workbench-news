@@ -1,40 +1,26 @@
 {
-  "updated_at": "2026-12-20T09:30:30+08:00",
-  "indices": [],
-  "sectors": [
+  "updated_at": "2026-12-20T18:31:54+08:00",
+  "indices": [
     {
-      "name": "水产饲料",
-      "change": 5.1
+      "name": "上证指数",
+      "value": 3619.74,
+      "change": 3.7,
+      "pct": 0.1
     },
     {
-      "name": "自然景区",
-      "change": 2.87
+      "name": "深证成指",
+      "value": 10722.55,
+      "change": -90.68,
+      "pct": -0.84
     },
     {
-      "name": "电商服务",
-      "change": 2.12
-    },
-    {
-      "name": "其他饰品",
-      "change": 1.99
-    },
-    {
-      "name": "旅游及景区",
-      "change": 1.94
-    },
-    {
-      "name": "公交",
-      "change": 1.86
-    },
-    {
-      "name": "集成电路制造",
-      "change": 1.77
-    },
-    {
-      "name": "水力发电",
-      "change": 1.77
+      "name": "创业板指",
+      "value": 2338.39,
+      "change": -28.08,
+      "pct": -1.19
     }
   ],
+  "sectors": [],
   "macro": [],
   "policy": [],
   "watch": []
