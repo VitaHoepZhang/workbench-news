@@ -1,77 +1,81 @@
 {
-  "updated_at": "2026-12-20T01:45:03+08:00",
+  "updated_at": "2026-12-20T09:30:30+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 习近平再次同这些领导人握手交流",
-      "summary": "「习近平再次同这些领导人握手交流」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "南方大范围雨雪开始减弱",
+      "summary": "南方大范围雨雪开始减弱，20 日至 21 日多地气温将创今年下半年来新低，之后将明显回升",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 天气转折要出现了",
-      "summary": "「天气转折要出现了」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "国家能源局：光伏今年内已成装机第一大电源",
+      "summary": "国家能源局：光伏今年内已成装机第一大电源，预计年底将达 13.8 亿千瓦",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 正常咖啡杯到姚明手里秒变mini杯",
-      "summary": "「正常咖啡杯到姚明手里秒变mini杯」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "多数 985 高校已出现本研倒挂现象",
+      "summary": "多数 985 高校已出现本研倒挂现象，研究生 8 年扩招超 70%",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     },
     {
-      "title": "今日热点速览 · 为世界经济开辟更广阔的发展空间",
-      "summary": "「为世界经济开辟更广阔的发展空间」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
+      "title": "多家企业推行每周 4.5 天工作制",
+      "summary": "多家企业推行每周 4.5 天工作制，多地鼓励休一周休 2.5 天",
+      "source": "60s读懂世界",
+      "url": "",
+      "heat": "中"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
-        "url": "https://www.ithome.com/1/044/633.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》，<strong>限免截至 12 月 21 日 0:00</strong>。</p><p data-vmark=",
+        "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+        "url": "https://www.ithome.com/1/044/664.htm",
+        "summary": "<p data-vmark=\"81dc\">IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
-        "url": "https://www.ithome.com/1/044/632.htm",
-        "summary": "<p data-vmark=\"445a\">12 月 19 日消息，万万没想到，<strong>程序员还没来得及转行学汽修，AI 已经先学会了。</strong>爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它",
+        "title": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%",
+        "url": "https://www.ithome.com/1/044/663.htm",
+        "summary": "<p data-vmark=\"7e40\">IT之家 12 月 20 日消息，智能手表日益先进的监测工具究竟有多可靠？斯坦福大学医学院的一项研究发现，在患有中重度睡眠呼吸暂停综合征的受试者中，三星 Galaxy Watch 成功识别出了其中 ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
-        "url": "https://www.ithome.com/1/044/631.htm",
-        "summary": "<p data-vmark=\"000c\">IT之家 12 月 19 日消息，据科乐美数码娱乐 12 月 17 日公告，旗下日本在线商城“科乐美 Style”于 12 月 16 日遭第三方未授权访问，最多约 <strong>224 万条</s",
+        "title": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免",
+        "url": "https://www.ithome.com/1/044/662.htm",
+        "summary": "<p data-vmark=\"e042\">IT之家 12 月 20 日消息，据彭博社报道，澳大利亚内政部证实遭到网络攻击，成为这场席卷该国、规模空前的黑客攻击潮中迄今受波及最引人注目的政府机构。</p><p style=\"text-alig",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
-        "url": "https://www.ithome.com/1/044/630.htm",
-        "summary": "<p data-vmark=\"2911\">IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。</p><p data",
+        "title": "华为鸿蒙 HarmonyOS 系统扫码能力升级，支持微信小程序“一步直达”",
+        "url": "https://www.ithome.com/1/044/661.htm",
+        "summary": "<p data-vmark=\"e7af\">IT之家 12 月 20 日消息，华为官方宣布，近日，微信小程序系统扫码直达能力在 HarmonyOS 端全新上线：用户通过负一屏、锁屏、控制中心、华为浏览器、桌面下划搜索等 HarmonyOS 系",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
-        "url": "https://www.ithome.com/1/044/629.htm",
-        "summary": "<p data-vmark=\"6ab3\">IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。",
+        "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
+        "url": "https://www.ithome.com/1/044/660.htm",
+        "summary": "<p data-vmark=\"18d1\">IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。</p><p ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
-        "url": "https://www.ithome.com/1/044/628.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。</p><",
+        "title": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
+        "url": "https://www.ithome.com/1/044/659.htm",
+        "summary": "<p data-vmark=\"694f\">IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +84,86 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "南方大范围雨雪开始减弱",
+        "summary": "南方大范围雨雪开始减弱，20 日至 21 日多地气温将创今年下半年来新低，之后将明显回升",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "国家能源局：光伏今年内已成装机第一大电源",
+        "summary": "国家能源局：光伏今年内已成装机第一大电源，预计年底将达 13.8 亿千瓦",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "多数 985 高校已出现本研倒挂现象",
+        "summary": "多数 985 高校已出现本研倒挂现象，研究生 8 年扩招超 70%",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "多家企业推行每周 4.5 天工作制",
+        "summary": "多家企业推行每周 4.5 天工作制，多地鼓励休一周休 2.5 天",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "空中 Wi-Fi 免费使用：国产大飞机新开沪澳航",
+        "summary": "空中 Wi-Fi 免费使用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "再也不能用鸭肉串冒充羊肉串了：市场监管总局发布新",
+        "summary": "再也不能用鸭肉串冒充羊肉串了：市场监管总局发布新方法，可准确检出猪鸭鸡成分含量",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "前 11 月证券交易印花税收入 2675 亿元",
+        "summary": "前 11 月证券交易印花税收入 2675 亿元，同比增长 44.2%，距 2022 年峰值 2759 亿元仅差 84 亿元",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "国内金饰克价跌至 1106 元",
+        "summary": "国内金饰克价跌至 1106 元，较年内高点跌去 607 元",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "我国刷新超导温度纪录",
+        "summary": "我国刷新超导温度纪录，从零下 269℃ 到逼近 0℃，人类探索了 115 年",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
+      {
+        "title": "世界人工智能合作组织进入实体化运行新阶段",
+        "summary": "世界人工智能合作组织进入实体化运行新阶段，总部设在中国上海，目前有 38 个创始成员国",
+        "source": "60s读懂世界",
+        "url": "",
+        "category": "要闻",
+        "heat": "中"
+      },
       {
         "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
         "url": "https://sspai.com/post/121048",
@@ -160,16 +244,16 @@
       "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%86%8D%E6%AC%A1%E5%90%8C%E8%BF%99%E4%BA%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8F%A1%E6%89%8B%E4%BA%A4%E6%B5%81&sa=fyb_news"
     },
     {
-      "title": "天气转折要出现了",
+      "title": "朋友圈只敢晒“二级快乐”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%A4%A9%E6%B0%94%E8%BD%AC%E6%8A%98%E8%A6%81%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "正常咖啡杯到姚明手里秒变mini杯",
+      "title": "章莹颖遇害10年男友至今未成家",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%AD%A3%E5%B8%B8%E5%92%96%E5%95%A1%E6%9D%AF%E5%88%B0%E5%A7%9A%E6%98%8E%E6%89%8B%E9%87%8C%E7%A7%92%E5%8F%98mini%E6%9D%AF&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B310%E5%B9%B4%E7%94%B7%E5%8F%8B%E8%87%B3%E4%BB%8A%E6%9C%AA%E6%88%90%E5%AE%B6&sa=fyb_news"
     },
     {
       "title": "为世界经济开辟更广阔的发展空间",
@@ -178,16 +262,34 @@
       "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_news"
     },
     {
+      "title": "美的已经不是原来的美的了",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E7%9A%84%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%8E%9F%E6%9D%A5%E7%9A%84%E7%BE%8E%E7%9A%84%E4%BA%86&sa=fyb_news"
+    },
+    {
+      "title": "“特朗普并非是口误”",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D&sa=fyb_news"
+    },
+    {
       "title": "取这种微信名称将被封号",
       "platform": "百度热搜/头条",
       "hot": "热",
       "url": "https://m.baidu.com/s?word=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7&sa=fyb_news"
     },
     {
-      "title": "注意！手机出现这行字马上拔卡",
+      "title": "中央巡查组反馈情况 山西省省长表态",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E5%8F%8D%E9%A6%88%E6%83%85%E5%86%B5+%E5%B1%B1%E8%A5%BF%E7%9C%81%E7%9C%81%E9%95%BF%E8%A1%A8%E6%80%81&sa=fyb_news"
+    },
+    {
+      "title": "这几种慢性炎症要格外警惕",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E8%BF%99%E5%87%A0%E7%A7%8D%E6%85%A2%E6%80%A7%E7%82%8E%E7%97%87%E8%A6%81%E6%A0%BC%E5%A4%96%E8%AD%A6%E6%83%95&sa=fyb_news"
     },
     {
       "title": "导演魏东去世 享年58岁",
@@ -196,28 +298,10 @@
       "url": "https://m.baidu.com/s?word=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news"
     },
     {
-      "title": "澳门回归27周年",
+      "title": "巡查组检查被告知领导不在 当地通报",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4&sa=fyb_news"
-    },
-    {
-      "title": "日本发生8级或以上大地震概率提高",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98&sa=fyb_news"
-    },
-    {
-      "title": "日本防卫省盯上了硫磺岛",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B&sa=fyb_news"
-    },
-    {
-      "title": "日本约80人代表团明起访华",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%A3%80%E6%9F%A5%E8%A2%AB%E5%91%8A%E7%9F%A5%E9%A2%86%E5%AF%BC%E4%B8%8D%E5%9C%A8+%E5%BD%93%E5%9C%B0%E9%80%9A%E6%8A%A5&sa=fyb_news"
     },
     {
       "title": "茶卡盐湖边捡的盐能炒菜？不实",
@@ -226,22 +310,22 @@
       "url": "https://m.baidu.com/s?word=%E8%8C%B6%E5%8D%A1%E7%9B%90%E6%B9%96%E8%BE%B9%E6%8D%A1%E7%9A%84%E7%9B%90%E8%83%BD%E7%82%92%E8%8F%9C%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news"
     },
     {
-      "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
+      "title": "广东还要冷多久",
       "platform": "百度热搜/头条",
-      "hot": "15006342",
-      "url": "https://www.toutiao.com/trending/7720595125084144179/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720595125084144179%22%2C%22hot_board_impr_id%22%3A%22202612200145029FBA4B20D35CAB68EB59%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E5%B0%86%E7%83%9F%E6%B0%94%E5%90%B9%E8%BF%9B%E7%93%B6%E4%B8%AD11%E5%A4%A9%E7%93%B6%E5%86%85%E6%8C%82%E6%BB%A1%E6%B2%B9%E5%9E%A2%22%7D&rank=&style_id=40132&topic_id=7720595125084144179"
-    },
-    {
-      "title": "中国好声音女歌手伍佳丽病逝 年仅40岁",
-      "platform": "百度热搜/头条",
-      "hot": "13578299",
-      "url": "https://www.toutiao.com/trending/7721025755970293311/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721025755970293311%22%2C%22hot_board_impr_id%22%3A%22202612200145029FBA4B20D35CAB68EB59%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%A5%B3%E6%AD%8C%E6%89%8B%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%97%85%E9%80%9D+%E5%B9%B4%E4%BB%8540%E5%B2%81%22%7D&rank=&style_id=40132&topic_id=7721025755970293311"
+      "hot": "12181758",
+      "url": "https://www.toutiao.com/trending/7721140242446568970/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721140242446568970%22%2C%22hot_board_impr_id%22%3A%2220261220093029633DF11C0296F19B391E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B9%BF%E4%B8%9C%E8%BF%98%E8%A6%81%E5%86%B7%E5%A4%9A%E4%B9%85%22%7D&rank=&style_id=40132&topic_id=7721140242446568970"
     },
     {
       "title": "“三农”发展新图景",
       "platform": "百度热搜/头条",
-      "hot": "12286153",
+      "hot": "9973580",
       "url": "https://www.toutiao.com/article/7720932287851889171"
+    },
+    {
+      "title": "清华博士用AI攻破数学难题为何被封号",
+      "platform": "百度热搜/头条",
+      "hot": "9024468",
+      "url": "https://www.toutiao.com/trending/7720202798935147058/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720202798935147058%22%2C%22hot_board_impr_id%22%3A%2220261220093029633DF11C0296F19B391E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%94%A8AI%E6%94%BB%E7%A0%B4%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E4%B8%BA%E4%BD%95%E8%A2%AB%E5%B0%81%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7720202798935147058"
     }
   ],
   "suggested_topics": [
@@ -250,11 +334,11 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "天气转折要出现了",
+      "title": "朋友圈只敢晒“二级快乐”",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "正常咖啡杯到姚明手里秒变mini杯",
+      "title": "章莹颖遇害10年男友至今未成家",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
@@ -262,7 +346,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "取这种微信名称将被封号",
+      "title": "美的已经不是原来的美的了",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
