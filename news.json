@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:52:12+08:00",
+  "updated_at": "2026-12-21T09:38:54+08:00",
   "science": [
     {
       "title": "今日热点速览 · 聚合力 稳预期 谋共赢",
@@ -8,14 +8,14 @@
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 濒死病猪事件60人被采取刑事强制措施",
-      "summary": "「濒死病猪事件60人被采取刑事强制措施」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · “80后死亡人数”刷屏 背后谁是推手",
+      "summary": "「“80后死亡人数”刷屏 背后谁是推手」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 冷到超级加“被”！0℃线直抵南岭",
-      "summary": "「冷到超级加“被”！0℃线直抵南岭」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 上海清退几万辆网约车？官方回应",
+      "summary": "「上海清退几万辆网约车？官方回应」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
@@ -29,49 +29,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
-        "url": "https://www.ithome.com/1/044/841.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》，<strong>限免截至 12 月 22 日 0:00</strong>。</p><p data-v",
+        "title": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计",
+        "url": "https://www.ithome.com/1/044/882.htm",
+        "summary": "<p data-vmark=\"db72\">IT之家 12 月 21 日消息，山灵音响发文，宣布旗下 M10 参考级无损音乐播放器将于本月内正式上市。</p><p style=\"text-align: center;\" data-vmark=",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
-        "url": "https://www.ithome.com/1/044/840.htm",
-        "summary": "<p data-vmark=\"330b\">IT之家 12 月 20 日消息，由 Alliance Arts 与 WHO YOU 共同开发的独立游戏《酒鬼女神的酒诡》全球累计销量已突破 300 万份。</p><p style=\"text-al",
+        "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
+        "url": "https://www.ithome.com/1/044/881.htm",
+        "summary": "<p data-vmark=\"8af7\">IT之家 12 月 21 日消息，OpenAI 当地时间上周日表示，在旗下 AI 智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一项涉及内部 AI 模型 EIM1 的实验。<",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "台电推出 N35 迷你主机，锐龙 5 3501U 处理器",
-        "url": "https://www.ithome.com/1/044/839.htm",
-        "summary": "<p data-vmark=\"85e9\">IT之家 12 月 20 日消息，台电（Teclast）现已在海外市场推出 N35 迷你主机，该产品定位入门级，搭载 AMD 四核处理器，提供两个 M.2 插槽。</p><p style=\"text",
+        "title": "OPPO A7 Ultra 外观公布：12000mAh 级大电池，新机 12 月 24 日发布",
+        "url": "https://www.ithome.com/1/044/880.htm",
+        "summary": "<p data-vmark=\"72cd\">IT之家 12 月 21 日消息，OPPO 官方今日公开了新机 A7 Ultra 的外观。根据规划，<strong>新机将于 12 月 24 日发布</strong>。</p><p style=\"t",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW",
-        "url": "https://www.ithome.com/1/044/838.htm",
-        "summary": "<p data-vmark=\"85b8\">IT之家 12 月 20 日消息，工信部 12 月 16 日公布减免车辆购置税的新能源汽车车型目录（第三十八批），其中出现了新款小米 SU7 Ultra 的身影。</p><p data-vmark=",
+        "title": "功耗 320W：微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡",
+        "url": "https://www.ithome.com/1/044/879.htm",
+        "summary": "<p data-vmark=\"bca7\">IT之家 12 月 21 日消息，微星 (MSI) 近期推出了 GeForce RTX 3070 Ti VENTUS 3X Plus 8G 显卡，提供标准和超频 (OC) 变体。从当前的时间来看，<",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售",
-        "url": "https://www.ithome.com/1/044/837.htm",
-        "summary": "<p data-vmark=\"9afd\">IT之家 12 月 20 日消息，Firesprite 工作室本周（12 月 17 日）宣布，惊悚游戏《直到黎明 2》已经开发完成，<strong>进入压盘阶段</strong>。</p><p da",
+        "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机预售：43 小时续航、主打“空气感佩戴”，349 元",
+        "url": "https://www.ithome.com/1/044/878.htm",
+        "summary": "<p data-vmark=\"56fd\">IT之家 12 月 21 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东开启预售，该耳机主打“空气感佩戴”，提供 43 小时续航，首发价 349 元。</p><dir><",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
-        "url": "https://www.ithome.com/1/044/836.htm",
-        "summary": "<p data-vmark=\"f47e\">IT之家 12 月 20 日消息，<strong>英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑”</strong>，并配上公司 CEO 黄仁勋此前的受访视频",
+        "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+        "url": "https://www.ithome.com/1/044/876.htm",
+        "summary": "<p data-vmark=\"fd8f\">IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。</p><p sty",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +80,14 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+        "url": "https://sspai.com/post/121121",
+        "summary": "<p>Anthropic 宣布扩大 Claude 安全限制</p><p>尊界制动踏板支架断裂事件通报调查结果，厂商启动召回</p><p>OpenAI 融资受阻</p><p>谷歌限制未登录用户查看前三页搜索结果</p><p>1Password",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
         "url": "https://sspai.com/post/121048",
@@ -119,36 +127,17 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-        "url": "https://sspai.com/post/119798",
-        "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。<a href=&#34;https://sspai.com/post/119798&#34; target=",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
   "legal_briefing": {
     "items": [
       {
-        "title": "被裁员，经济补偿 N / N+1 / 2N 怎么算？",
-        "summary": "经济补偿按工作年限算：每满一年一个月工资（N）；无过失性辞退未提前 30 天通知加一个月（N+1）；违法解除按二倍（2N）。",
+        "title": "「最爱发钱老板回应辞退嫌母丑员工」涉及哪些法律点？",
+        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
         "source": "普法",
-        "heat": "高"
-      },
-      {
-        "title": "买到问题商品，消费者维权的 3 条路",
-        "summary": "先与商家协商；协商不成可向 12315 投诉；数额较大可起诉。网购 7 天无理由退货是法定权利。",
-        "source": "普法",
-        "heat": "高"
-      },
-      {
-        "title": "加班费三档标准：1.5 / 2 / 3 倍",
-        "summary": "工作日延时 150%、休息日不补休 200%、法定节假日 300%。保留加班记录是维权关键证据。",
-        "source": "普法",
-        "heat": "高"
+        "heat": "高",
+        "url": "https://www.toutiao.com/trending/7721372531806208063/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721372531806208063%22%2C%22hot_board_impr_id%22%3A%2220261221093852CAA2C0903F50281AF634%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%80%E7%88%B1%E5%8F%91%E9%92%B1%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E8%BE%9E%E9%80%80%E5%AB%8C%E6%AF%8D%E4%B8%91%E5%91%98%E5%B7%A5%22%7D&rank=&style_id=40132&topic_id=7721372531806208063"
       }
     ]
   },
@@ -160,16 +149,16 @@
       "url": "https://m.baidu.com/s?word=%E8%81%9A%E5%90%88%E5%8A%9B+%E7%A8%B3%E9%A2%84%E6%9C%9F+%E8%B0%8B%E5%85%B1%E8%B5%A2&sa=fyb_news"
     },
     {
-      "title": "濒死病猪事件60人被采取刑事强制措施",
+      "title": "“80后死亡人数”刷屏 背后谁是推手",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B660%E4%BA%BA%E8%A2%AB%E9%87%87%E5%8F%96%E5%88%91%E4%BA%8B%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news"
     },
     {
-      "title": "冷到超级加“被”！0℃线直抵南岭",
+      "title": "上海清退几万辆网约车？官方回应",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%86%B7%E5%88%B0%E8%B6%85%E7%BA%A7%E5%8A%A0%E2%80%9C%E8%A2%AB%E2%80%9D%EF%BC%810%E2%84%83%E7%BA%BF%E7%9B%B4%E6%8A%B5%E5%8D%97%E5%B2%AD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6%EF%BC%9F%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94&sa=fyb_news"
     },
     {
       "title": "如何理解“两个更好统筹”",
@@ -178,46 +167,46 @@
       "url": "https://m.baidu.com/s?word=%E5%A6%82%E4%BD%95%E7%90%86%E8%A7%A3%E2%80%9C%E4%B8%A4%E4%B8%AA%E6%9B%B4%E5%A5%BD%E7%BB%9F%E7%AD%B9%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "87版红楼梦晴雯饰演者安雯去世",
+      "title": "中国不打第一枪也绝不让日本打第二枪",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E6%89%93%E7%AC%AC%E4%B8%80%E6%9E%AA%E4%B9%9F%E7%BB%9D%E4%B8%8D%E8%AE%A9%E6%97%A5%E6%9C%AC%E6%89%93%E7%AC%AC%E4%BA%8C%E6%9E%AA&sa=fyb_news"
     },
     {
-      "title": "林允上台领奖摔倒",
+      "title": "上海出租车司机称流水翻倍",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9E%97%E5%85%81%E4%B8%8A%E5%8F%B0%E9%A2%86%E5%A5%96%E6%91%94%E5%80%92&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E6%B5%81%E6%B0%B4%E7%BF%BB%E5%80%8D&sa=fyb_news"
     },
     {
-      "title": "梅拉尼娅发G20合影高市早苗只露头发",
+      "title": "“大睡理论”火到国外",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%A2%85%E6%8B%89%E5%B0%BC%E5%A8%85%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E2%80%9D%E7%81%AB%E5%88%B0%E5%9B%BD%E5%A4%96&sa=fyb_news"
     },
     {
-      "title": "爸爸回应网红自闭症儿子被指早好了",
+      "title": "商场里的新能源车快只剩华为和小米了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%88%B8%E7%88%B8%E5%9B%9E%E5%BA%94%E7%BD%91%E7%BA%A2%E8%87%AA%E9%97%AD%E7%97%87%E5%84%BF%E5%AD%90%E8%A2%AB%E6%8C%87%E6%97%A9%E5%A5%BD%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%95%86%E5%9C%BA%E9%87%8C%E7%9A%84%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E5%BF%AB%E5%8F%AA%E5%89%A9%E5%8D%8E%E4%B8%BA%E5%92%8C%E5%B0%8F%E7%B1%B3%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "李楠称几万美金可以重写鸿蒙后改口",
+      "title": "上海出租车新规",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9D%8E%E6%A5%A0%E7%A7%B0%E5%87%A0%E4%B8%87%E7%BE%8E%E9%87%91%E5%8F%AF%E4%BB%A5%E9%87%8D%E5%86%99%E9%B8%BF%E8%92%99%E5%90%8E%E6%94%B9%E5%8F%A3&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E6%96%B0%E8%A7%84&sa=fyb_news"
     },
     {
-      "title": "樊振东年度收官战3比0横扫贝尔佐萨",
+      "title": "直接或推动返还群众财物3132.1亿元",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%A8%8A%E6%8C%AF%E4%B8%9C%E5%B9%B4%E5%BA%A6%E6%94%B6%E5%AE%98%E6%88%983%E6%AF%940%E6%A8%AA%E6%89%AB%E8%B4%9D%E5%B0%94%E4%BD%90%E8%90%A8&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%9B%B4%E6%8E%A5%E6%88%96%E6%8E%A8%E5%8A%A8%E8%BF%94%E8%BF%98%E7%BE%A4%E4%BC%97%E8%B4%A2%E7%89%A93132.1%E4%BA%BF%E5%85%83&sa=fyb_news"
     },
     {
-      "title": "海关查获爆炸式铆钉100万个",
+      "title": "沈腾黄景瑜知道自己闯祸了吗",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B5%B7%E5%85%B3%E6%9F%A5%E8%8E%B7%E7%88%86%E7%82%B8%E5%BC%8F%E9%93%86%E9%92%89100%E4%B8%87%E4%B8%AA&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E9%97%AF%E7%A5%B8%E4%BA%86%E5%90%97&sa=fyb_news"
     },
     {
       "title": "浴帽式保鲜膜增塑剂超标不能用？不实",
@@ -226,22 +215,22 @@
       "url": "https://m.baidu.com/s?word=%E6%B5%B4%E5%B8%BD%E5%BC%8F%E4%BF%9D%E9%B2%9C%E8%86%9C%E5%A2%9E%E5%A1%91%E5%89%82%E8%B6%85%E6%A0%87%E4%B8%8D%E8%83%BD%E7%94%A8%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news"
     },
     {
-      "title": "“大睡理论”火到国外",
+      "title": "最爱发钱老板回应辞退嫌母丑员工",
       "platform": "百度热搜/头条",
-      "hot": "14004250",
-      "url": "https://www.toutiao.com/trending/7721378162600316443/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721378162600316443%22%2C%22hot_board_impr_id%22%3A%2220261221015207ED883B3742D082E114B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E2%80%9D%E7%81%AB%E5%88%B0%E5%9B%BD%E5%A4%96%22%7D&rank=&style_id=40132&topic_id=7721378162600316443"
-    },
-    {
-      "title": "60人涉宰销病猪被采取强制措施",
-      "platform": "百度热搜/头条",
-      "hot": "12671569",
-      "url": "https://www.toutiao.com/trending/7721304624396766730/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721304624396766730%22%2C%22hot_board_impr_id%22%3A%2220261221015207ED883B3742D082E114B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2260%E4%BA%BA%E6%B6%89%E5%AE%B0%E9%94%80%E7%97%85%E7%8C%AA%E8%A2%AB%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD%22%7D&rank=&style_id=40132&topic_id=7721304624396766730"
+      "hot": "16079157",
+      "url": "https://www.toutiao.com/trending/7721372531806208063/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721372531806208063%22%2C%22hot_board_impr_id%22%3A%2220261221093852CAA2C0903F50281AF634%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%80%E7%88%B1%E5%8F%91%E9%92%B1%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E8%BE%9E%E9%80%80%E5%AB%8C%E6%AF%8D%E4%B8%91%E5%91%98%E5%B7%A5%22%7D&rank=&style_id=40132&topic_id=7721372531806208063"
     },
     {
       "title": "外媒关注中国持续筑牢“三农”发展基础",
       "platform": "百度热搜/头条",
-      "hot": "11465710",
-      "url": "https://www.toutiao.com/trending/7721357793022459946/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721357793022459946%22%2C%22hot_board_impr_id%22%3A%2220261221015207ED883B3742D082E114B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%96%E5%AA%92%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E2%80%9C%E4%B8%89%E5%86%9C%E2%80%9D%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80%22%7D&rank=&style_id=40132&topic_id=7721357793022459946"
+      "hot": "14549023",
+      "url": "https://www.toutiao.com/trending/7721357793022459946/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721357793022459946%22%2C%22hot_board_impr_id%22%3A%2220261221093852CAA2C0903F50281AF634%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%96%E5%AA%92%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E2%80%9C%E4%B8%89%E5%86%9C%E2%80%9D%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80%22%7D&rank=&style_id=40132&topic_id=7721357793022459946"
+    },
+    {
+      "title": "87版红楼梦晴雯饰演者安雯去世",
+      "platform": "百度热搜/头条",
+      "hot": "13164500",
+      "url": "https://www.toutiao.com/trending/7721244859432091689/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721244859432091689%22%2C%22hot_board_impr_id%22%3A%2220261221093852CAA2C0903F50281AF634%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2287%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7721244859432091689"
     }
   ],
   "suggested_topics": [
@@ -250,11 +239,11 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "濒死病猪事件60人被采取刑事强制措施",
+      "title": "“80后死亡人数”刷屏 背后谁是推手",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "冷到超级加“被”！0℃线直抵南岭",
+      "title": "上海清退几万辆网约车？官方回应",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
@@ -262,7 +251,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "87版红楼梦晴雯饰演者安雯去世",
+      "title": "中国不打第一枪也绝不让日本打第二枪",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
