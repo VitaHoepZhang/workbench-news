@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-22T05:45:53+08:00",
+  "updated_at": "2026-12-22T11:35:59+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3624.26,
-      "change": 4.52,
-      "pct": 0.12
+      "value": 3607.21,
+      "change": -17.05,
+      "pct": -0.47
     },
     {
       "name": "深证成指",
-      "value": 10833.03,
-      "change": 110.48,
-      "pct": 1.03
+      "value": 10702.73,
+      "change": -130.3,
+      "pct": -1.2
     },
     {
       "name": "创业板指",
-      "value": 2365.32,
-      "change": 26.93,
-      "pct": 1.15
+      "value": 2320.79,
+      "change": -44.53,
+      "pct": -1.88
     }
   ],
   "sectors": [
     {
-      "name": "横向通用软件",
-      "change": 10.06
+      "name": "零食",
+      "change": 4.61
     },
     {
-      "name": "软件开发",
-      "change": 6.87
+      "name": "房产租赁经纪",
+      "change": 3.65
     },
     {
-      "name": "视频媒体",
-      "change": 6.68
+      "name": "其他饰品",
+      "change": 2.79
     },
     {
-      "name": "影视动漫制作",
-      "change": 6.21
+      "name": "休闲食品",
+      "change": 2.75
     },
     {
-      "name": "医疗研发外包",
-      "change": 6.11
+      "name": "钼",
+      "change": 2.4
     },
     {
-      "name": "诊断服务",
-      "change": 5.82
+      "name": "镍",
+      "change": 1.69
     },
     {
-      "name": "图片媒体",
-      "change": 5.81
+      "name": "烘焙食品",
+      "change": 1.23
     },
     {
-      "name": "门户网站",
-      "change": 5.8
+      "name": "钾肥",
+      "change": 1.2
     }
   ],
   "macro": [],
