@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22T20:21:25+08:00",
+  "updated_at": "2026-12-23T03:58:20+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 中共中央政治局常务委员会召开会议",
-      "summary": "「中共中央政治局常务委员会召开会议」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 看中国元首外交的格局与担当",
+      "summary": "「看中国元首外交的格局与担当」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 湖南烟花厂38死爆炸事故调查报告",
-      "summary": "「湖南烟花厂38死爆炸事故调查报告」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 河南正集体“胖东来化”",
+      "summary": "「河南正集体“胖东来化”」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 中央定调2027年楼市",
-      "summary": "「中央定调2027年楼市」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 2027年养老金上调信号明确",
+      "summary": "「2027年养老金上调信号明确」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
@@ -29,49 +29,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "首发 799 元 → 国补后 569 元：绿联 300W 屏显桌面充电器发售官方直降",
-        "url": "https://www.ithome.com/1/045/924.htm",
-        "summary": "<p data-vmark=\"1ba1\">绿联 300W 桌面充电站屏显充电器 8 月 20 日发售，支持 App 智能控制 + OTA 持续升级，售价 799 元。</p><p data-vmark=\"e21f\">今日国补后实付 569 ",
+        "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+        "url": "https://www.ithome.com/1/045/998.htm",
+        "summary": "<p data-vmark=\"0000\">IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库，<strong>限时 24 小时</stron",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "小米 REDMI 电视 A Pro 43 2027 发售：43 英寸 4K 165Hz，1499 元",
-        "url": "https://www.ithome.com/1/045/923.htm",
-        "summary": "<p data-vmark=\"8705\">IT之家 12 月 22 日消息，小米旗下 REDMI 电视 A Pro 43 2027 现已在京东发售，首发价 1499 元。</p><dir><a contenteditable=\"false\"",
+        "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
+        "url": "https://www.ithome.com/1/045/997.htm",
+        "summary": "<p data-vmark=\"c4b4\">IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账号实际使用地区与付",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "2027 款长安 CS75 PLUS 蓝鲸超擎混动车型 12 月 29 日上市，外观基本不变",
-        "url": "https://www.ithome.com/1/045/922.htm",
-        "summary": "<p data-vmark=\"0024\">IT之家 12 月 22 日消息，长安汽车确认，2027 款长安 CS75 PLUS 蓝鲸超擎混动车型将于 12 月 29 日正式上市。</p><p data-vmark=\"2178\">新车已于 2",
+        "title": "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见",
+        "url": "https://www.ithome.com/1/045/996.htm",
+        "summary": "<p data-vmark=\"3d05\">IT之家 12 月 22 日消息，博主 @数码闲聊站 今日发文透露，某厂搭载 2nm 骁龙处理器的阔折叠工程机的电池是 7K 开头，<strong>主打超平整无感折痕</strong>，春节后见。<",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "半导体封装基板制造商 IBIDEN：近十年产能已基本售罄",
-        "url": "https://www.ithome.com/1/045/921.htm",
-        "summary": "<p data-vmark=\"1521\">IT之家 12 月 22 日消息，日本半导体封装基板制造商 IBIDEN（揖斐电）首席执行官川岛浩二在接受彭博社采访时表示，<strong>该企业直到 2035 年的产能已基本售罄</strong>",
+        "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+        "url": "https://www.ithome.com/1/045/995.htm",
+        "summary": "<p data-vmark=\"c0ca\">IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。</p><p data-vmark=\"957f\">这是无锡首个",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "国补后到手价 1274.15 元起：小米 REDMI Note 18 标准版发布，8888mAh 大电池、7 英寸大屏",
-        "url": "https://www.ithome.com/1/045/920.htm",
-        "summary": "<p data-vmark=\"d1ba\">IT之家 12 月 22 日消息，小米 REDMI Note 18 标准版手机今日发布。该产品配备 8888mAh 金沙江电池、7 英寸 AMOLED 大屏，采用第四代骁龙 4 移动平台，<stro",
+        "title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
+        "url": "https://www.ithome.com/1/045/994.htm",
+        "summary": "<p data-vmark=\"3b71\">IT之家 12 月 22 日消息，华为官方今日发布多款 MateBook 鸿蒙电脑的版本升级说明，宣布 MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止",
-        "url": "https://www.ithome.com/1/045/919.htm",
-        "summary": "<p data-vmark=\"e375\">IT之家 12 月 22 日消息，华为星芒品牌总经理刘赫发文称，为了方便大家在年底出行旅游，华为特意为星芒用户准备了一份回馈礼。</p><p data-vmark=\"ebdd\">2027 年 2 月",
+        "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
+        "url": "https://www.ithome.com/1/045/993.htm",
+        "summary": "<p data-vmark=\"df69\">IT之家 12 月 22 日消息，英伟达 CEO 黄仁勋近日接受《No PriorsPod》播客专访，这是他复任英伟达 CEO 后首次接受专访。</p><p style=\"text-align: c",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -154,22 +154,22 @@
   },
   "hot_topics": [
     {
-      "title": "中共中央政治局常务委员会召开会议",
+      "title": "看中国元首外交的格局与担当",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%8F%AC%E5%BC%80%E4%BC%9A%E8%AE%AE&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%9C%8B%E4%B8%AD%E5%9B%BD%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4%E7%9A%84%E6%A0%BC%E5%B1%80%E4%B8%8E%E6%8B%85%E5%BD%93&sa=fyb_news"
     },
     {
-      "title": "湖南烟花厂38死爆炸事故调查报告",
+      "title": "河南正集体“胖东来化”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E7%83%9F%E8%8A%B1%E5%8E%8238%E6%AD%BB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E6%AD%A3%E9%9B%86%E4%BD%93%E2%80%9C%E8%83%96%E4%B8%9C%E6%9D%A5%E5%8C%96%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "中央定调2027年楼市",
+      "title": "2027年养老金上调信号明确",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E6%A5%BC%E5%B8%82&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE&sa=fyb_news"
     },
     {
       "title": "鼓励民营企业参与国家重大项目建设",
@@ -178,46 +178,46 @@
       "url": "https://m.baidu.com/s?word=%E9%BC%93%E5%8A%B1%E6%B0%91%E8%90%A5%E4%BC%81%E4%B8%9A%E5%8F%82%E4%B8%8E%E5%9B%BD%E5%AE%B6%E9%87%8D%E5%A4%A7%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%BE&sa=fyb_news"
     },
     {
+      "title": "孟晚舟夫妇现身刘德华演唱会",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E5%AD%9F%E6%99%9A%E8%88%9F%E5%A4%AB%E5%A6%87%E7%8E%B0%E8%BA%AB%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A&sa=fyb_news"
+    },
+    {
+      "title": "梁咏琪拒绝刘德华拥抱 用牵手代替",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1+%E7%94%A8%E7%89%B5%E6%89%8B%E4%BB%A3%E6%9B%BF&sa=fyb_news"
+    },
+    {
+      "title": "东北万能胶水 H₂O原浆",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E4%B8%87%E8%83%BD%E8%83%B6%E6%B0%B4+H%E2%82%82O%E5%8E%9F%E6%B5%86&sa=fyb_news"
+    },
+    {
       "title": "存12万元被点钞机震落1700元",
       "platform": "百度热搜/头条",
       "hot": "热",
       "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
     },
     {
-      "title": "“捞到什么馅算什么馅的吧”",
+      "title": "字节23.32亿上海拿地",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%8D%9E%E5%88%B0%E4%BB%80%E4%B9%88%E9%A6%85%E7%AE%97%E4%BB%80%E4%B9%88%E9%A6%85%E7%9A%84%E5%90%A7%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%AD%97%E8%8A%8223.32%E4%BA%BF%E4%B8%8A%E6%B5%B7%E6%8B%BF%E5%9C%B0&sa=fyb_news"
     },
     {
-      "title": "上等兵手游平台暴露军人身份被降衔",
+      "title": "影视剧换掉一位女主角有多贵",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%8A%E7%AD%89%E5%85%B5%E6%89%8B%E6%B8%B8%E5%B9%B3%E5%8F%B0%E6%9A%B4%E9%9C%B2%E5%86%9B%E4%BA%BA%E8%BA%AB%E4%BB%BD%E8%A2%AB%E9%99%8D%E8%A1%94&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%BD%B1%E8%A7%86%E5%89%A7%E6%8D%A2%E6%8E%89%E4%B8%80%E4%BD%8D%E5%A5%B3%E4%B8%BB%E8%A7%92%E6%9C%89%E5%A4%9A%E8%B4%B5&sa=fyb_news"
     },
     {
-      "title": "烟花厂爆炸37人被立案73人被问责",
+      "title": "刘强东“拯救”俞浩背后都是生意",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B837%E4%BA%BA%E8%A2%AB%E7%AB%8B%E6%A1%8873%E4%BA%BA%E8%A2%AB%E9%97%AE%E8%B4%A3&sa=fyb_news"
-    },
-    {
-      "title": "男子称结婚17年 分居长达14年",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E7%A7%B0%E7%BB%93%E5%A9%9A17%E5%B9%B4+%E5%88%86%E5%B1%85%E9%95%BF%E8%BE%BE14%E5%B9%B4&sa=fyb_news"
-    },
-    {
-      "title": "结婚前2天收到去世6年爷爷的红包",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%BB%93%E5%A9%9A%E5%89%8D2%E5%A4%A9%E6%94%B6%E5%88%B0%E5%8E%BB%E4%B8%966%E5%B9%B4%E7%88%B7%E7%88%B7%E7%9A%84%E7%BA%A2%E5%8C%85&sa=fyb_news"
-    },
-    {
-      "title": "广式腊肠中检出禁用兽药“氯霉素”",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%B9%BF%E5%BC%8F%E8%85%8A%E8%82%A0%E4%B8%AD%E6%A3%80%E5%87%BA%E7%A6%81%E7%94%A8%E5%85%BD%E8%8D%AF%E2%80%9C%E6%B0%AF%E9%9C%89%E7%B4%A0%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%88%98%E5%BC%BA%E4%B8%9C%E2%80%9C%E6%8B%AF%E6%95%91%E2%80%9D%E4%BF%9E%E6%B5%A9%E8%83%8C%E5%90%8E%E9%83%BD%E6%98%AF%E7%94%9F%E6%84%8F&sa=fyb_news"
     },
     {
       "title": "“霍尔果斯数万车辆滞留”不实",
@@ -228,33 +228,33 @@
     {
       "title": "浏阳烟花厂爆炸 73名公职人员被问责",
       "platform": "百度热搜/头条",
-      "hot": "16949039",
-      "url": "https://www.toutiao.com/trending/7722064289913114122/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722064289913114122%22%2C%22hot_board_impr_id%22%3A%222026122220212385C2D8DE3869652BEA7B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8+73%E5%90%8D%E5%85%AC%E8%81%8C%E4%BA%BA%E5%91%98%E8%A2%AB%E9%97%AE%E8%B4%A3%22%7D&rank=&style_id=40132&topic_id=7722064289913114122"
+      "hot": "18634787",
+      "url": "https://www.toutiao.com/trending/7722064289913114122/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722064289913114122%22%2C%22hot_board_impr_id%22%3A%22202612230358182E4332AF083C4D051507%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8+73%E5%90%8D%E5%85%AC%E8%81%8C%E4%BA%BA%E5%91%98%E8%A2%AB%E9%97%AE%E8%B4%A3%22%7D&rank=&style_id=40132&topic_id=7722064289913114122"
     },
     {
-      "title": "谁能吃到最大的“追觅红利”",
+      "title": "知情人：京东注资追觅约20亿",
       "platform": "百度热搜/头条",
-      "hot": "15336125",
-      "url": "https://www.toutiao.com/trending/7722085050270879251/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722085050270879251%22%2C%22hot_board_impr_id%22%3A%222026122220212385C2D8DE3869652BEA7B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B0%81%E8%83%BD%E5%90%83%E5%88%B0%E6%9C%80%E5%A4%A7%E7%9A%84%E2%80%9C%E8%BF%BD%E8%A7%85%E7%BA%A2%E5%88%A9%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7722085050270879251"
+      "hot": "16861452",
+      "url": "https://www.toutiao.com/trending/7722096940095114794/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722096940095114794%22%2C%22hot_board_impr_id%22%3A%22202612230358182E4332AF083C4D051507%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%9F%A5%E6%83%85%E4%BA%BA%EF%BC%9A%E4%BA%AC%E4%B8%9C%E6%B3%A8%E8%B5%84%E8%BF%BD%E8%A7%85%E7%BA%A620%E4%BA%BF%22%7D&rank=&style_id=40132&topic_id=7722096940095114794"
     },
     {
       "title": "今年我国交通固定资产投资保持高位",
       "platform": "百度热搜/头条",
-      "hot": "13876700",
+      "hot": "15256873",
       "url": "https://www.toutiao.com/article/7722004763117666843"
     }
   ],
   "suggested_topics": [
     {
-      "title": "中共中央政治局常务委员会召开会议",
+      "title": "看中国元首外交的格局与担当",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "湖南烟花厂38死爆炸事故调查报告",
+      "title": "河南正集体“胖东来化”",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "中央定调2027年楼市",
+      "title": "2027年养老金上调信号明确",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
@@ -262,7 +262,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "存12万元被点钞机震落1700元",
+      "title": "孟晚舟夫妇现身刘德华演唱会",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
