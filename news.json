@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:58:20+08:00",
+  "updated_at": "2026-12-23T10:58:39+08:00",
   "science": [
     {
       "title": "今日热点速览 · 看中国元首外交的格局与担当",
@@ -8,20 +8,20 @@
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 河南正集体“胖东来化”",
-      "summary": "「河南正集体“胖东来化”」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 马拉多纳死亡案宣判：6名医护人员获刑",
+      "summary": "「马拉多纳死亡案宣判：6名医护人员获刑」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 2027年养老金上调信号明确",
-      "summary": "「2027年养老金上调信号明确」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 交警怒吼“快走开” 10秒后车祸发生",
+      "summary": "「交警怒吼“快走开” 10秒后车祸发生」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 鼓励民营企业参与国家重大项目建设",
-      "summary": "「鼓励民营企业参与国家重大项目建设」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 这组数据太提气",
+      "summary": "「这组数据太提气」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     }
@@ -29,49 +29,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
-        "url": "https://www.ithome.com/1/045/998.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库，<strong>限时 24 小时</stron",
+        "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
+        "url": "https://www.ithome.com/1/046/088.htm",
+        "summary": "<p data-vmark=\"7f5c\">IT之家 12 月 23 日消息，佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来<strong>其首款 AI SSD 产品 M350A</stro",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
-        "url": "https://www.ithome.com/1/045/997.htm",
-        "summary": "<p data-vmark=\"c4b4\">IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账号实际使用地区与付",
+        "title": "微博 CEO 公开吐槽：Claude 这家公司真是太坏了",
+        "url": "https://www.ithome.com/1/046/087.htm",
+        "summary": "<p data-vmark=\"9d67\">IT之家 12 月 23 日消息，新浪微博 CEO 王高飞（@来去之间）昨日（12 月 22 日）发布微博，<strong>公开吐槽 Claude 背后公司 Anthropic“太坏了”，并质疑其针",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见",
-        "url": "https://www.ithome.com/1/045/996.htm",
-        "summary": "<p data-vmark=\"3d05\">IT之家 12 月 22 日消息，博主 @数码闲聊站 今日发文透露，某厂搭载 2nm 骁龙处理器的阔折叠工程机的电池是 7K 开头，<strong>主打超平整无感折痕</strong>，春节后见。<",
+        "title": "我国最长海底公路隧道：青岛胶州湾第二海底隧道服务隧道顺利贯通",
+        "url": "https://www.ithome.com/1/046/085.htm",
+        "summary": "<p data-vmark=\"f92e\">IT之家 12 月 23 日消息，据央视新闻报道，我国最长海底公路隧道 —— 山东青岛胶州湾第二海底隧道服务隧道今天（23 日）完成最后一段爆破任务，实现贯通，为主线隧道全面贯通奠定基础。</p><",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
-        "url": "https://www.ithome.com/1/045/995.htm",
-        "summary": "<p data-vmark=\"c0ca\">IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。</p><p data-vmark=\"957f\">这是无锡首个",
+        "title": "微软 XBOX 大规模宕机超 6 小时，玩家连《GTA 6》单人游戏都玩不了",
+        "url": "https://www.ithome.com/1/046/084.htm",
+        "summary": "<p data-vmark=\"85dc\">IT之家 12 月 23 日消息，微软旗下 XBOX 网络服务当地时间周二出现大规模故障，导致大量玩家无法登录账户，就连《GTA 6》等热门游戏的单人模式也受到影响。</p><p data-vmar",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
-        "url": "https://www.ithome.com/1/045/994.htm",
-        "summary": "<p data-vmark=\"3b71\">IT之家 12 月 22 日消息，华为官方今日发布多款 MateBook 鸿蒙电脑的版本升级说明，宣布 MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版",
+        "title": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
+        "url": "https://www.ithome.com/1/046/083.htm",
+        "summary": "<p data-vmark=\"9238\">IT之家 12 月 23 日消息，科技媒体 SamMobile 昨日（12 月 22 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版，发现三星酝酿升级 Galaxy AI 技能，强化",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
-        "url": "https://www.ithome.com/1/045/993.htm",
-        "summary": "<p data-vmark=\"df69\">IT之家 12 月 22 日消息，英伟达 CEO 黄仁勋近日接受《No PriorsPod》播客专访，这是他复任英伟达 CEO 后首次接受专访。</p><p style=\"text-align: c",
+        "title": "涉嫌存在 AI 作弊，美国一数学竞赛宣布重赛",
+        "url": "https://www.ithome.com/1/046/082.htm",
+        "summary": "<p data-vmark=\"7d47\">IT之家 12 月 23 日消息，据央视新闻今日报道，美国教育界近日出现多例借助人工智能在竞赛和考试中作弊的案例。据美国方面 22 日消息，<strong>美国一项著名的高中生数学竞赛因选手涉嫌存在",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -80,6 +80,14 @@
   },
   "mzu_briefing": {
     "items": [
+      {
+        "title": "派早报：《塞尔达传说》真人电影预告公布等",
+        "url": "https://sspai.com/post/121293",
+        "summary": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。<a href=&#34;https://sspai.com/post/121293&#34; target=&#34;_blank&#3",
+        "source": "少数派",
+        "category": "科技",
+        "heat": "高"
+      },
       {
         "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
         "url": "https://sspai.com/post/121233",
@@ -119,14 +127,6 @@
         "source": "少数派",
         "category": "科技",
         "heat": "高"
-      },
-      {
-        "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-        "url": "https://sspai.com/post/120733",
-        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;htt",
-        "source": "少数派",
-        "category": "科技",
-        "heat": "高"
       }
     ]
   },
@@ -160,64 +160,64 @@
       "url": "https://m.baidu.com/s?word=%E7%9C%8B%E4%B8%AD%E5%9B%BD%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4%E7%9A%84%E6%A0%BC%E5%B1%80%E4%B8%8E%E6%8B%85%E5%BD%93&sa=fyb_news"
     },
     {
-      "title": "河南正集体“胖东来化”",
+      "title": "马拉多纳死亡案宣判：6名医护人员获刑",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E6%AD%A3%E9%9B%86%E4%BD%93%E2%80%9C%E8%83%96%E4%B8%9C%E6%9D%A5%E5%8C%96%E2%80%9D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%8B%89%E5%A4%9A%E7%BA%B3%E6%AD%BB%E4%BA%A1%E6%A1%88%E5%AE%A3%E5%88%A4%EF%BC%9A6%E5%90%8D%E5%8C%BB%E6%8A%A4%E4%BA%BA%E5%91%98%E8%8E%B7%E5%88%91&sa=fyb_news"
     },
     {
-      "title": "2027年养老金上调信号明确",
+      "title": "交警怒吼“快走开” 10秒后车祸发生",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E4%BA%A4%E8%AD%A6%E6%80%92%E5%90%BC%E2%80%9C%E5%BF%AB%E8%B5%B0%E5%BC%80%E2%80%9D+10%E7%A7%92%E5%90%8E%E8%BD%A6%E7%A5%B8%E5%8F%91%E7%94%9F&sa=fyb_news"
     },
     {
-      "title": "鼓励民营企业参与国家重大项目建设",
+      "title": "这组数据太提气",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%BC%93%E5%8A%B1%E6%B0%91%E8%90%A5%E4%BC%81%E4%B8%9A%E5%8F%82%E4%B8%8E%E5%9B%BD%E5%AE%B6%E9%87%8D%E5%A4%A7%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%BE&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%BF%99%E7%BB%84%E6%95%B0%E6%8D%AE%E5%A4%AA%E6%8F%90%E6%B0%94&sa=fyb_news"
     },
     {
-      "title": "孟晚舟夫妇现身刘德华演唱会",
+      "title": "外资集体出手上海“扫楼”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%AD%9F%E6%99%9A%E8%88%9F%E5%A4%AB%E5%A6%87%E7%8E%B0%E8%BA%AB%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%96%E8%B5%84%E9%9B%86%E4%BD%93%E5%87%BA%E6%89%8B%E4%B8%8A%E6%B5%B7%E2%80%9C%E6%89%AB%E6%A5%BC%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "梁咏琪拒绝刘德华拥抱 用牵手代替",
+      "title": "女子不缴暖气费靠蹭邻居暖气过冬",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1+%E7%94%A8%E7%89%B5%E6%89%8B%E4%BB%A3%E6%9B%BF&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E4%B8%8D%E7%BC%B4%E6%9A%96%E6%B0%94%E8%B4%B9%E9%9D%A0%E8%B9%AD%E9%82%BB%E5%B1%85%E6%9A%96%E6%B0%94%E8%BF%87%E5%86%AC&sa=fyb_news"
     },
     {
-      "title": "东北万能胶水 H₂O原浆",
+      "title": "女孩表演时滑板不见了 临场反应获赞",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E4%B8%87%E8%83%BD%E8%83%B6%E6%B0%B4+H%E2%82%82O%E5%8E%9F%E6%B5%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%A9%E8%A1%A8%E6%BC%94%E6%97%B6%E6%BB%91%E6%9D%BF%E4%B8%8D%E8%A7%81%E4%BA%86+%E4%B8%B4%E5%9C%BA%E5%8F%8D%E5%BA%94%E8%8E%B7%E8%B5%9E&sa=fyb_news"
     },
     {
-      "title": "存12万元被点钞机震落1700元",
+      "title": "好莱坞传奇克林特·伊斯特伍德去世",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%BD%E8%8E%B1%E5%9D%9E%E4%BC%A0%E5%A5%87%E5%85%8B%E6%9E%97%E7%89%B9%C2%B7%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E5%8E%BB%E4%B8%96&sa=fyb_news"
     },
     {
-      "title": "字节23.32亿上海拿地",
+      "title": "大雪封山 主家请4架无人机抬棺材",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%AD%97%E8%8A%8223.32%E4%BA%BF%E4%B8%8A%E6%B5%B7%E6%8B%BF%E5%9C%B0&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E9%9B%AA%E5%B0%81%E5%B1%B1+%E4%B8%BB%E5%AE%B6%E8%AF%B74%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA%E6%9D%90&sa=fyb_news"
     },
     {
-      "title": "影视剧换掉一位女主角有多贵",
+      "title": "巴西就9名中国公民遭迫害正式道歉",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%BD%B1%E8%A7%86%E5%89%A7%E6%8D%A2%E6%8E%89%E4%B8%80%E4%BD%8D%E5%A5%B3%E4%B8%BB%E8%A7%92%E6%9C%89%E5%A4%9A%E8%B4%B5&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%B7%B4%E8%A5%BF%E5%B0%B19%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E9%81%AD%E8%BF%AB%E5%AE%B3%E6%AD%A3%E5%BC%8F%E9%81%93%E6%AD%89&sa=fyb_news"
     },
     {
-      "title": "刘强东“拯救”俞浩背后都是生意",
+      "title": "有这4个表现可能是胃寒",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%88%98%E5%BC%BA%E4%B8%9C%E2%80%9C%E6%8B%AF%E6%95%91%E2%80%9D%E4%BF%9E%E6%B5%A9%E8%83%8C%E5%90%8E%E9%83%BD%E6%98%AF%E7%94%9F%E6%84%8F&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%9C%89%E8%BF%994%E4%B8%AA%E8%A1%A8%E7%8E%B0%E5%8F%AF%E8%83%BD%E6%98%AF%E8%83%83%E5%AF%92&sa=fyb_news"
     },
     {
       "title": "“霍尔果斯数万车辆滞留”不实",
@@ -226,22 +226,22 @@
       "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%9C%8D%E5%B0%94%E6%9E%9C%E6%96%AF%E6%95%B0%E4%B8%87%E8%BD%A6%E8%BE%86%E6%BB%9E%E7%95%99%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
     },
     {
-      "title": "浏阳烟花厂爆炸 73名公职人员被问责",
+      "title": "追觅部分产品在京东近半价清仓",
       "platform": "百度热搜/头条",
-      "hot": "18634787",
-      "url": "https://www.toutiao.com/trending/7722064289913114122/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722064289913114122%22%2C%22hot_board_impr_id%22%3A%22202612230358182E4332AF083C4D051507%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8+73%E5%90%8D%E5%85%AC%E8%81%8C%E4%BA%BA%E5%91%98%E8%A2%AB%E9%97%AE%E8%B4%A3%22%7D&rank=&style_id=40132&topic_id=7722064289913114122"
+      "hot": "13401593",
+      "url": "https://www.toutiao.com/trending/7722000828932079654/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722000828932079654%22%2C%22hot_board_impr_id%22%3A%2220261223105837D6581F5C9B1610BB02DD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%BD%E8%A7%85%E9%83%A8%E5%88%86%E4%BA%A7%E5%93%81%E5%9C%A8%E4%BA%AC%E4%B8%9C%E8%BF%91%E5%8D%8A%E4%BB%B7%E6%B8%85%E4%BB%93%22%7D&rank=&style_id=40132&topic_id=7722000828932079654"
     },
     {
-      "title": "知情人：京东注资追觅约20亿",
+      "title": "特朗普称打伊朗是一次完美攻击",
       "platform": "百度热搜/头条",
-      "hot": "16861452",
-      "url": "https://www.toutiao.com/trending/7722096940095114794/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722096940095114794%22%2C%22hot_board_impr_id%22%3A%22202612230358182E4332AF083C4D051507%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%9F%A5%E6%83%85%E4%BA%BA%EF%BC%9A%E4%BA%AC%E4%B8%9C%E6%B3%A8%E8%B5%84%E8%BF%BD%E8%A7%85%E7%BA%A620%E4%BA%BF%22%7D&rank=&style_id=40132&topic_id=7722096940095114794"
+      "hot": "12126262",
+      "url": "https://www.toutiao.com/trending/7722199618222604809/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722199618222604809%22%2C%22hot_board_impr_id%22%3A%2220261223105837D6581F5C9B1610BB02DD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%89%93%E4%BC%8A%E6%9C%97%E6%98%AF%E4%B8%80%E6%AC%A1%E5%AE%8C%E7%BE%8E%E6%94%BB%E5%87%BB%22%7D&rank=&style_id=40132&topic_id=7722199618222604809"
     },
     {
-      "title": "今年我国交通固定资产投资保持高位",
+      "title": "刘强东为何救俞浩于水火",
       "platform": "百度热搜/头条",
-      "hot": "15256873",
-      "url": "https://www.toutiao.com/article/7722004763117666843"
+      "hot": "9928144",
+      "url": "https://www.toutiao.com/trending/7722271169151402003/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722271169151402003%22%2C%22hot_board_impr_id%22%3A%2220261223105837D6581F5C9B1610BB02DD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%88%98%E5%BC%BA%E4%B8%9C%E4%B8%BA%E4%BD%95%E6%95%91%E4%BF%9E%E6%B5%A9%E4%BA%8E%E6%B0%B4%E7%81%AB%22%7D&rank=&style_id=40132&topic_id=7722271169151402003"
     }
   ],
   "suggested_topics": [
@@ -250,19 +250,19 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "河南正集体“胖东来化”",
+      "title": "马拉多纳死亡案宣判：6名医护人员获刑",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "2027年养老金上调信号明确",
+      "title": "交警怒吼“快走开” 10秒后车祸发生",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "鼓励民营企业参与国家重大项目建设",
+      "title": "这组数据太提气",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "孟晚舟夫妇现身刘德华演唱会",
+      "title": "外资集体出手上海“扫楼”",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]

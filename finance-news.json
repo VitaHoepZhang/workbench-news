@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-23T03:58:20+08:00",
+  "updated_at": "2026-12-23T10:58:39+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3603.06,
-      "change": -21.2,
-      "pct": -0.58
+      "value": 3600.68,
+      "change": -2.38,
+      "pct": -0.07
     },
     {
       "name": "深证成指",
-      "value": 10621.37,
-      "change": -211.66,
-      "pct": -1.95
+      "value": 10599.07,
+      "change": -22.3,
+      "pct": -0.21
     },
     {
       "name": "创业板指",
-      "value": 2284.84,
-      "change": -80.48,
-      "pct": -3.4
+      "value": 2276.18,
+      "change": -8.66,
+      "pct": -0.38
     }
   ],
   "sectors": [
     {
-      "name": "房产租赁经纪",
-      "change": 6.19
+      "name": "橡胶助剂",
+      "change": 5.7
     },
     {
-      "name": "零食",
-      "change": 4.19
+      "name": "水产养殖",
+      "change": 4.93
     },
     {
-      "name": "稀土",
-      "change": 2.77
-    },
-    {
-      "name": "休闲食品",
-      "change": 2.55
+      "name": "餐饮",
+      "change": 3.86
     },
     {
       "name": "钼",
-      "change": 2.22
+      "change": 3.33
     },
     {
-      "name": "综合电商",
-      "change": 1.77
+      "name": "渔业",
+      "change": 2.81
     },
     {
-      "name": "调味发酵品Ⅲ",
-      "change": 1.76
+      "name": "钨",
+      "change": 2.38
     },
     {
-      "name": "调味发酵品Ⅱ",
-      "change": 1.76
+      "name": "金属包装",
+      "change": 2.16
+    },
+    {
+      "name": "瓷砖地板",
+      "change": 1.48
     }
   ],
   "macro": [],
