@@ -1,26 +1,59 @@
 {
-  "updated_at": "2026-12-24T10:57:30+08:00",
+  "updated_at": "2026-12-24T20:03:05+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3583.81,
-      "change": 5.18,
+      "value": 3583.72,
+      "change": 5.09,
       "pct": 0.14
     },
     {
       "name": "深证成指",
-      "value": 10529.29,
-      "change": 92,
-      "pct": 0.88
+      "value": 10478.06,
+      "change": 40.77,
+      "pct": 0.39
     },
     {
       "name": "创业板指",
-      "value": 2249.26,
-      "change": 21.93,
-      "pct": 0.98
+      "value": 2238.04,
+      "change": 10.71,
+      "pct": 0.48
     }
   ],
-  "sectors": [],
+  "sectors": [
+    {
+      "name": "视频媒体",
+      "change": 5.72
+    },
+    {
+      "name": "机床工具",
+      "change": 4.8
+    },
+    {
+      "name": "机器人",
+      "change": 4.73
+    },
+    {
+      "name": "医疗研发外包",
+      "change": 3.51
+    },
+    {
+      "name": "金属制品",
+      "change": 3.37
+    },
+    {
+      "name": "工控设备",
+      "change": 3.36
+    },
+    {
+      "name": "横向通用软件",
+      "change": 3.29
+    },
+    {
+      "name": "院线",
+      "change": 3.14
+    }
+  ],
   "macro": [],
   "policy": [],
   "watch": []
