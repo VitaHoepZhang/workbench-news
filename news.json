@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-26T03:23:42+08:00",
+  "updated_at": "2026-12-26T10:40:52+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 中共中央政治局召开民主生活会",
-      "summary": "「中共中央政治局召开民主生活会」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 老百姓的事就是大事",
+      "summary": "「老百姓的事就是大事」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 高铁半小时都市圈 要变了",
-      "summary": "「高铁半小时都市圈 要变了」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 车船税即将调整 你家车受影响吗",
+      "summary": "「车船税即将调整 你家车受影响吗」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 事关股市 央行最新发声",
-      "summary": "「事关股市 央行最新发声」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 妈妈陪读职高孩子 爸爸第一个反对",
+      "summary": "「妈妈陪读职高孩子 爸爸第一个反对」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 明年 国家的钱这样花",
-      "summary": "「明年 国家的钱这样花」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 2026这些突破振奋人心",
+      "summary": "「2026这些突破振奋人心」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     }
@@ -29,49 +29,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
-        "url": "https://www.ithome.com/1/047/763.htm",
-        "summary": "<p data-vmark=\"0000\">IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。</p><p data-vmark=\"000",
+        "title": "7 年没撕的保护膜：一张 AMD Radeon VII 显卡被发现出厂疏漏",
+        "url": "https://www.ithome.com/1/047/804.htm",
+        "summary": "<p data-vmark=\"1064\">IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称在一张二手 AMD Radeon VII 显卡上发现出厂疏漏，<strong>VR",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
-        "url": "https://www.ithome.com/1/047/762.htm",
-        "summary": "<p data-vmark=\"db8d\">IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。</p><p data-vmark=\"a8c4\">由于项目建筑高度约 52",
+        "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
+        "url": "https://www.ithome.com/1/047/803.htm",
+        "summary": "<p data-vmark=\"0926\">IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机，<strong>新机售价 3.278 万日元</strong><span ",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
-        "url": "https://www.ithome.com/1/047/761.htm",
-        "summary": "<p data-vmark=\"7ab1\">IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其<strong>定价为 3999 元</s",
+        "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+        "url": "https://www.ithome.com/1/047/801.htm",
+        "summary": "<p data-vmark=\"d0b0\">IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验，<strong>调用 Claud",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版",
-        "url": "https://www.ithome.com/1/047/757.htm",
-        "summary": "<p data-vmark=\"4e33\">IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。</p><p data-vmark=\"82b0\">据其爆料，该机搭载 6",
+        "title": "《GTA 6》非官方 PC 项目迎来路径追踪技术：性能损耗约 40%，RTX 3060 Ti 仅 16～17 帧",
+        "url": "https://www.ithome.com/1/047/800.htm",
+        "summary": "<p data-vmark=\"c1d5\">IT之家 12 月 26 日消息，第三方开发者 noasden 宣布为《GTA 6》的非官方 PC 移植版本 VODKA 加入了路径追踪（Path Tracing）技术，为部分场景带来了相当明显的画",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”",
-        "url": "https://www.ithome.com/1/047/756.htm",
-        "summary": "<p data-vmark=\"8925\">IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着<strong>我国全旋转近钻头导向",
+        "title": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型",
+        "url": "https://www.ithome.com/1/047/799.htm",
+        "summary": "<p data-vmark=\"e901\">IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用 Thin Mini-ITX 板型，<strong>基于第 3 代英特尔酷睿处",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "Prciz GMA-I 微动热插拔鼠标上市：nRF54L15 + PAW3955，369 元",
-        "url": "https://www.ithome.com/1/047/614.htm",
-        "summary": "<p data-vmark=\"4126\">IT之家 12 月 25 日消息，新兴外设品牌 Prciz 即将于今晚 20:00 开始销售其首款鼠标产品 GMA-I。这一型号<strong>采用中小尺寸对称模具</strong>，主键微动支持热",
+        "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+        "url": "https://www.ithome.com/1/047/798.htm",
+        "summary": "<p data-vmark=\"a70c\">IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -154,115 +154,115 @@
   },
   "hot_topics": [
     {
-      "title": "中共中央政治局召开民主生活会",
+      "title": "老百姓的事就是大事",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%8F%AC%E5%BC%80%E6%B0%91%E4%B8%BB%E7%94%9F%E6%B4%BB%E4%BC%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B&sa=fyb_news"
     },
     {
-      "title": "高铁半小时都市圈 要变了",
+      "title": "车船税即将调整 你家车受影响吗",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%AB%98%E9%93%81%E5%8D%8A%E5%B0%8F%E6%97%B6%E9%83%BD%E5%B8%82%E5%9C%88+%E8%A6%81%E5%8F%98%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%8D%B3%E5%B0%86%E8%B0%83%E6%95%B4+%E4%BD%A0%E5%AE%B6%E8%BD%A6%E5%8F%97%E5%BD%B1%E5%93%8D%E5%90%97&sa=fyb_news"
     },
     {
-      "title": "事关股市 央行最新发声",
+      "title": "妈妈陪读职高孩子 爸爸第一个反对",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BA%8B%E5%85%B3%E8%82%A1%E5%B8%82+%E5%A4%AE%E8%A1%8C%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A6%88%E5%A6%88%E9%99%AA%E8%AF%BB%E8%81%8C%E9%AB%98%E5%AD%A9%E5%AD%90+%E7%88%B8%E7%88%B8%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9&sa=fyb_news"
     },
     {
-      "title": "明年 国家的钱这样花",
+      "title": "2026这些突破振奋人心",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%98%8E%E5%B9%B4+%E5%9B%BD%E5%AE%B6%E7%9A%84%E9%92%B1%E8%BF%99%E6%A0%B7%E8%8A%B1&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news"
     },
     {
-      "title": "中国不得不防！韩国已发出警报",
+      "title": "女生担心被哥嫂吃绝户提前立遗嘱",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E5%BE%97%E4%B8%8D%E9%98%B2%EF%BC%81%E9%9F%A9%E5%9B%BD%E5%B7%B2%E5%8F%91%E5%87%BA%E8%AD%A6%E6%8A%A5&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1&sa=fyb_news"
     },
     {
-      "title": "人民日报评上海打车新规",
+      "title": "安雯账号发讣告：丧事从简 谢绝吊唁",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%AE%89%E9%9B%AF%E8%B4%A6%E5%8F%B7%E5%8F%91%E8%AE%A3%E5%91%8A%EF%BC%9A%E4%B8%A7%E4%BA%8B%E4%BB%8E%E7%AE%80+%E8%B0%A2%E7%BB%9D%E5%90%8A%E5%94%81&sa=fyb_news"
     },
     {
-      "title": "北京移动将关闭境外来电短信接收功能",
+      "title": "央企原董事长、原总经理同日被查",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%8C%97%E4%BA%AC%E7%A7%BB%E5%8A%A8%E5%B0%86%E5%85%B3%E9%97%AD%E5%A2%83%E5%A4%96%E6%9D%A5%E7%94%B5%E7%9F%AD%E4%BF%A1%E6%8E%A5%E6%94%B6%E5%8A%9F%E8%83%BD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%AE%E4%BC%81%E5%8E%9F%E8%91%A3%E4%BA%8B%E9%95%BF%E3%80%81%E5%8E%9F%E6%80%BB%E7%BB%8F%E7%90%86%E5%90%8C%E6%97%A5%E8%A2%AB%E6%9F%A5&sa=fyb_news"
     },
     {
-      "title": "散户大举抄底英伟达",
+      "title": "詹姆斯父子同台创造历史",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%95%A3%E6%88%B7%E5%A4%A7%E4%B8%BE%E6%8A%84%E5%BA%95%E8%8B%B1%E4%BC%9F%E8%BE%BE&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%90%8C%E5%8F%B0%E5%88%9B%E9%80%A0%E5%8E%86%E5%8F%B2&sa=fyb_news"
     },
     {
-      "title": "冯巩不再担任民革中央副主席",
+      "title": "奥司他韦普通患者还能吃吗",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%86%AF%E5%B7%A9%E4%B8%8D%E5%86%8D%E6%8B%85%E4%BB%BB%E6%B0%91%E9%9D%A9%E4%B8%AD%E5%A4%AE%E5%89%AF%E4%B8%BB%E5%B8%AD&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A5%A5%E5%8F%B8%E4%BB%96%E9%9F%A6%E6%99%AE%E9%80%9A%E6%82%A3%E8%80%85%E8%BF%98%E8%83%BD%E5%90%83%E5%90%97&sa=fyb_news"
     },
     {
-      "title": "马斯克：明年AI将几乎全方面超越人类",
+      "title": "妈妈被孩子当众说丑崩溃流泪",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA&sa=fyb_news"
     },
     {
-      "title": "85岁的罗文姬仍是韩剧一线",
+      "title": "89岁院士直言不喜欢中国最帅院士称号",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=85%E5%B2%81%E7%9A%84%E7%BD%97%E6%96%87%E5%A7%AC%E4%BB%8D%E6%98%AF%E9%9F%A9%E5%89%A7%E4%B8%80%E7%BA%BF&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=89%E5%B2%81%E9%99%A2%E5%A3%AB%E7%9B%B4%E8%A8%80%E4%B8%8D%E5%96%9C%E6%AC%A2%E4%B8%AD%E5%9B%BD%E6%9C%80%E5%B8%85%E9%99%A2%E5%A3%AB%E7%A7%B0%E5%8F%B7&sa=fyb_news"
     },
     {
-      "title": "“下载APP可领高额养老金”不实",
+      "title": "2027是无春年不宜婚嫁？专家辟谣",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%8B%E8%BD%BDAPP%E5%8F%AF%E9%A2%86%E9%AB%98%E9%A2%9D%E5%85%BB%E8%80%81%E9%87%91%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=2027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A3&sa=fyb_news"
     },
     {
-      "title": "娃哈哈为何走到停产边缘",
+      "title": "解放军重装运输大场面来了",
       "platform": "百度热搜/头条",
-      "hot": "7480083",
-      "url": "https://www.toutiao.com/trending/7723220341295681066/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723220341295681066%22%2C%22hot_board_impr_id%22%3A%22202612260323403614A16A4F1E4EC630F5%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A8%83%E5%93%88%E5%93%88%E4%B8%BA%E4%BD%95%E8%B5%B0%E5%88%B0%E5%81%9C%E4%BA%A7%E8%BE%B9%E7%BC%98%22%7D&rank=&style_id=40132&topic_id=7723220341295681066"
+      "hot": "9236658",
+      "url": "https://www.toutiao.com/trending/7722684598286893595/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%223%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722684598286893595%22%2C%22hot_board_impr_id%22%3A%2220261226104050E881AE7BA99D2E54BF39%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%A7%A3%E6%94%BE%E5%86%9B%E9%87%8D%E8%A3%85%E8%BF%90%E8%BE%93%E5%A4%A7%E5%9C%BA%E9%9D%A2%E6%9D%A5%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7722684598286893595"
     },
     {
-      "title": "中国人为何不买名牌羽绒服了",
+      "title": "各地游客齐聚韶山缅怀毛泽东",
       "platform": "百度热搜/头条",
-      "hot": "6768259",
-      "url": "https://www.toutiao.com/trending/7723204715911056938/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723204715911056938%22%2C%22hot_board_impr_id%22%3A%22202612260323403614A16A4F1E4EC630F5%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E4%BA%BA%E4%B8%BA%E4%BD%95%E4%B8%8D%E4%B9%B0%E5%90%8D%E7%89%8C%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7723204715911056938"
+      "hot": "8357673",
+      "url": "https://www.toutiao.com/trending/7723391071308222006/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723391071308222006%22%2C%22hot_board_impr_id%22%3A%2220261226104050E881AE7BA99D2E54BF39%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%90%84%E5%9C%B0%E6%B8%B8%E5%AE%A2%E9%BD%90%E8%81%9A%E9%9F%B6%E5%B1%B1%E7%BC%85%E6%80%80%E6%AF%9B%E6%B3%BD%E4%B8%9C%22%7D&rank=&style_id=40132&topic_id=7723391071308222006"
     },
     {
-      "title": "中国乡村何以成为旅游范本",
+      "title": "信心从“向上箭头”里读出来",
       "platform": "百度热搜/头条",
-      "hot": "6124174",
-      "url": "https://www.toutiao.com/trending/7723214516116848659/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723214516116848659%22%2C%22hot_board_impr_id%22%3A%22202612260323403614A16A4F1E4EC630F5%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E4%B9%A1%E6%9D%91%E4%BD%95%E4%BB%A5%E6%88%90%E4%B8%BA%E6%97%85%E6%B8%B8%E8%8C%83%E6%9C%AC%22%7D&rank=&style_id=40132&topic_id=7723214516116848659"
+      "hot": "7562336",
+      "url": "https://www.toutiao.com/article/7723005463935058432"
     }
   ],
   "suggested_topics": [
     {
-      "title": "中共中央政治局召开民主生活会",
+      "title": "老百姓的事就是大事",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "高铁半小时都市圈 要变了",
+      "title": "车船税即将调整 你家车受影响吗",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "事关股市 央行最新发声",
+      "title": "妈妈陪读职高孩子 爸爸第一个反对",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "明年 国家的钱这样花",
+      "title": "2026这些突破振奋人心",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "中国不得不防！韩国已发出警报",
+      "title": "女生担心被哥嫂吃绝户提前立遗嘱",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
