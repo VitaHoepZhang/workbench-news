@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-28T10:28:26+08:00",
+  "updated_at": "2026-12-28T21:50:30+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3560.97,
-      "change": 3.23,
-      "pct": 0.09
+      "value": 3553.67,
+      "change": -4.07,
+      "pct": -0.11
     },
     {
       "name": "深证成指",
-      "value": 10327.33,
-      "change": 17.28,
-      "pct": 0.17
+      "value": 10274.88,
+      "change": -35.17,
+      "pct": -0.34
     },
     {
       "name": "创业板指",
-      "value": 2205.84,
-      "change": 16.51,
-      "pct": 0.75
+      "value": 2194.4,
+      "change": 5.07,
+      "pct": 0.23
     }
   ],
   "sectors": [
     {
       "name": "通信线缆及配套",
-      "change": 6.21
-    },
-    {
-      "name": "玻纤制造",
-      "change": 4.6
-    },
-    {
-      "name": "稀土",
-      "change": 4.31
-    },
-    {
-      "name": "机床工具",
-      "change": 4.05
+      "change": 5.13
     },
     {
       "name": "种子",
-      "change": 3.58
+      "change": 3.08
     },
     {
-      "name": "印制电路板",
-      "change": 3.39
+      "name": "玻纤制造",
+      "change": 3.04
+    },
+    {
+      "name": "纺织服装设备",
+      "change": 2.58
+    },
+    {
+      "name": "机床工具",
+      "change": 2.56
+    },
+    {
+      "name": "公路货运",
+      "change": 2.42
+    },
+    {
+      "name": "粮食种植",
+      "change": 2.37
     },
     {
       "name": "玻璃玻纤",
-      "change": 3.34
-    },
-    {
-      "name": "钨",
-      "change": 3.16
+      "change": 2.16
     }
   ],
   "macro": [],
