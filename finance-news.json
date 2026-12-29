@@ -1,40 +1,7 @@
 {
-  "updated_at": "2026-12-29T07:27:24+08:00",
+  "updated_at": "2026-12-29T12:29:49+08:00",
   "indices": [],
-  "sectors": [
-    {
-      "name": "通信线缆及配套",
-      "change": 5.13
-    },
-    {
-      "name": "种子",
-      "change": 3.08
-    },
-    {
-      "name": "玻纤制造",
-      "change": 3.04
-    },
-    {
-      "name": "纺织服装设备",
-      "change": 2.58
-    },
-    {
-      "name": "机床工具",
-      "change": 2.56
-    },
-    {
-      "name": "公路货运",
-      "change": 2.42
-    },
-    {
-      "name": "粮食种植",
-      "change": 2.37
-    },
-    {
-      "name": "玻璃玻纤",
-      "change": 2.16
-    }
-  ],
+  "sectors": [],
   "macro": [],
   "policy": [],
   "watch": []
