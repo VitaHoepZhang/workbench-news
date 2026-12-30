@@ -1,26 +1,59 @@
 {
-  "updated_at": "2026-12-30T11:06:57+08:00",
+  "updated_at": "2026-12-30T20:29:05+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3561.37,
-      "change": -1.13,
-      "pct": -0.03
+      "value": 3583.57,
+      "change": 21.07,
+      "pct": 0.59
     },
     {
       "name": "深证成指",
-      "value": 10253.83,
-      "change": -63.98,
-      "pct": -0.62
+      "value": 10324.18,
+      "change": 6.37,
+      "pct": 0.06
     },
     {
       "name": "创业板指",
-      "value": 2184.84,
-      "change": -14.64,
-      "pct": -0.67
+      "value": 2195.34,
+      "change": -4.14,
+      "pct": -0.19
     }
   ],
-  "sectors": [],
+  "sectors": [
+    {
+      "name": "钼",
+      "change": 8.32
+    },
+    {
+      "name": "钨",
+      "change": 5.94
+    },
+    {
+      "name": "氨纶",
+      "change": 4.57
+    },
+    {
+      "name": "长材",
+      "change": 4.46
+    },
+    {
+      "name": "电池化学品",
+      "change": 3.25
+    },
+    {
+      "name": "视频媒体",
+      "change": 3.03
+    },
+    {
+      "name": "稀土",
+      "change": 2.9
+    },
+    {
+      "name": "粮食种植",
+      "change": 2.84
+    }
+  ],
   "macro": [],
   "policy": [],
   "watch": []
