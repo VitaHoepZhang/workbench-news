@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:50:12+08:00",
+  "updated_at": "2027-01-01T04:37:47+08:00",
   "science": [
     {
       "title": "今日热点速览 · 2027新年贺词",
@@ -14,8 +14,8 @@
       "heat": "高"
     },
     {
-      "title": "今日热点速览 · 跨年晚会",
-      "summary": "「跨年晚会」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 2027新年快乐",
+      "summary": "「2027新年快乐」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
@@ -29,49 +29,49 @@
   "tech_briefing": {
     "items": [
       {
-        "title": "小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送",
-        "url": "https://www.ithome.com/1/050/636.htm",
-        "summary": "<p data-vmark=\"70c7\">IT之家 12 月 31 日消息，小米澎程官方今晚公布了 2027 年 1 月 1 日-2 月 28 日下定可享的限时权益。</p><ul class=\" list-paddingleft-2\"><",
+        "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
+        "url": "https://www.ithome.com/1/050/669.htm",
+        "summary": "<p data-vmark=\"23fa\">IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。</p><p da",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用",
-        "url": "https://www.ithome.com/1/050/635.htm",
-        "summary": "<p data-vmark=\"4cb4\">IT之家 12 月 31 日消息，在引发数周猜测之后，美国国家安全局（NSA）联合美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、网络安全和基础设施安全局（CISA）以及国家标准",
+        "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+        "url": "https://www.ithome.com/1/050/668.htm",
+        "summary": "<p data-vmark=\"715d\">IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 12",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "北汽制造被曝正进行人员及组织架构调整，知情人士称 212 品牌或是未来发展重点",
-        "url": "https://www.ithome.com/1/050/633.htm",
-        "summary": "<p data-vmark=\"f70a\">IT之家 12 月 31 日消息，据每日经济新闻报道，12 月 31 日，一名接近北汽制造的知情人士透露，“<strong>最近北汽制造内部或正在进行人员及组织架构调整</strong>。”</p>",
+        "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
+        "url": "https://www.ithome.com/1/050/667.htm",
+        "summary": "<p data-vmark=\"2097\">IT之家 12 月 31 日消息，今日上午，上海市交通委会同市公安局、市市场监管局约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车与聚合平台。</p><p data-vmark=\"a0ca\">",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "韩国 2 公斤两轮月球车明年奔月，冲击该国首次月面行驶",
-        "url": "https://www.ithome.com/1/050/632.htm",
-        "summary": "<p data-vmark=\"5885\">IT之家 12 月 31 日消息，据韩联社于韩国时间 2026 年 12 月 31 日报道，由韩国本土技术研发的月球探测漫游车有望在明年首次驶上月球表面。<strong>韩国月球车研发初创企业无人探",
+        "title": "小鹏汇天：网传“大规模裁员”说法不属实",
+        "url": "https://www.ithome.com/1/050/666.htm",
+        "summary": "<p data-vmark=\"7bb1\">IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动，<strong>",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "让索尼 PS Portal 变身安卓掌机：搭载高通骁龙 680 + 4GB 内存，开发者成功刷入 Android 15",
-        "url": "https://www.ithome.com/1/050/621.htm",
-        "summary": "<p data-vmark=\"c8ca\">IT之家 12 月 31 日消息，今日，开发者 TheFloW（Andy Nguyen）在 GitHub 上发布了开源工具 Q-HEN，可为索尼 PlayStation Portal 刷入完整的 A",
+        "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+        "url": "https://www.ithome.com/1/050/665.htm",
+        "summary": "<p data-vmark=\"bdfb\">IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "原“死了么”App 团队完成近 1000 万融资，估值 2 亿元",
-        "url": "https://www.ithome.com/1/050/620.htm",
-        "summary": "<p data-vmark=\"3876\">IT之家 12 月 31 日消息，据第一财经今日报道，原“死了么”App 团队<strong>已完成新一轮近 1000 万融资</strong>，目前公司估值 2 亿元。</p><p data-vm",
+        "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
+        "url": "https://www.ithome.com/1/050/664.htm",
+        "summary": "<p data-vmark=\"5761\">IT之家 12 月 31 日消息，据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后，<strong>苹果 9,500 万美元<span class=\"e",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -133,22 +133,11 @@
   "legal_briefing": {
     "items": [
       {
-        "title": "被裁员，经济补偿 N / N+1 / 2N 怎么算？",
-        "summary": "经济补偿按工作年限算：每满一年一个月工资（N）；无过失性辞退未提前 30 天通知加一个月（N+1）；违法解除按二倍（2N）。",
+        "title": "「深圳公积金大调整」涉及哪些法律点？",
+        "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
         "source": "普法",
-        "heat": "高"
-      },
-      {
-        "title": "买到问题商品，消费者维权的 3 条路",
-        "summary": "先与商家协商；协商不成可向 12315 投诉；数额较大可起诉。网购 7 天无理由退货是法定权利。",
-        "source": "普法",
-        "heat": "高"
-      },
-      {
-        "title": "加班费三档标准：1.5 / 2 / 3 倍",
-        "summary": "工作日延时 150%、休息日不补休 200%、法定节假日 300%。保留加班记录是维权关键证据。",
-        "source": "普法",
-        "heat": "高"
+        "heat": "高",
+        "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4&sa=fyb_news"
       }
     ]
   },
@@ -166,10 +155,10 @@
       "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "跨年晚会",
+      "title": "2027新年快乐",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=2027%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90&sa=fyb_news"
     },
     {
       "title": "幸福需要大家一起创造和守护",
@@ -178,40 +167,40 @@
       "url": "https://m.baidu.com/s?word=%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4&sa=fyb_news"
     },
     {
-      "title": "跨年夜最忙的人出现了",
+      "title": "手机降价潮来了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%9C%80%E5%BF%99%E7%9A%84%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "东方卫视跨年晚会",
+      "title": "准备迎接能量爆棚的2027年了吗",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E8%83%BD%E9%87%8F%E7%88%86%E6%A3%9A%E7%9A%842027%E5%B9%B4%E4%BA%86%E5%90%97&sa=fyb_news"
     },
     {
-      "title": "《林冲：风雪山神庙》今日上映",
+      "title": "湖南跨晚封神舞台来了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E6%9E%97%E5%86%B2%EF%BC%9A%E9%A3%8E%E9%9B%AA%E5%B1%B1%E7%A5%9E%E5%BA%99%E3%80%8B%E4%BB%8A%E6%97%A5%E4%B8%8A%E6%98%A0&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "浙江卫视跨年晚会",
+      "title": "深圳公积金大调整",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4&sa=fyb_news"
     },
     {
-      "title": "45岁班主任“让学生帮抢干拌面”走红",
+      "title": "周传雄唱《花香》 DNA动了",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=45%E5%B2%81%E7%8F%AD%E4%B8%BB%E4%BB%BB%E2%80%9C%E8%AE%A9%E5%AD%A6%E7%94%9F%E5%B8%AE%E6%8A%A2%E5%B9%B2%E6%8B%8C%E9%9D%A2%E2%80%9D%E8%B5%B0%E7%BA%A2&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%91%A8%E4%BC%A0%E9%9B%84%E5%94%B1%E3%80%8A%E8%8A%B1%E9%A6%99%E3%80%8B+DNA%E5%8A%A8%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "李幼斌领读中国军号2027新年献词",
+      "title": "特朗普六度打击“台独”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%9D%8E%E5%B9%BC%E6%96%8C%E9%A2%86%E8%AF%BB%E4%B8%AD%E5%9B%BD%E5%86%9B%E5%8F%B72027%E6%96%B0%E5%B9%B4%E7%8C%AE%E8%AF%8D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%AD%E5%BA%A6%E6%89%93%E5%87%BB%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D&sa=fyb_news"
     },
     {
       "title": "把每一天的小日子都过成好日子",
@@ -220,28 +209,28 @@
       "url": "https://m.baidu.com/s?word=%E6%8A%8A%E6%AF%8F%E4%B8%80%E5%A4%A9%E7%9A%84%E5%B0%8F%E6%97%A5%E5%AD%90%E9%83%BD%E8%BF%87%E6%88%90%E5%A5%BD%E6%97%A5%E5%AD%90&sa=fyb_news"
     },
     {
-      "title": "“跨年期间有人传播艾滋病”系谣言",
+      "title": "新年启新程 开篇先清朗",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%B7%A8%E5%B9%B4%E6%9C%9F%E9%97%B4%E6%9C%89%E4%BA%BA%E4%BC%A0%E6%92%AD%E8%89%BE%E6%BB%8B%E7%97%85%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news"
     },
     {
       "title": "新年贺词完整视频",
       "platform": "百度热搜/头条",
-      "hot": "4856258",
+      "hot": "3954909",
       "url": "https://www.toutiao.com/article/7725425088354435624"
     },
     {
       "title": "好日子不仅要物质富足还要精神富有",
       "platform": "百度热搜/头条",
-      "hot": "3975968",
-      "url": "https://www.toutiao.com/trending/7725440615223135759/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725440615223135759%22%2C%22hot_board_impr_id%22%3A%2220261231205010F3E1D676AF9510AA1C9F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%BD%E6%97%A5%E5%AD%90%E4%B8%8D%E4%BB%85%E8%A6%81%E7%89%A9%E8%B4%A8%E5%AF%8C%E8%B6%B3%E8%BF%98%E8%A6%81%E7%B2%BE%E7%A5%9E%E5%AF%8C%E6%9C%89%22%7D&rank=&style_id=40132&topic_id=7725440615223135759"
+      "hot": "3238006",
+      "url": "https://www.toutiao.com/trending/7725440615223135759/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725440615223135759%22%2C%22hot_board_impr_id%22%3A%222027010104374646635958A5FA09896546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%BD%E6%97%A5%E5%AD%90%E4%B8%8D%E4%BB%85%E8%A6%81%E7%89%A9%E8%B4%A8%E5%AF%8C%E8%B6%B3%E8%BF%98%E8%A6%81%E7%B2%BE%E7%A5%9E%E5%AF%8C%E6%9C%89%22%7D&rank=&style_id=40132&topic_id=7725440615223135759"
     },
     {
       "title": "带着热爱和期许一起奔赴2027",
       "platform": "百度热搜/头条",
-      "hot": "3597604",
-      "url": "https://www.toutiao.com/trending/7725440638249963027/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725440638249963027%22%2C%22hot_board_impr_id%22%3A%2220261231205010F3E1D676AF9510AA1C9F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027%22%7D&rank=&style_id=40132&topic_id=7725440638249963027"
+      "hot": "2929869",
+      "url": "https://www.toutiao.com/trending/7725440638249963027/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725440638249963027%22%2C%22hot_board_impr_id%22%3A%222027010104374646635958A5FA09896546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027%22%7D&rank=&style_id=40132&topic_id=7725440638249963027"
     }
   ],
   "suggested_topics": [
@@ -254,7 +243,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "跨年晚会",
+      "title": "2027新年快乐",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
@@ -262,7 +251,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "跨年夜最忙的人出现了",
+      "title": "手机降价潮来了",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
