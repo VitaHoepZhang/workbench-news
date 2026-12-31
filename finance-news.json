@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-31T04:20:53+08:00",
+  "updated_at": "2026-12-31T11:13:11+08:00",
   "indices": [
     {
       "name": "上证指数",
-      "value": 3583.57,
-      "change": 21.07,
-      "pct": 0.59
+      "value": 3591.36,
+      "change": 7.79,
+      "pct": 0.22
     },
     {
       "name": "深证成指",
-      "value": 10324.18,
-      "change": 6.37,
-      "pct": 0.06
+      "value": 10429.42,
+      "change": 105.24,
+      "pct": 1.02
     },
     {
       "name": "创业板指",
-      "value": 2195.34,
-      "change": -4.14,
-      "pct": -0.19
+      "value": 2207,
+      "change": 11.66,
+      "pct": 0.53
     }
   ],
   "sectors": [
     {
-      "name": "钼",
-      "change": 8.32
+      "name": "横向通用软件",
+      "change": 9.97
     },
     {
-      "name": "钨",
-      "change": 5.94
+      "name": "软件开发",
+      "change": 6.84
     },
     {
-      "name": "氨纶",
-      "change": 4.57
-    },
-    {
-      "name": "长材",
-      "change": 4.46
-    },
-    {
-      "name": "电池化学品",
-      "change": 3.25
+      "name": "铜",
+      "change": 5.91
     },
     {
       "name": "视频媒体",
-      "change": 3.03
+      "change": 5.79
     },
     {
-      "name": "稀土",
-      "change": 2.9
+      "name": "计算机",
+      "change": 5.58
     },
     {
-      "name": "粮食种植",
-      "change": 2.84
+      "name": "垂直应用软件",
+      "change": 5.56
+    },
+    {
+      "name": "IT服务Ⅲ",
+      "change": 4.9
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "change": 4.9
     }
   ],
   "macro": [],
