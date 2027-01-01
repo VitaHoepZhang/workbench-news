@@ -1,9 +1,21 @@
 {
-  "updated_at": "2027-01-01T04:37:47+08:00",
+  "updated_at": "2027-01-01T11:21:33+08:00",
   "science": [
     {
-      "title": "今日热点速览 · 2027新年贺词",
-      "summary": "「2027新年贺词」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "title": "今日热点速览 · 感受家国同心的最美画卷",
+      "summary": "「感受家国同心的最美画卷」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
+    },
+    {
+      "title": "今日热点速览 · 天安门广场新年升旗仪式",
+      "summary": "「天安门广场新年升旗仪式」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
+      "source": "热点速览",
+      "heat": "高"
+    },
+    {
+      "title": "今日热点速览 · 六大跨年晚会收视出炉",
+      "summary": "「六大跨年晚会收视出炉」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
     },
@@ -12,66 +24,54 @@
       "summary": "「新年贺词金句来了」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
       "source": "热点速览",
       "heat": "高"
-    },
-    {
-      "title": "今日热点速览 · 2027新年快乐",
-      "summary": "「2027新年快乐」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
-    },
-    {
-      "title": "今日热点速览 · 幸福需要大家一起创造和守护",
-      "summary": "「幸福需要大家一起创造和守护」为今日高热度话题，点击热榜可查看详情；持续关注权威媒体报道可了解最新进展。",
-      "source": "热点速览",
-      "heat": "高"
     }
   ],
   "tech_briefing": {
     "items": [
       {
-        "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
-        "url": "https://www.ithome.com/1/050/669.htm",
-        "summary": "<p data-vmark=\"23fa\">IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。</p><p da",
+        "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+        "url": "https://www.ithome.com/1/050/719.htm",
+        "summary": "<p data-vmark=\"077f\">IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-        "url": "https://www.ithome.com/1/050/668.htm",
-        "summary": "<p data-vmark=\"715d\">IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 12",
+        "title": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%",
+        "url": "https://www.ithome.com/1/050/718.htm",
+        "summary": "<p data-vmark=\"16f6\">IT之家 1 月 1 日消息，东风本田今日官宣，2026 年全系终端累计销量 220,378 辆；<strong>2026 年 12 月全系累计销量 19,851 辆，环比增长 49.8%</str",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
-        "url": "https://www.ithome.com/1/050/667.htm",
-        "summary": "<p data-vmark=\"2097\">IT之家 12 月 31 日消息，今日上午，上海市交通委会同市公安局、市市场监管局约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车与聚合平台。</p><p data-vmark=\"a0ca\">",
+        "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+        "url": "https://www.ithome.com/1/050/716.htm",
+        "summary": "<p data-vmark=\"6a86\">IT之家 1 月 1 日消息，Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。<",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "小鹏汇天：网传“大规模裁员”说法不属实",
-        "url": "https://www.ithome.com/1/050/666.htm",
-        "summary": "<p data-vmark=\"7bb1\">IT之家 12 月 31 日消息，针对网传裁员消息，小鹏汇天方面向每日经济新闻回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动，<strong>",
+        "title": "2026 年全年及 12 月汽车销量 / 交付汇总：上汽乘用车超 123.9 万辆，理想超 40 万辆（实时更新）",
+        "url": "https://www.ithome.com/1/050/695.htm",
+        "summary": "<p data-vmark=\"f493\">IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。</p><ul class=\" list-paddingleft",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
-        "url": "https://www.ithome.com/1/050/665.htm",
-        "summary": "<p data-vmark=\"bdfb\">IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁",
+        "title": "政府补贴 500 元：iPhone 18 Pro Max 手机新年 10999 → 10099 元直降 900 元",
+        "url": "https://www.ithome.com/1/050/715.htm",
+        "summary": "<p data-vmark=\"a69c\">京东自营 iPhone 新品目前支持 500 元国补，叠加平台立减后，折后价格如下。</p><p data-vmark=\"5f39\">部分机型一线地区可能稍贵 100 元，小伙伴们需按实付款为准哦：",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
       },
       {
-        "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
-        "url": "https://www.ithome.com/1/050/664.htm",
-        "summary": "<p data-vmark=\"5761\">IT之家 12 月 31 日消息，据外媒 9to5Mac 于美国太平洋时间 12 月 31 日报道，继今年早些时候完成首轮赔付后，<strong>苹果 9,500 万美元<span class=\"e",
+        "title": "上汽乘用车 2026 年销量超 123.9 万辆同比增长近 40%，MG 中国大陆市场正式停产燃油车",
+        "url": "https://www.ithome.com/1/050/714.htm",
+        "summary": "<p data-vmark=\"92b5\">IT之家 1 月 1 日消息，上汽乘用车今日官宣，2026 年全年销量超 123.9 万辆，<strong>累计同比增长近 40%</strong>。</p><p data-vmark=\"14e0\"",
         "source": "IT之家",
         "category": "科技",
         "heat": "高"
@@ -133,20 +133,32 @@
   "legal_briefing": {
     "items": [
       {
-        "title": "「深圳公积金大调整」涉及哪些法律点？",
+        "title": "「法院裁定：恒大地产集团破产」涉及哪些法律点？",
         "summary": "该热点与上述法律关键词相关，具体法律定性以官方通报为准；涉及劳动/消费/合同纠纷可先咨询 12348 法律援助热线。",
         "source": "普法",
         "heat": "高",
-        "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4&sa=fyb_news"
+        "url": "https://m.baidu.com/s?word=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7&sa=fyb_news"
       }
     ]
   },
   "hot_topics": [
     {
-      "title": "2027新年贺词",
+      "title": "感受家国同心的最美画卷",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%84%9F%E5%8F%97%E5%AE%B6%E5%9B%BD%E5%90%8C%E5%BF%83%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7&sa=fyb_news"
+    },
+    {
+      "title": "天安门广场新年升旗仪式",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E6%96%B0%E5%B9%B4%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F&sa=fyb_news"
+    },
+    {
+      "title": "六大跨年晚会收视出炉",
+      "platform": "百度热搜/头条",
+      "hot": "热",
+      "url": "https://m.baidu.com/s?word=%E5%85%AD%E5%A4%A7%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%94%B6%E8%A7%86%E5%87%BA%E7%82%89&sa=fyb_news"
     },
     {
       "title": "新年贺词金句来了",
@@ -155,58 +167,46 @@
       "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news"
     },
     {
-      "title": "2027新年快乐",
+      "title": "毛阿敏刘欢三十年跨时空合唱",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=2027%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%AF%9B%E9%98%BF%E6%95%8F%E5%88%98%E6%AC%A2%E4%B8%89%E5%8D%81%E5%B9%B4%E8%B7%A8%E6%97%B6%E7%A9%BA%E5%90%88%E5%94%B1&sa=fyb_news"
     },
     {
-      "title": "幸福需要大家一起创造和守护",
+      "title": "微信官宣新功能",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%BE%AE%E4%BF%A1%E5%AE%98%E5%AE%A3%E6%96%B0%E5%8A%9F%E8%83%BD&sa=fyb_news"
     },
     {
-      "title": "手机降价潮来了",
+      "title": "法院裁定：恒大地产集团破产",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7&sa=fyb_news"
     },
     {
-      "title": "准备迎接能量爆棚的2027年了吗",
+      "title": "大学生对着楼下开强光手电 全网点赞",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E8%83%BD%E9%87%8F%E7%88%86%E6%A3%9A%E7%9A%842027%E5%B9%B4%E4%BA%86%E5%90%97&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%AF%B9%E7%9D%80%E6%A5%BC%E4%B8%8B%E5%BC%80%E5%BC%BA%E5%85%89%E6%89%8B%E7%94%B5+%E5%85%A8%E7%BD%91%E7%82%B9%E8%B5%9E&sa=fyb_news"
     },
     {
-      "title": "湖南跨晚封神舞台来了",
+      "title": "邓超回应“舞台疯了”",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E9%82%93%E8%B6%85%E5%9B%9E%E5%BA%94%E2%80%9C%E8%88%9E%E5%8F%B0%E7%96%AF%E4%BA%86%E2%80%9D&sa=fyb_news"
     },
     {
-      "title": "深圳公积金大调整",
+      "title": "特斯拉第三代人形机器人震撼亮相",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%87%E6%92%BC%E4%BA%AE%E7%9B%B8&sa=fyb_news"
     },
     {
-      "title": "周传雄唱《花香》 DNA动了",
+      "title": "新年第一天 天安门放飞10000羽和平鸽",
       "platform": "百度热搜/头条",
       "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E5%91%A8%E4%BC%A0%E9%9B%84%E5%94%B1%E3%80%8A%E8%8A%B1%E9%A6%99%E3%80%8B+DNA%E5%8A%A8%E4%BA%86&sa=fyb_news"
-    },
-    {
-      "title": "特朗普六度打击“台独”",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%AD%E5%BA%A6%E6%89%93%E5%87%BB%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D&sa=fyb_news"
-    },
-    {
-      "title": "把每一天的小日子都过成好日子",
-      "platform": "百度热搜/头条",
-      "hot": "热",
-      "url": "https://m.baidu.com/s?word=%E6%8A%8A%E6%AF%8F%E4%B8%80%E5%A4%A9%E7%9A%84%E5%B0%8F%E6%97%A5%E5%AD%90%E9%83%BD%E8%BF%87%E6%88%90%E5%A5%BD%E6%97%A5%E5%AD%90&sa=fyb_news"
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%A4%A9+%E5%A4%A9%E5%AE%89%E9%97%A8%E6%94%BE%E9%A3%9E10000%E7%BE%BD%E5%92%8C%E5%B9%B3%E9%B8%BD&sa=fyb_news"
     },
     {
       "title": "新年启新程 开篇先清朗",
@@ -215,27 +215,35 @@
       "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news"
     },
     {
-      "title": "新年贺词完整视频",
+      "title": "天安门放飞10000羽和平鸽",
       "platform": "百度热搜/头条",
-      "hot": "3954909",
-      "url": "https://www.toutiao.com/article/7725425088354435624"
+      "hot": "7994254",
+      "url": "https://www.toutiao.com/trending/7725628626506547722/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725628626506547722%22%2C%22hot_board_impr_id%22%3A%22202701011121307D8C8FCF94D33A89DCB1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A9%E5%AE%89%E9%97%A8%E6%94%BE%E9%A3%9E10000%E7%BE%BD%E5%92%8C%E5%B9%B3%E9%B8%BD%22%7D&rank=&style_id=40132&topic_id=7725628626506547722"
     },
     {
-      "title": "好日子不仅要物质富足还要精神富有",
+      "title": "新年贺词里提到哪些事",
       "platform": "百度热搜/头条",
-      "hot": "3238006",
-      "url": "https://www.toutiao.com/trending/7725440615223135759/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725440615223135759%22%2C%22hot_board_impr_id%22%3A%222027010104374646635958A5FA09896546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%BD%E6%97%A5%E5%AD%90%E4%B8%8D%E4%BB%85%E8%A6%81%E7%89%A9%E8%B4%A8%E5%AF%8C%E8%B6%B3%E8%BF%98%E8%A6%81%E7%B2%BE%E7%A5%9E%E5%AF%8C%E6%9C%89%22%7D&rank=&style_id=40132&topic_id=7725440615223135759"
+      "hot": "7233500",
+      "url": "https://www.toutiao.com/article/7725493072708010496"
     },
     {
-      "title": "带着热爱和期许一起奔赴2027",
+      "title": "特斯拉第三代人形机器人亮相",
       "platform": "百度热搜/头条",
-      "hot": "2929869",
-      "url": "https://www.toutiao.com/trending/7725440638249963027/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725440638249963027%22%2C%22hot_board_impr_id%22%3A%222027010104374646635958A5FA09896546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027%22%7D&rank=&style_id=40132&topic_id=7725440638249963027"
+      "hot": "6545142",
+      "url": "https://www.toutiao.com/trending/7725547183935619622/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725547183935619622%22%2C%22hot_board_impr_id%22%3A%22202701011121307D8C8FCF94D33A89DCB1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%AE%E7%9B%B8%22%7D&rank=&style_id=40132&topic_id=7725547183935619622"
     }
   ],
   "suggested_topics": [
     {
-      "title": "2027新年贺词",
+      "title": "感受家国同心的最美画卷",
+      "reason": "今日热点，可做背景梳理与深度解读"
+    },
+    {
+      "title": "天安门广场新年升旗仪式",
+      "reason": "今日热点，可做背景梳理与深度解读"
+    },
+    {
+      "title": "六大跨年晚会收视出炉",
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
@@ -243,15 +251,7 @@
       "reason": "今日热点，可做背景梳理与深度解读"
     },
     {
-      "title": "2027新年快乐",
-      "reason": "今日热点，可做背景梳理与深度解读"
-    },
-    {
-      "title": "幸福需要大家一起创造和守护",
-      "reason": "今日热点，可做背景梳理与深度解读"
-    },
-    {
-      "title": "手机降价潮来了",
+      "title": "毛阿敏刘欢三十年跨时空合唱",
       "reason": "今日热点，可做背景梳理与深度解读"
     }
   ]
