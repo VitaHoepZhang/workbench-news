@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:57:10+08:00",
+  "updated_at": "2027-01-02T10:58:20+08:00",
   "indices": [
     {
       "name": "上证指数",
@@ -20,40 +20,7 @@
       "pct": 1.45
     }
   ],
-  "sectors": [
-    {
-      "name": "横向通用软件",
-      "change": 11.54
-    },
-    {
-      "name": "软件开发",
-      "change": 7.67
-    },
-    {
-      "name": "铜",
-      "change": 6.82
-    },
-    {
-      "name": "视频媒体",
-      "change": 6.17
-    },
-    {
-      "name": "计算机",
-      "change": 6.1
-    },
-    {
-      "name": "垂直应用软件",
-      "change": 6.08
-    },
-    {
-      "name": "综合电商",
-      "change": 5.38
-    },
-    {
-      "name": "IT服务Ⅲ",
-      "change": 5.19
-    }
-  ],
+  "sectors": [],
   "macro": [],
   "policy": [],
   "watch": []
